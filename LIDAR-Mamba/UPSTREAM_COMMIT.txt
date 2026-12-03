@@ -1,0 +1,6 @@
+Original source: https://github.com/Karl1109/LIDAR-Mamba
+Resolved source: https://github.com/Karl1109/LIDAR-Mamba
+Imported upstream SHA: d3513782b9ac20d038dff8a4a96eed66916f9424
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

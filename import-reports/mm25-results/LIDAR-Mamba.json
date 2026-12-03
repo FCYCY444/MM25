@@ -1,0 +1,408 @@
+{
+  "folder": "LIDAR-Mamba",
+  "repo": "Karl1109/LIDAR-Mamba",
+  "resolved_repo": "Karl1109/LIDAR-Mamba",
+  "status": "imported",
+  "upstream_commit": "d3513782b9ac20d038dff8a4a96eed66916f9424",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "a841a47b481ad9d638478f438b72d2349d516497535760e8a71c706a10d1c1b4",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 64,
+  "code_file_count": 56,
+  "source_bytes": 5101774,
+  "example_file": "engine.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "3fec007de262e005e2c0d852125b1c59ea9f2132",
+      "mode": "100644",
+      "bytes": 6730
+    },
+    {
+      "path": "datasets/__init__.py",
+      "sha": "700a1247d69800720b0b557c73ffef62e152e8d6",
+      "mode": "100644",
+      "bytes": 2528
+    },
+    {
+      "path": "datasets/base_dataset.py",
+      "sha": "8b0b7a95682ca0e0d7cf29a4a144047249e5e8d6",
+      "mode": "100644",
+      "bytes": 3604
+    },
+    {
+      "path": "datasets/crack_dataset.py",
+      "sha": "374937b520ede0f26f8801f80e0053f31a6be332",
+      "mode": "100644",
+      "bytes": 3869
+    },
+    {
+      "path": "datasets/image_folder.py",
+      "sha": "a461cd8a0832081d466b5bfeeaa0923f345e98c4",
+      "mode": "100644",
+      "bytes": 1639
+    },
+    {
+      "path": "datasets/utils.py",
+      "sha": "ef0464f2044562eeab2356fe2ccdf014425090b0",
+      "mode": "100644",
+      "bytes": 1100
+    },
+    {
+      "path": "engine.py",
+      "sha": "4259570df188d01dd8e787ec410f3269bfa33f38",
+      "mode": "100644",
+      "bytes": 1932
+    },
+    {
+      "path": "eval/__init__.py",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "eval/data_io.py",
+      "sha": "9fed613f400b27f652931286cabb62ae01a7b5d6",
+      "mode": "100644",
+      "bytes": 1310
+    },
+    {
+      "path": "eval/evaluate.py",
+      "sha": "67165164af14387fb0af7c5b76a25be90ea102ab",
+      "mode": "100644",
+      "bytes": 9854
+    },
+    {
+      "path": "eval_compute.py",
+      "sha": "ec5e0d7d41b5a3a0cbeb2361e5bb232d04785e17",
+      "mode": "100644",
+      "bytes": 985
+    },
+    {
+      "path": "figures/Datasets_Analyse.png",
+      "sha": "02e6dce3f5742cd30214b975ea031b314c1f18c6",
+      "mode": "100644",
+      "bytes": 2124644
+    },
+    {
+      "path": "figures/Double_Modals_Results.png",
+      "sha": "b9cf9e6f065d8e603bf8d80e53f8e7b3ced8f16b",
+      "mode": "100644",
+      "bytes": 719370
+    },
+    {
+      "path": "figures/LIDAR.png",
+      "sha": "2a6a03e81c42f68f630bbfc39641604cfd70c407",
+      "mode": "100644",
+      "bytes": 426498
+    },
+    {
+      "path": "figures/LOGO.png",
+      "sha": "cd29fa54e0a25937d094f37c9db1edd461bbf152",
+      "mode": "100644",
+      "bytes": 697018
+    },
+    {
+      "path": "figures/Multi_Modals_Results.png",
+      "sha": "9a24edfbebfe1f1d6be776028d1ecb405246a870",
+      "mode": "100644",
+      "bytes": 875910
+    },
+    {
+      "path": "figures/RGB_Modal_Results.png",
+      "sha": "635d42e3a81d7205d4da8a08005d4988606e8615",
+      "mode": "100644",
+      "bytes": 98599
+    },
+    {
+      "path": "inference_mask.py",
+      "sha": "f338144c2cd38eab5ad1e592f891c1ca7cc72823",
+      "mode": "100644",
+      "bytes": 2377
+    },
+    {
+      "path": "main.py",
+      "sha": "125264b3d6228131d09076ed31b03c5fd366a44a",
+      "mode": "100644",
+      "bytes": 12768
+    },
+    {
+      "path": "mmcls/LIDAR_dev/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mmcls/LIDAR_dev/models/LIDAR/LIDAR.py",
+      "sha": "92c37b7d5fbdd8ad595042403a24826d41386b81",
+      "mode": "100644",
+      "bytes": 9201
+    },
+    {
+      "path": "mmcls/LIDAR_dev/models/LIDAR/LIDAR_layer.py",
+      "sha": "00410774bd8cb443ef5b943ae997c39e80ae65a0",
+      "mode": "100644",
+      "bytes": 10119
+    },
+    {
+      "path": "mmcls/LIDAR_dev/models/LIDAR/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mmcls/LIDAR_dev/models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mmcls/LIDAR_dev/models/modules/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mmcls/LIDAR_dev/models/modules/patch_embed.py",
+      "sha": "77b9827827a8b4238e78036af028605cb0400191",
+      "mode": "100644",
+      "bytes": 3748
+    },
+    {
+      "path": "mmcls/__init__.py",
+      "sha": "8265e9e82f328c5898c1a1f819b217e88b71c224",
+      "mode": "100644",
+      "bytes": 1448
+    },
+    {
+      "path": "mmcls/models/__init__.py",
+      "sha": "e00a1e93b7da549fc34bdd3a9751f4f4b4b3bc4e",
+      "mode": "100644",
+      "bytes": 365
+    },
+    {
+      "path": "mmcls/models/backbones/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mmcls/models/backbones/base_backbone.py",
+      "sha": "0a1ae71d677c8f80441e72154e58905814eabfc9",
+      "mode": "100644",
+      "bytes": 358
+    },
+    {
+      "path": "mmcls/models/builder.py",
+      "sha": "6d489971d8008bb2e01fc3bff5c002e1ca5e81d8",
+      "mode": "100644",
+      "bytes": 670
+    },
+    {
+      "path": "mmcls/models/utils/__init__.py",
+      "sha": "67c3a15756f5f9f84fa2d3ddb0f2a057b71e2e03",
+      "mode": "100644",
+      "bytes": 457
+    },
+    {
+      "path": "mmcls/models/utils/augment/__init__.py",
+      "sha": "60b0fbff2b9aa288ca319e7bd1d536e5265336a4",
+      "mode": "100644",
+      "bytes": 286
+    },
+    {
+      "path": "mmcls/models/utils/augment/augments.py",
+      "sha": "664dd36efaeb9c8d2bf7e1c360882e0707345aa2",
+      "mode": "100644",
+      "bytes": 1772
+    },
+    {
+      "path": "mmcls/models/utils/augment/builder.py",
+      "sha": "c00d85a2a367630bc9c94aff386eb6fb222e0110",
+      "mode": "100644",
+      "bytes": 175
+    },
+    {
+      "path": "mmcls/models/utils/augment/cutmix.py",
+      "sha": "5cbe0457cf925d98b82248ee8af58a27f6c09994",
+      "mode": "100644",
+      "bytes": 3432
+    },
+    {
+      "path": "mmcls/models/utils/augment/identity.py",
+      "sha": "e37aa3a0955399f561eda20af8f9ac82b78da444",
+      "mode": "100644",
+      "bytes": 570
+    },
+    {
+      "path": "mmcls/models/utils/augment/mixup.py",
+      "sha": "a2763a37e3ab5fd3ae12ccc3163a06100835d2e8",
+      "mode": "100644",
+      "bytes": 1321
+    },
+    {
+      "path": "mmcls/models/utils/augment/resizemix.py",
+      "sha": "edf4ff1460889764ea360b268439b822b47bed73",
+      "mode": "100644",
+      "bytes": 1649
+    },
+    {
+      "path": "mmcls/models/utils/augment/utils.py",
+      "sha": "8bd075980caef5cad88ad221c9d737056679f3b6",
+      "mode": "100644",
+      "bytes": 175
+    },
+    {
+      "path": "mmcls/models/utils/embed.py",
+      "sha": "81f0d70333d16e38ab7f93a95329c9c2d73162b7",
+      "mode": "100644",
+      "bytes": 10211
+    },
+    {
+      "path": "mmcls/models/utils/helpers.py",
+      "sha": "a41c626866cfb66ecedaff3187b22d4f666557e7",
+      "mode": "100644",
+      "bytes": 923
+    },
+    {
+      "path": "mmcls/utils/__init__.py",
+      "sha": "687ce1fd4909557c2c811fa42c1ea032ea4bfceb",
+      "mode": "100644",
+      "bytes": 429
+    },
+    {
+      "path": "mmcls/utils/collect_env.py",
+      "sha": "dd5d11bfb9e8b56bf188781bb66f4ddd8375f34b",
+      "mode": "100644",
+      "bytes": 362
+    },
+    {
+      "path": "mmcls/utils/device.py",
+      "sha": "958b6a9448e82c2221c38bcabe716e80799bf8bf",
+      "mode": "100644",
+      "bytes": 354
+    },
+    {
+      "path": "mmcls/utils/distribution.py",
+      "sha": "9fb88f9a2f12a7238a0087c566d49f08aea1b825",
+      "mode": "100644",
+      "bytes": 1791
+    },
+    {
+      "path": "mmcls/utils/logger.py",
+      "sha": "c1fed6bf5867dbc9f62b21f74f14a7c23bc11094",
+      "mode": "100644",
+      "bytes": 667
+    },
+    {
+      "path": "mmcls/utils/setup_env.py",
+      "sha": "cce60785d6c8c77784d7fd4cd0469cbfc44aaf39",
+      "mode": "100644",
+      "bytes": 1811
+    },
+    {
+      "path": "mmcls/version.py",
+      "sha": "dce871e942d54f491cd852d285d774a66c9dc88c",
+      "mode": "100644",
+      "bytes": 517
+    },
+    {
+      "path": "models/AFDP.py",
+      "sha": "17228aeb66f533d50556b44139386601070639a9",
+      "mode": "100644",
+      "bytes": 3898
+    },
+    {
+      "path": "models/DPDD.py",
+      "sha": "4bb1d235413275b985d502408febe82f18bf12c8",
+      "mode": "100644",
+      "bytes": 841
+    },
+    {
+      "path": "models/Decoder.py",
+      "sha": "6b01677dba5828a1cca3c7b924de781fa9d2943c",
+      "mode": "100644",
+      "bytes": 2864
+    },
+    {
+      "path": "models/LD3CF.py",
+      "sha": "9ef1360b141f822fa5353e2dcd01021f529663e4",
+      "mode": "100644",
+      "bytes": 7986
+    },
+    {
+      "path": "models/LDMK_Conv.py",
+      "sha": "3088199c93e2e6f0e270e85f82685f2780c025a5",
+      "mode": "100644",
+      "bytes": 4643
+    },
+    {
+      "path": "models/__init__.py",
+      "sha": "49aa3de8963349ef01977a4dc4432936995d42fc",
+      "mode": "100644",
+      "bytes": 194
+    },
+    {
+      "path": "pre_scan/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "pre_scan/scan.py",
+      "sha": "a178bb636f3b10f4c55700337fc43a5c0be7531f",
+      "mode": "100644",
+      "bytes": 4001
+    },
+    {
+      "path": "pre_scan/test_scan_json.py",
+      "sha": "fb7ed13fb6a279f0750be94154b2dcdfcb0ff268",
+      "mode": "100644",
+      "bytes": 3536
+    },
+    {
+      "path": "test.py",
+      "sha": "b5cc10a7a26c1f471bb7d824a38dbc6cb9d9cb87",
+      "mode": "100644",
+      "bytes": 2953
+    },
+    {
+      "path": "util/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "util/ema.py",
+      "sha": "1b928a1d9f396e8208849ebfb4ef430ebd1b78f5",
+      "mode": "100644",
+      "bytes": 955
+    },
+    {
+      "path": "util/logger.py",
+      "sha": "4d1348bbb79ae2c72877061476a66971caf087bc",
+      "mode": "100644",
+      "bytes": 960
+    },
+    {
+      "path": "util/misc.py",
+      "sha": "595b37793672cf68d526a398014067ed5386ec86",
+      "mode": "100644",
+      "bytes": 14039
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
