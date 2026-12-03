@@ -1,0 +1,114 @@
+{
+  "folder": "Mobile-U-ViT",
+  "repo": "FengheTan9/Mobile-U-ViT",
+  "resolved_repo": "FengheTan9/Mobile-U-ViT",
+  "status": "imported",
+  "upstream_commit": "0e211f2a5ebf2d5c37665a1931b0558c7aba9044",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "191dd5d22b0293c49ce4cffb993a4627d5f38475f95da3c792175e54106e8e89",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 15,
+  "code_file_count": 8,
+  "source_bytes": 4853597,
+  "example_file": "main.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "dae0f38b3204059362551cf2cffee613525fdbef",
+      "mode": "100644",
+      "bytes": 7603
+    },
+    {
+      "path": "dataloader/dataset.py",
+      "sha": "a9927f4788ff8bd5aa77da48288ad810cdcc1fcc",
+      "mode": "100644",
+      "bytes": 1755
+    },
+    {
+      "path": "imgs/analysis.jpg",
+      "sha": "efaa0335a92d27dd34e7cf658d3666d1101abd19",
+      "mode": "100644",
+      "bytes": 1420458
+    },
+    {
+      "path": "imgs/compare.jpg",
+      "sha": "0d19e88ea05697b4c6c7d65401e4357f9e561996",
+      "mode": "100644",
+      "bytes": 105996
+    },
+    {
+      "path": "imgs/network.jpg",
+      "sha": "79d2f20c93074b2898fee6662c06bc8af539f07a",
+      "mode": "100644",
+      "bytes": 199519
+    },
+    {
+      "path": "imgs/result.jpg",
+      "sha": "86a5367dcfca4d0dc2aa0b2dce79cd94ff6cc20f",
+      "mode": "100644",
+      "bytes": 1998430
+    },
+    {
+      "path": "imgs/teaser.jpg",
+      "sha": "e4cf046736fbcd1356d907f78d8ba0906f9a7d06",
+      "mode": "100644",
+      "bytes": 1072281
+    },
+    {
+      "path": "main.py",
+      "sha": "394e4ebb43f21eec83e2927fa6fce9a017e0b505",
+      "mode": "100644",
+      "bytes": 6342
+    },
+    {
+      "path": "network/MobileUViT.py",
+      "sha": "24efb185e66cf575cb2a662f0619a854b9bccdbe",
+      "mode": "100644",
+      "bytes": 12064
+    },
+    {
+      "path": "network/MobileUViT_3D.py",
+      "sha": "729ae1da3f85c14a9559e4637a705899d47ec9e2",
+      "mode": "100644",
+      "bytes": 12577
+    },
+    {
+      "path": "split.py",
+      "sha": "2f7a454c577e25cc0f0de17ae29fdf49e5aa1b2a",
+      "mode": "100644",
+      "bytes": 1220
+    },
+    {
+      "path": "utils/losses.py",
+      "sha": "12a64eaceec8e6a7ad6ca903f7fa29cbe2c1e432",
+      "mode": "100644",
+      "bytes": 998
+    },
+    {
+      "path": "utils/metrics.py",
+      "sha": "6031b8f07709060f140d0f47efaae847c0152120",
+      "mode": "100644",
+      "bytes": 2282
+    },
+    {
+      "path": "utils/util.py",
+      "sha": "66801a9d1ed3381ea2c4171499d5963c94eae254",
+      "mode": "100644",
+      "bytes": 715
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

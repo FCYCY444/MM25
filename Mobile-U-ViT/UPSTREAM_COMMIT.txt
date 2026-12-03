@@ -1,0 +1,6 @@
+Original source: https://github.com/FengheTan9/Mobile-U-ViT
+Resolved source: https://github.com/FengheTan9/Mobile-U-ViT
+Imported upstream SHA: 0e211f2a5ebf2d5c37665a1931b0558c7aba9044
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
