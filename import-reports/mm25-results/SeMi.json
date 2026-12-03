@@ -1,0 +1,306 @@
+{
+  "folder": "SeMi",
+  "repo": "pywin/SeMi",
+  "resolved_repo": "pywin/SeMi",
+  "status": "imported",
+  "upstream_commit": "32e3a71f7c2ab5cbe4809a4e4a03e487fef7b1c2",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "f9ef320a05576c574f8d0d4055092c9a29d5ef59791ac41ea2fedea0aa3d52bd",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 47,
+  "code_file_count": 21,
+  "source_bytes": 311346,
+  "example_file": "train_semi.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "75daf04ddfe3e999f7e07e216728b9a79f40dc2f",
+      "mode": "100644",
+      "bytes": 1074
+    },
+    {
+      "path": "README.md",
+      "sha": "50745fe4cac5749f6822146153d5ebbd2c9368a7",
+      "mode": "100644",
+      "bytes": 3857
+    },
+    {
+      "path": "dataset/__pycache__/cifar.cpython-37.pyc",
+      "sha": "b9796e1017695301562c4abada14843faa6cf252",
+      "mode": "100644",
+      "bytes": 13759
+    },
+    {
+      "path": "dataset/__pycache__/randaugment.cpython-37.pyc",
+      "sha": "0ea293e7fbd1390da013e996dc0abde62d043a1f",
+      "mode": "100644",
+      "bytes": 6780
+    },
+    {
+      "path": "dataset/cifar.py",
+      "sha": "6b44b765245d3795353c3855d5ec0e1923f66a90",
+      "mode": "100644",
+      "bytes": 20331
+    },
+    {
+      "path": "dataset/randaugment.py",
+      "sha": "b78a6112c4d5de60c40c390738626760ef8dc7fb",
+      "mode": "100644",
+      "bytes": 5821
+    },
+    {
+      "path": "models/__pycache__/ema.cpython-37.pyc",
+      "sha": "5f6cd2fa99c33f0d6b30698abb41c3b7337576f5",
+      "mode": "100644",
+      "bytes": 1551
+    },
+    {
+      "path": "models/__pycache__/resnet.cpython-37.pyc",
+      "sha": "50b1ecc25bd13f74c2c057ed49fe9354efe5f0be",
+      "mode": "100644",
+      "bytes": 5144
+    },
+    {
+      "path": "models/__pycache__/wideresnet.cpython-37.pyc",
+      "sha": "030a93d575dc0e7188ffe9ef88d71c412defa024",
+      "mode": "100644",
+      "bytes": 5294
+    },
+    {
+      "path": "models/ema.py",
+      "sha": "3ba496ac113b9cf94b689955598695b7c554815c",
+      "mode": "100644",
+      "bytes": 1297
+    },
+    {
+      "path": "models/resnet.py",
+      "sha": "5875fc2f95669de9b5d58495c81a0c96b56c57fe",
+      "mode": "100644",
+      "bytes": 5549
+    },
+    {
+      "path": "models/resnext.py",
+      "sha": "28a53efe4a45a7e31da40d7c61708ab0ebd0dbc1",
+      "mode": "100644",
+      "bytes": 7390
+    },
+    {
+      "path": "models/wideresnet.py",
+      "sha": "79b71322969bac84fd73f963f472dd635142312f",
+      "mode": "100644",
+      "bytes": 5945
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "54afb194f90e3f3b5ff2d1f2df3ae80e6feed7ae",
+      "mode": "100644",
+      "bytes": 156
+    },
+    {
+      "path": "train_semi.py",
+      "sha": "55ae6ea4bd123b0dbba12e723f3fc079231f7f6d",
+      "mode": "100644",
+      "bytes": 32282
+    },
+    {
+      "path": "utils/__init__.py",
+      "sha": "5291dfe09e2cd4f0869c66fa9a276863010deaad",
+      "mode": "100644",
+      "bytes": 42
+    },
+    {
+      "path": "utils/__pycache__/__init__.cpython-37.pyc",
+      "sha": "70b64c404a86c5079ae7b8669ffada32834773f8",
+      "mode": "100644",
+      "bytes": 218
+    },
+    {
+      "path": "utils/__pycache__/logger.cpython-37.pyc",
+      "sha": "83057f62fdddcc502e020607ae20c21bb370fcd2",
+      "mode": "100644",
+      "bytes": 4236
+    },
+    {
+      "path": "utils/__pycache__/misc.cpython-37.pyc",
+      "sha": "8395af3ac37c6f6b2e7f08e95dc229b0486d81f0",
+      "mode": "100644",
+      "bytes": 2303
+    },
+    {
+      "path": "utils/logger.py",
+      "sha": "7eb5c67cf671bb86966b2f7afce2468c7aa82b25",
+      "mode": "100644",
+      "bytes": 4398
+    },
+    {
+      "path": "utils/misc.py",
+      "sha": "919a8310214a70638d8382115ab9d0e4dbd3d63f",
+      "mode": "100644",
+      "bytes": 1726
+    },
+    {
+      "path": "utils_sup/__init__.py",
+      "sha": "4e948ed9667cd08b45faaf7507ef81667340f330",
+      "mode": "100644",
+      "bytes": 290
+    },
+    {
+      "path": "utils_sup/__pycache__/__init__.cpython-310.pyc",
+      "sha": "3f46840edaf3cfe0d8b16bdb619fc2f2fd122893",
+      "mode": "100644",
+      "bytes": 527
+    },
+    {
+      "path": "utils_sup/__pycache__/__init__.cpython-37.pyc",
+      "sha": "fb7baa6d505e978a96aa366ddaf5636594dccbb8",
+      "mode": "100644",
+      "bytes": 503
+    },
+    {
+      "path": "utils_sup/__pycache__/eval.cpython-310.pyc",
+      "sha": "ee75667cc00c6d6ec55981d1712b56e94eeea04b",
+      "mode": "100644",
+      "bytes": 771
+    },
+    {
+      "path": "utils_sup/__pycache__/eval.cpython-37.pyc",
+      "sha": "4ffb1e66ff2f54f494c1d05b87c722cd3d6616f7",
+      "mode": "100644",
+      "bytes": 767
+    },
+    {
+      "path": "utils_sup/__pycache__/logger.cpython-310.pyc",
+      "sha": "f46304d6c528cb0cc52f51dff2d2ff9409f711ac",
+      "mode": "100644",
+      "bytes": 4242
+    },
+    {
+      "path": "utils_sup/__pycache__/logger.cpython-37.pyc",
+      "sha": "3f0744edc5cd64aef0a3813c4693b2755ac7c402",
+      "mode": "100644",
+      "bytes": 4240
+    },
+    {
+      "path": "utils_sup/__pycache__/memorybank.cpython-37.pyc",
+      "sha": "2a8c65b8e074b77699c823d6d9c5dfaa9fc45556",
+      "mode": "100644",
+      "bytes": 5891
+    },
+    {
+      "path": "utils_sup/__pycache__/memorybank_cost.cpython-37.pyc",
+      "sha": "9d6a51552e45b446dfe5cc7b2c06a765d9150912",
+      "mode": "100644",
+      "bytes": 9729
+    },
+    {
+      "path": "utils_sup/__pycache__/memorybank_old_v2.cpython-37.pyc",
+      "sha": "7f5cec490697a25edeffdc200b15b25b9b200c5a",
+      "mode": "100644",
+      "bytes": 9484
+    },
+    {
+      "path": "utils_sup/__pycache__/misc.cpython-310.pyc",
+      "sha": "d9e1c06102c413de240bcd8a1a35ad9d0eb85ea5",
+      "mode": "100644",
+      "bytes": 3321
+    },
+    {
+      "path": "utils_sup/__pycache__/misc.cpython-37.pyc",
+      "sha": "1450bcd9033675ca30284c8f36dc63813b76b05e",
+      "mode": "100644",
+      "bytes": 3244
+    },
+    {
+      "path": "utils_sup/__pycache__/tfe_init.cpython-310.pyc",
+      "sha": "c9a43fccb1250ad5c4a831cc9c033ed1dcb9da55",
+      "mode": "100644",
+      "bytes": 6550
+    },
+    {
+      "path": "utils_sup/__pycache__/tfe_init.cpython-37.pyc",
+      "sha": "2e674708fd6732026ecab125dc52e398e74fb033",
+      "mode": "100644",
+      "bytes": 6576
+    },
+    {
+      "path": "utils_sup/__pycache__/utils.cpython-310.pyc",
+      "sha": "2406b6b6accd51df36b7a756d061284ae24cf75a",
+      "mode": "100644",
+      "bytes": 12991
+    },
+    {
+      "path": "utils_sup/__pycache__/utils.cpython-37.pyc",
+      "sha": "1d8727f2dd8a177d90bf2eaed749ed9cd0d4ad0c",
+      "mode": "100644",
+      "bytes": 16447
+    },
+    {
+      "path": "utils_sup/eval.py",
+      "sha": "1643dc590ed262a1bceb0a8d43ef052731442633",
+      "mode": "100644",
+      "bytes": 526
+    },
+    {
+      "path": "utils_sup/feature_center.py",
+      "sha": "785d9077082128818a251d2238efe4052c51f503",
+      "mode": "100644",
+      "bytes": 2690
+    },
+    {
+      "path": "utils_sup/logger.py",
+      "sha": "7eb5c67cf671bb86966b2f7afce2468c7aa82b25",
+      "mode": "100644",
+      "bytes": 4398
+    },
+    {
+      "path": "utils_sup/memorybank.py",
+      "sha": "bd9c7c9e8c27c03fe902eb893604c427671c3049",
+      "mode": "100644",
+      "bytes": 10350
+    },
+    {
+      "path": "utils_sup/memorybank_cost.py",
+      "sha": "237dc32acb058ad4d0f6d0e8ba32e746503a36ce",
+      "mode": "100644",
+      "bytes": 18047
+    },
+    {
+      "path": "utils_sup/memorybank_modify.py",
+      "sha": "b850f41229e1bf79bb0e24ddd630088115cd1a7c",
+      "mode": "100644",
+      "bytes": 8907
+    },
+    {
+      "path": "utils_sup/memorybank_old_v2.py",
+      "sha": "4e10c0cc0234041d8f6343efd0d8b2bdb99f714e",
+      "mode": "100644",
+      "bytes": 17208
+    },
+    {
+      "path": "utils_sup/misc.py",
+      "sha": "94b28346beefc6e1d029755b1ee104297e8392cc",
+      "mode": "100644",
+      "bytes": 2518
+    },
+    {
+      "path": "utils_sup/tfe_init.py",
+      "sha": "89dfd9c53678bfe193c05c7b1429f8aa92867f6b",
+      "mode": "100644",
+      "bytes": 12108
+    },
+    {
+      "path": "utils_sup/utils.py",
+      "sha": "d57bc7735a4069ec393bcb4b0a22cf3ccf521d8d",
+      "mode": "100644",
+      "bytes": 19868
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

@@ -1,0 +1,6 @@
+Original source: https://github.com/pywin/SeMi
+Resolved source: https://github.com/pywin/SeMi
+Imported upstream SHA: 32e3a71f7c2ab5cbe4809a4e4a03e487fef7b1c2
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
