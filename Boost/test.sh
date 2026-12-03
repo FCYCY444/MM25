@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=4,5 PORT=29513 ./tools/dist_test.sh /data01/public_dataset/xu/project/Boost/configs/cityscapes/faster-rcnn_r50_fpn_1x_cityscapes_c_boost.py /data01/public_dataset/xu/project/Boost/work_dirs/faster-rcnn_r50_fpn_1x_cityscapes_c_boost/epoch_2.pth 2

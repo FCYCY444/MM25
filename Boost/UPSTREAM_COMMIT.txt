@@ -1,0 +1,6 @@
+Original source: https://github.com/startracker0/Boost
+Resolved source: https://github.com/startracker0/Boost
+Imported upstream SHA: 3e698c31c025d90b952809bad2d9ee79f4d46a0b
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
