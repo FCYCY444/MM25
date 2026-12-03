@@ -2,9 +2,9 @@
 
 核查日期：2026-12-03。
 
-已导入 **15** 个实际源码快照；**19** 个项目仅保留来源链接；**0** 个导入失败。
+已导入 **16** 个实际源码快照；**18** 个项目仅保留来源链接；**0** 个导入失败。
 
-已复制 **2,141** 个上游文件，其中 **1,521** 个代码文件；省略 **1** 个文件或子模块项。生成的来源说明和提交记录不计入这些数字。
+已复制 **3,367** 个上游文件，其中 **2,317** 个代码文件；省略 **1** 个文件或子模块项。生成的来源说明和提交记录不计入这些数字。
 
 代码文件按源码、脚本和 notebook 扩展名统计；上游文件总数包含原有 README、许可证、配置等。
 
@@ -39,7 +39,7 @@
 | [Mobile-U-ViT](mm25-results/Mobile-U-ViT.json) | 已导入 | 15 | 8 | `0e211f2a5ebf2d5c37665a1931b0558c7aba9044` |
 | [RoDeCon-Net](mm25-results/RoDeCon-Net.json) | 仅链接 | 0 | 0 | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [DGKD-WLSS](mm25-results/DGKD-WLSS.json) | 仅链接 | 0 | 0 | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
-| [UIS-Mamba](mm25-results/UIS-Mamba.json) | 仅链接 | 0 | 0 | License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed. |
+| [UIS-Mamba](mm25-results/UIS-Mamba.json) | 已导入 | 1226 | 796 | `bff3b8f36c6b3f8edd21e380507f0c3c59a3e25a` |
 | [LIDAR-Mamba](mm25-results/LIDAR-Mamba.json) | 已导入 | 64 | 56 | `d3513782b9ac20d038dff8a4a96eed66916f9424` |
 | [FMS-Net](mm25-results/FMS-Net.json) | 仅链接 | 0 | 0 | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [Free_Mask](mm25-results/Free_Mask.json) | 仅链接 | 0 | 0 | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |

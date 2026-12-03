@@ -1,6 +1,6 @@
 # 仅保留来源的项目
 
-以下 **19** 个项目仅保留来源链接，未复制作者代码；各项具体原因列于表中。
+以下 **18** 个项目仅保留来源链接，未复制作者代码；各项具体原因列于表中。
 
 | 项目 | 原仓库 / 当前有效仓库 | 核查结果 |
 |---|---|---|
@@ -14,7 +14,6 @@
 | [DENSE](DENSE/SOURCE.md) | [lingboboo/DENSE](https://github.com/lingboboo/DENSE) | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [RoDeCon-Net](RoDeCon-Net/SOURCE.md) | [ILoveACM-MM/RoDeCon-Net](https://github.com/ILoveACM-MM/RoDeCon-Net) | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [DGKD-WLSS](DGKD-WLSS/SOURCE.md) | [ChunyanWang1/DGKD-WLSS](https://github.com/ChunyanWang1/DGKD-WLSS) | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
-| [UIS-Mamba](UIS-Mamba/SOURCE.md) | [Maricalce/UIS-Mamba](https://github.com/Maricalce/UIS-Mamba) | License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed. |
 | [FMS-Net](FMS-Net/SOURCE.md) | [dilamei/FMS-Net](https://github.com/dilamei/FMS-Net) | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [Free_Mask](Free_Mask/SOURCE.md) | [bogao-code/Free_Mask](https://github.com/bogao-code/Free_Mask) | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [Anom-DINO](Anom-DINO/SOURCE.md) | [akafourteenSeven/Anom-DINO](https://github.com/akafourteenSeven/Anom-DINO) | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
