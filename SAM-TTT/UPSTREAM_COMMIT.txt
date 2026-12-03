@@ -1,0 +1,6 @@
+Original source: https://github.com/guobaoxiao/SAM-TTT
+Resolved source: https://github.com/guobaoxiao/SAM-TTT
+Imported upstream SHA: 995ae15266fd5b672c730383313f8a215cead4bb
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

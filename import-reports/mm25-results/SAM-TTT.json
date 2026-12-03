@@ -1,0 +1,270 @@
+{
+  "folder": "SAM-TTT",
+  "repo": "guobaoxiao/SAM-TTT",
+  "resolved_repo": "guobaoxiao/SAM-TTT",
+  "status": "imported",
+  "upstream_commit": "995ae15266fd5b672c730383313f8a215cead4bb",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "ebf60a7597f979f1b4a68582fcfd7d3da8baefa4faaa4a3641f69a8a4a819c39",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 41,
+  "code_file_count": 34,
+  "source_bytes": 1026533,
+  "example_file": "Inference.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "Inference.py",
+      "sha": "00f1a40a9568e60519ed4e2db6132939f2fa56ce",
+      "mode": "100644",
+      "bytes": 9235
+    },
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "MSCAF_COD_evaluation/data_visual.py",
+      "sha": "e28cf987222d446d50fbac9c3e1a5717cf3cbcc8",
+      "mode": "100644",
+      "bytes": 5151
+    },
+    {
+      "path": "MSCAF_COD_evaluation/evaluation.py",
+      "sha": "998315573167f3668afee59f401423e4de2828f0",
+      "mode": "100644",
+      "bytes": 3778
+    },
+    {
+      "path": "MSCAF_COD_evaluation/sod_metrics/__init__.py",
+      "sha": "046247e6b1ec4c37059f68696f7fc6edd354babc",
+      "mode": "100644",
+      "bytes": 16885
+    },
+    {
+      "path": "MSCAF_COD_evaluation/test_speed_for_count_nonzero.py",
+      "sha": "92dc9d10964d34fdf49074a31185a7e360e56831",
+      "mode": "100644",
+      "bytes": 687
+    },
+    {
+      "path": "MSCAF_COD_evaluation/test_speed_for_ops.py",
+      "sha": "6594e193a13ad690ca081e30ac554c17b9b1d5be",
+      "mode": "100644",
+      "bytes": 1261
+    },
+    {
+      "path": "MSCAF_COD_evaluation/transformer_npz_2_gt.py",
+      "sha": "7055f94e211a4b6fd47cf7b9bd96f0e755b29f90",
+      "mode": "100644",
+      "bytes": 1216
+    },
+    {
+      "path": "My_Train.py",
+      "sha": "6e78b6c16fad21f482fe0f7ca4069515b7e2df9e",
+      "mode": "100644",
+      "bytes": 8065
+    },
+    {
+      "path": "README.md",
+      "sha": "0855d5a207215b880b04ca60034299613220fc00",
+      "mode": "100644",
+      "bytes": 1975
+    },
+    {
+      "path": "asset/Qualitative_analysis.png",
+      "sha": "84e3cb34d68a707301e14ee39d34f424da6dc435",
+      "mode": "100644",
+      "bytes": 342173
+    },
+    {
+      "path": "asset/Quantitative_result.png",
+      "sha": "11bae38b46244afc6978e3f39fe2f1a7735c77a2",
+      "mode": "100644",
+      "bytes": 177084
+    },
+    {
+      "path": "asset/SAM-TTT.png",
+      "sha": "ffd2d1f2042ca05f18c656711d9e1d7b0ef00388",
+      "mode": "100644",
+      "bytes": 193973
+    },
+    {
+      "path": "environment.yml",
+      "sha": "4799fc899d442872af8fa5838b2736bf08669d18",
+      "mode": "100644",
+      "bytes": 5878
+    },
+    {
+      "path": "model/DWT.py",
+      "sha": "61c2da3971a3061741ba063049196140b24786f4",
+      "mode": "100644",
+      "bytes": 5367
+    },
+    {
+      "path": "model/sd_merge.py",
+      "sha": "bc9e99ba5b6c4b8f2c4773e45185e825e54feb35",
+      "mode": "100644",
+      "bytes": 4537
+    },
+    {
+      "path": "segment_anything/__init__.py",
+      "sha": "34383d83f5e76bc801f31b20e5651e383be348b6",
+      "mode": "100644",
+      "bytes": 427
+    },
+    {
+      "path": "segment_anything/automatic_mask_generator.py",
+      "sha": "d5a8c969207f119feff7087f94e044403acdff00",
+      "mode": "100644",
+      "bytes": 15148
+    },
+    {
+      "path": "segment_anything/build_sam.py",
+      "sha": "3a39f22670b037e2b293ee5424f746aed96d50d6",
+      "mode": "100644",
+      "bytes": 5432
+    },
+    {
+      "path": "segment_anything/modeling/CWDLoss.py",
+      "sha": "802960cfd749258c4c60c488ba8b02bef5a41edd",
+      "mode": "100644",
+      "bytes": 2241
+    },
+    {
+      "path": "segment_anything/modeling/DWT.py",
+      "sha": "b015a4a150b4566a48e19be9eaf7bd2e17bab3c8",
+      "mode": "100644",
+      "bytes": 5297
+    },
+    {
+      "path": "segment_anything/modeling/Route_Fuse.py",
+      "sha": "29341b67d43a25fc1ca347e8b848cc34fefa29ca",
+      "mode": "100644",
+      "bytes": 744
+    },
+    {
+      "path": "segment_anything/modeling/__init__.py",
+      "sha": "e716de4923678dee461040155ce95a231b52adfa",
+      "mode": "100644",
+      "bytes": 507
+    },
+    {
+      "path": "segment_anything/modeling/common.py",
+      "sha": "2bf15236a3eb24d8526073bc4fa2b274cccb3f96",
+      "mode": "100644",
+      "bytes": 1479
+    },
+    {
+      "path": "segment_anything/modeling/image_encoder.py",
+      "sha": "66351d9d7c589be693f4b3485901d3bdfed54d4a",
+      "mode": "100644",
+      "bytes": 14420
+    },
+    {
+      "path": "segment_anything/modeling/mask_decoder.py",
+      "sha": "1fd5bc3d083f0095d964b70c50ea7783e7fd1064",
+      "mode": "100644",
+      "bytes": 6907
+    },
+    {
+      "path": "segment_anything/modeling/mix_enbedding_complex_mamba_ttt.py",
+      "sha": "c52b525bb44cbe289b85c55b83e83bb917617d2e",
+      "mode": "100644",
+      "bytes": 4686
+    },
+    {
+      "path": "segment_anything/modeling/prompt_encoder.py",
+      "sha": "c3143f4f8e02ddd7ca8587b40ff5d47c3a6b7ef3",
+      "mode": "100644",
+      "bytes": 8594
+    },
+    {
+      "path": "segment_anything/modeling/sam.py",
+      "sha": "df4bc66ec4affe4d55b9f0b28a4458bf4d2ea3e0",
+      "mode": "100644",
+      "bytes": 8119
+    },
+    {
+      "path": "segment_anything/modeling/sd_merge.py",
+      "sha": "aef5526debebf2029d7dc769c881e613106187aa",
+      "mode": "100644",
+      "bytes": 5367
+    },
+    {
+      "path": "segment_anything/modeling/transformer.py",
+      "sha": "28fafea52288603fea275f3a100790471825c34a",
+      "mode": "100644",
+      "bytes": 8397
+    },
+    {
+      "path": "segment_anything/modeling/ttt.py",
+      "sha": "5c485de7bc53d3ab276c495e35c4626ae9591ef0",
+      "mode": "100644",
+      "bytes": 70501
+    },
+    {
+      "path": "segment_anything/predictor.py",
+      "sha": "a3820fb7de8647e5d6adf229debc498b33caad62",
+      "mode": "100644",
+      "bytes": 11633
+    },
+    {
+      "path": "segment_anything/utils/__init__.py",
+      "sha": "5277f46157403e47fd830fc519144b97ef69d4ae",
+      "mode": "100644",
+      "bytes": 197
+    },
+    {
+      "path": "segment_anything/utils/amg.py",
+      "sha": "be064071ef399fea96c673ad173689656c23534a",
+      "mode": "100644",
+      "bytes": 12712
+    },
+    {
+      "path": "segment_anything/utils/onnx.py",
+      "sha": "8e2df701b52321d1f45cb8416ad6cd880f8a759b",
+      "mode": "100644",
+      "bytes": 5827
+    },
+    {
+      "path": "segment_anything/utils/transforms.py",
+      "sha": "bd90aaddbfd1eaf679e381bb39bf057e8922135e",
+      "mode": "100644",
+      "bytes": 4325
+    },
+    {
+      "path": "utils/SurfaceDice.py",
+      "sha": "88d709d88aec5e62e636d6e0b60b836c3d51ac1d",
+      "mode": "100644",
+      "bytes": 25979
+    },
+    {
+      "path": "utils/__pycache__/SurfaceDice.cpython-39.pyc",
+      "sha": "fe44999088c0642eea33b7bfb677645626f8301a",
+      "mode": "100644",
+      "bytes": 12471
+    },
+    {
+      "path": "utils/dataset.py",
+      "sha": "61e9f4b768696987afbdcc847e1b7d51cad59d19",
+      "mode": "100644",
+      "bytes": 4117
+    },
+    {
+      "path": "utils/precompute_img_embed.py",
+      "sha": "1f221bd53dd6edf665f1b46108deafa114868ee7",
+      "mode": "100644",
+      "bytes": 2384
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
