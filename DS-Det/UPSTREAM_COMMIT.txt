@@ -1,0 +1,6 @@
+Original source: https://github.com/Med-Process/DS-Det
+Resolved source: https://github.com/Med-Process/DS-Det
+Imported upstream SHA: bc945556763a5b64e951f8e57f4995094ab36dcc
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
