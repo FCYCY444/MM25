@@ -1,0 +1,258 @@
+{
+  "folder": "ZOA",
+  "repo": "DengZeshuai/ZOA",
+  "resolved_repo": "DengZeshuai/ZOA",
+  "status": "imported",
+  "upstream_commit": "48305fb6b053cfc4a42f22942335464d7a398887",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "fc59c797d9fc2bb0c6d2bc1fe1ae7eb2d61ba4a608bb6216e0c1a4424fceeaa4",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 39,
+  "code_file_count": 34,
+  "source_bytes": 374246,
+  "example_file": "main.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "de84db5cf4c13662614255505500dd80ec357833",
+      "mode": "100644",
+      "bytes": 446
+    },
+    {
+      "path": "LICENSE",
+      "sha": "dee75d4c8939c9c61f7e02ba882e32a9b3e7537b",
+      "mode": "100644",
+      "bytes": 1067
+    },
+    {
+      "path": "README.md",
+      "sha": "ba01057ae0b72836725a70b03170423e365a96f9",
+      "mode": "100644",
+      "bytes": 3592
+    },
+    {
+      "path": "calibration_library/datasets/cifar_10_c.py",
+      "sha": "6257299b3a7d1c2a3fac9e996694c25688782840",
+      "mode": "100755",
+      "bytes": 958
+    },
+    {
+      "path": "calibration_library/datasets/cifar_new.py",
+      "sha": "394ee407246e70ff7d16f2186a5da43129c02ba3",
+      "mode": "100755",
+      "bytes": 1113
+    },
+    {
+      "path": "calibration_library/metrics.py",
+      "sha": "295599f82db54f6c2fe4d9f2da14d818a1cff921",
+      "mode": "100755",
+      "bytes": 5613
+    },
+    {
+      "path": "calibration_library/recalibration.py",
+      "sha": "60b7ba06d31d8df890bdf76e3c3304772501cc0b",
+      "mode": "100755",
+      "bytes": 3196
+    },
+    {
+      "path": "calibration_library/visualization.py",
+      "sha": "d0a3dd3f23f407b2f04191bafbbcb846c22f298b",
+      "mode": "100755",
+      "bytes": 4985
+    },
+    {
+      "path": "dataset/README.md",
+      "sha": "48173178970b57c3f69234a9884ebe38f4164444",
+      "mode": "100644",
+      "bytes": 1554
+    },
+    {
+      "path": "dataset/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100755",
+      "bytes": 0
+    },
+    {
+      "path": "dataset/selectedRotateImageFolder.py",
+      "sha": "7578cd8ddcdaf1583dad2cb261e7f8fe37900bcd",
+      "mode": "100755",
+      "bytes": 8973
+    },
+    {
+      "path": "figures/overview.png",
+      "sha": "26ebcf3aa6eb2da023029d1aa0cc75de87f1eb6f",
+      "mode": "100644",
+      "bytes": 50555
+    },
+    {
+      "path": "main.py",
+      "sha": "4fc8650d335b3aec9426957fb0c1200c52a8349b",
+      "mode": "100755",
+      "bytes": 12704
+    },
+    {
+      "path": "models/fuse_resnet.py",
+      "sha": "d14ad4be2eb5b4fb5425cd8e776c0346f7a8e7b0",
+      "mode": "100644",
+      "bytes": 23131
+    },
+    {
+      "path": "models/fuse_vit.py",
+      "sha": "00b4d3233626fcbd590d2fd8c0d5dac2cc9f761e",
+      "mode": "100644",
+      "bytes": 22096
+    },
+    {
+      "path": "models/prompt_resnet.py",
+      "sha": "2940d8c653ba71eb139f60e01707d523f6915548",
+      "mode": "100644",
+      "bytes": 5209
+    },
+    {
+      "path": "models/resnet.py",
+      "sha": "45357288a296e222f2f7020a14c6a1f3acc12621",
+      "mode": "100644",
+      "bytes": 13854
+    },
+    {
+      "path": "models/vpt.py",
+      "sha": "45289a9e2d755137abbd6d8e98c8a15804c113c1",
+      "mode": "100644",
+      "bytes": 3078
+    },
+    {
+      "path": "quant_library/configs/BasePTQ.py",
+      "sha": "c281fd8edce355ec3a518f4794f1ce5c72995600",
+      "mode": "100644",
+      "bytes": 2160
+    },
+    {
+      "path": "quant_library/configs/PTQ4CNN.py",
+      "sha": "b2d7a1c64d0ee9f986d8dd21ce28bfbca5723a61",
+      "mode": "100644",
+      "bytes": 5512
+    },
+    {
+      "path": "quant_library/configs/PTQ4ViT.py",
+      "sha": "f2c54f920a2787abd01a43ceffeef572d5cf62ed",
+      "mode": "100644",
+      "bytes": 3477
+    },
+    {
+      "path": "quant_library/quant_layers/conv.py",
+      "sha": "90b87843e84f7dd530597d7f350e8b9e724c55d8",
+      "mode": "100644",
+      "bytes": 33368
+    },
+    {
+      "path": "quant_library/quant_layers/linear.py",
+      "sha": "1910ceadad0193078920919b7784e05b925c9548",
+      "mode": "100644",
+      "bytes": 37583
+    },
+    {
+      "path": "quant_library/quant_layers/matmul.py",
+      "sha": "c7a5890dd2d5147aa25e7bb0df0245a555985299",
+      "mode": "100644",
+      "bytes": 37990
+    },
+    {
+      "path": "quant_library/quant_utils/datasets.py",
+      "sha": "49e6a8dad26221100ed3f265c7ac5f4211767e8f",
+      "mode": "100644",
+      "bytes": 13393
+    },
+    {
+      "path": "quant_library/quant_utils/integer.py",
+      "sha": "b53914eeb8f46578bc9ebdf591de728b4a3a3aff",
+      "mode": "100644",
+      "bytes": 5547
+    },
+    {
+      "path": "quant_library/quant_utils/models.py",
+      "sha": "250029011cb70c0f86e6f644a4fe13daa570df85",
+      "mode": "100644",
+      "bytes": 3386
+    },
+    {
+      "path": "quant_library/quant_utils/net_wrap.py",
+      "sha": "16210aa6b163fa1a39dc387783855d83dc941a5a",
+      "mode": "100644",
+      "bytes": 5669
+    },
+    {
+      "path": "quant_library/quant_utils/quant_calib.py",
+      "sha": "6c274c9c6a7bfeb6a90711293b0bec635946d26b",
+      "mode": "100644",
+      "bytes": 16637
+    },
+    {
+      "path": "quant_model.py",
+      "sha": "592e3340530e3e025b8c7947efaf7c57d585e0da",
+      "mode": "100644",
+      "bytes": 2417
+    },
+    {
+      "path": "scripts/zoa.sh",
+      "sha": "846ffe213f885aa99002475a7e94b34750695343",
+      "mode": "100644",
+      "bytes": 577
+    },
+    {
+      "path": "tta_library/foa.py",
+      "sha": "dec0677cde48afeacc5b9dd0f576a30991f73107",
+      "mode": "100755",
+      "bytes": 7504
+    },
+    {
+      "path": "tta_library/foa_resnet.py",
+      "sha": "33617ffbb2176c28c30a67009ec6a87c1e125698",
+      "mode": "100644",
+      "bytes": 7044
+    },
+    {
+      "path": "tta_library/t3a.py",
+      "sha": "a1084d8d8f25b23ac632663ae009efbe1a682983",
+      "mode": "100644",
+      "bytes": 4272
+    },
+    {
+      "path": "tta_library/zoa_resnet.py",
+      "sha": "a2bad924a3e7f4806a3d19021687b79b18fc9cc9",
+      "mode": "100644",
+      "bytes": 9278
+    },
+    {
+      "path": "tta_library/zoa_vit.py",
+      "sha": "be25978a97d880975536cc4eafc9523800711dec",
+      "mode": "100644",
+      "bytes": 9372
+    },
+    {
+      "path": "utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100755",
+      "bytes": 0
+    },
+    {
+      "path": "utils/cli_utils.py",
+      "sha": "6975bba6d73b3c7fce245c5fb2bbc5bcbf1bf11f",
+      "mode": "100755",
+      "bytes": 2730
+    },
+    {
+      "path": "utils/utils.py",
+      "sha": "1f1eb3af623e48d9045e7ed86472c981fafe2e96",
+      "mode": "100755",
+      "bytes": 4206
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

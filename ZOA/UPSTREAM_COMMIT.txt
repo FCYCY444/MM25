@@ -1,0 +1,6 @@
+Original source: https://github.com/DengZeshuai/ZOA
+Resolved source: https://github.com/DengZeshuai/ZOA
+Imported upstream SHA: 48305fb6b053cfc4a42f22942335464d7a398887
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
