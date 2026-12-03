@@ -1,0 +1,6 @@
+Original source: https://github.com/Muscape/S2R-COD
+Resolved source: https://github.com/Muscape/S2R-COD
+Imported upstream SHA: 7b5b9580e4b289eb5166af10aab67c7c0582a97b
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

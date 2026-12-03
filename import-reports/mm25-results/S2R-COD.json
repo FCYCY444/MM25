@@ -1,0 +1,108 @@
+{
+  "folder": "S2R-COD",
+  "repo": "Muscape/S2R-COD",
+  "resolved_repo": "Muscape/S2R-COD",
+  "status": "imported",
+  "upstream_commit": "7b5b9580e4b289eb5166af10aab67c7c0582a97b",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "27509dead7bc2c07a9e41d907ab17f28f28e645e56c831c6aa62264ebebe545a",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 14,
+  "code_file_count": 12,
+  "source_bytes": 94195,
+  "example_file": "CLS.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "CLS.py",
+      "sha": "3e2d15b1e46c93c37f1b0b6deae8741776c4ea00",
+      "mode": "100644",
+      "bytes": 5525
+    },
+    {
+      "path": "Eval/MyEval.py",
+      "sha": "2e818da92671ac5c5a093fa84bf1b6cae71b078c",
+      "mode": "100644",
+      "bytes": 8253
+    },
+    {
+      "path": "Eval/metrics.py",
+      "sha": "4901b16f616cdf45f7f8507e24fd84c64ca3a3ab",
+      "mode": "100644",
+      "bytes": 17453
+    },
+    {
+      "path": "LICENSE",
+      "sha": "b27e03ea4e1083a0e665cd5bb7f3f2148cb48013",
+      "mode": "100644",
+      "bytes": 1064
+    },
+    {
+      "path": "MyTest.py",
+      "sha": "6de568612a0d6b13fd1f5278a00397d8cddbb08c",
+      "mode": "100644",
+      "bytes": 2576
+    },
+    {
+      "path": "MyTrain.py",
+      "sha": "e1fabb7848332f8fcf95915493c1e75a3eb755d7",
+      "mode": "100644",
+      "bytes": 11046
+    },
+    {
+      "path": "README.md",
+      "sha": "871e945cc5751cb073c91f593ae8fb101fe84957",
+      "mode": "100644",
+      "bytes": 4459
+    },
+    {
+      "path": "Src/model/SINet/ResNet.py",
+      "sha": "e9b74b4d8d34deed2ecb86e284f9c1fb25b4ce77",
+      "mode": "100644",
+      "bytes": 4480
+    },
+    {
+      "path": "Src/model/SINet/SINet.py",
+      "sha": "677ce5c47e25121113b62143b36a403b95845f8a",
+      "mode": "100644",
+      "bytes": 9428
+    },
+    {
+      "path": "Src/model/SINet/SearchAttention.py",
+      "sha": "5a1e31e06046541ef673560d6854c6a03dc7e29f",
+      "mode": "100644",
+      "bytes": 1354
+    },
+    {
+      "path": "Src/model/SINetV2/Network_Res2Net_GRA_NCD.py",
+      "sha": "0eda676d3e085ed18fbd45e681e260c30caf979e",
+      "mode": "100644",
+      "bytes": 9312
+    },
+    {
+      "path": "Src/model/SINetV2/Res2Net_v1b.py",
+      "sha": "ef9e8986c516942d787db08c21b03103708d0003",
+      "mode": "100644",
+      "bytes": 8212
+    },
+    {
+      "path": "Src/utils/Dataloader.py",
+      "sha": "02a0682e6190170522c1639897f6241fb5bc5630",
+      "mode": "100644",
+      "bytes": 8136
+    },
+    {
+      "path": "Src/utils/tool.py",
+      "sha": "7632d566c40f61251a365fa411e5eac82bdd4d1c",
+      "mode": "100644",
+      "bytes": 2897
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
