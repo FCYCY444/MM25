@@ -1,0 +1,1434 @@
+{
+  "folder": "Butter",
+  "repo": "Aveiro-Lin/Butter",
+  "resolved_repo": "Aveiro-Lin/Butter",
+  "status": "imported",
+  "upstream_commit": "9800809f3f96b8bc51ed46b410b3b461145d653d",
+  "ref": "master",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "3992af77a57b6d126ab2b8d0c6b8065406e9c151bf02e25373aefb173db6e2cb",
+  "scope_paths": [],
+  "license_label": "AGPL-3.0",
+  "source_file_count": 235,
+  "code_file_count": 166,
+  "source_bytes": 2606063,
+  "example_file": "Butter-BDD100K-predict.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "0d4b744d3ff6e6b741136c29651530ec7a854bd9",
+      "mode": "100644",
+      "bytes": 2457
+    },
+    {
+      "path": "Butter-BDD100K-data.yaml",
+      "sha": "542f6ba12c3e1bd080f83cdf1072d2bc8b07d320",
+      "mode": "100644",
+      "bytes": 420
+    },
+    {
+      "path": "Butter-BDD100K-predict.py",
+      "sha": "6122d11e82cfb30166f1b12a72db1d0919346874",
+      "mode": "100644",
+      "bytes": 566
+    },
+    {
+      "path": "Butter-BDD100K-train.py",
+      "sha": "29ba3d3bde0129dcd7d31ca5944114ea3f6dff48",
+      "mode": "100644",
+      "bytes": 833
+    },
+    {
+      "path": "Butter-COCO-predict.py",
+      "sha": "206108d95bd07280960a503eaf5dc5c6251f5b75",
+      "mode": "100644",
+      "bytes": 568
+    },
+    {
+      "path": "Butter-City-predict.py",
+      "sha": "c43473ae335a8c9d3d0a750a36b769ae19769006",
+      "mode": "100644",
+      "bytes": 744
+    },
+    {
+      "path": "Butter-City-train.py",
+      "sha": "9060a0aaa0fcccefbc9e156ab51557c909a1784e",
+      "mode": "100644",
+      "bytes": 1012
+    },
+    {
+      "path": "Butter-Cityscapes-data.yaml",
+      "sha": "8ba078227e4dc4f963b2011e65adb9a6d2e011b2",
+      "mode": "100644",
+      "bytes": 410
+    },
+    {
+      "path": "Butter-KITTI-data.yaml",
+      "sha": "9bc4b437f5fd862d08d8dea15a76a5b940f1a94a",
+      "mode": "100644",
+      "bytes": 384
+    },
+    {
+      "path": "Butter-KITTI-predict.py",
+      "sha": "9d5967e5e4c6fd2a88b2cc096764cf5b372bd344",
+      "mode": "100644",
+      "bytes": 728
+    },
+    {
+      "path": "Butter-KITTI-train.py",
+      "sha": "367769269c279e1925864a12efdcdfc2c6b29fab",
+      "mode": "100644",
+      "bytes": 1007
+    },
+    {
+      "path": "Butter-coco-data.yaml",
+      "sha": "dd7c2bb43a6b93976123944567150bdf55948e4f",
+      "mode": "100644",
+      "bytes": 1829
+    },
+    {
+      "path": "Butter-coco-train.py",
+      "sha": "2074d877243ad500e9272a2beee14decb70b7078",
+      "mode": "100644",
+      "bytes": 824
+    },
+    {
+      "path": "CITATION.cff",
+      "sha": "6c294c0d9ba8fd7a2f5ce8554224285c55d60ff4",
+      "mode": "100644",
+      "bytes": 764
+    },
+    {
+      "path": "Data_Preprocessing.md",
+      "sha": "6cc9224b6b671ea74e8cd4ac914004a066b6cba1",
+      "mode": "100644",
+      "bytes": 726
+    },
+    {
+      "path": "Figure/overview.jpg",
+      "sha": "f7ba9790efc093cb2bbddda8ed42778d3ca1179e",
+      "mode": "100644",
+      "bytes": 328461
+    },
+    {
+      "path": "LICENSE",
+      "sha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+      "mode": "100644",
+      "bytes": 34523
+    },
+    {
+      "path": "README.md",
+      "sha": "d48cad43aa923775a4be1bd239f8401b2637db5d",
+      "mode": "100644",
+      "bytes": 5619
+    },
+    {
+      "path": "datasets/KITTI/kitti2yolo.py",
+      "sha": "4977a9186d87aa396898dacbda20c5ff3b9a0ad2",
+      "mode": "100644",
+      "bytes": 8282
+    },
+    {
+      "path": "datasets/KITTI/split.py",
+      "sha": "a84cda0e4a2c0ad492011a8855ba41cc5642ea33",
+      "mode": "100644",
+      "bytes": 1858
+    },
+    {
+      "path": "datasets/bdd100k/bdd100k2voc.py",
+      "sha": "19bd437b4365517b58f9c32f19719cac36edb9b0",
+      "mode": "100644",
+      "bytes": 8338
+    },
+    {
+      "path": "datasets/bdd100k/voc2yolo.py",
+      "sha": "dbab32eae55b69c9acba569bf499bf0a9e645092",
+      "mode": "100644",
+      "bytes": 2180
+    },
+    {
+      "path": "datasets/cityscapes/cityscapes2yolo.py",
+      "sha": "690f56735eb359f3992ee9ceee8302dbbc506a07",
+      "mode": "100644",
+      "bytes": 3220
+    },
+    {
+      "path": "datasets/coco/coco2yolo.py",
+      "sha": "0c029893a58b57bccc7d848adcb746c3c6d86ad1",
+      "mode": "100644",
+      "bytes": 2786
+    },
+    {
+      "path": "pyproject.toml",
+      "sha": "2545739bab02c1aa4f9650129b802fa4738dd8a3",
+      "mode": "100644",
+      "bytes": 7898
+    },
+    {
+      "path": "ultralytics/__init__.py",
+      "sha": "6ca4f423939590fb827ed46bb0463d2f21c103d2",
+      "mode": "100644",
+      "bytes": 681
+    },
+    {
+      "path": "ultralytics/cfg/__init__.py",
+      "sha": "dff25f418cb35922d91ff452aa7c81083000b552",
+      "mode": "100644",
+      "bytes": 38743
+    },
+    {
+      "path": "ultralytics/cfg/datasets/Argoverse.yaml",
+      "sha": "43755f768706f0a69ffbbba83fc6b5b97f1f1fb4",
+      "mode": "100644",
+      "bytes": 3134
+    },
+    {
+      "path": "ultralytics/cfg/datasets/DOTAv1.5.yaml",
+      "sha": "b59ff8816c16f7aec3834e24c198c7dfb82450e9",
+      "mode": "100644",
+      "bytes": 1195
+    },
+    {
+      "path": "ultralytics/cfg/datasets/DOTAv1.yaml",
+      "sha": "d1c950b995795afe9c092be8c477529e5881101b",
+      "mode": "100644",
+      "bytes": 1165
+    },
+    {
+      "path": "ultralytics/cfg/datasets/GlobalWheat2020.yaml",
+      "sha": "95749a11b46c3ac60887b9002cd42dda43df588c",
+      "mode": "100644",
+      "bytes": 2060
+    },
+    {
+      "path": "ultralytics/cfg/datasets/ImageNet.yaml",
+      "sha": "0dc344abbafaf25428d8ace6b33be02448b20f26",
+      "mode": "100644",
+      "bytes": 42507
+    },
+    {
+      "path": "ultralytics/cfg/datasets/Objects365.yaml",
+      "sha": "4994fd5f29650587188d8cd8fce0eb8a5187cde3",
+      "mode": "100644",
+      "bytes": 9323
+    },
+    {
+      "path": "ultralytics/cfg/datasets/SKU-110K.yaml",
+      "sha": "fff1baa4831b5f3c0bd7d6c2a5e1e731f7bd524b",
+      "mode": "100644",
+      "bytes": 2493
+    },
+    {
+      "path": "ultralytics/cfg/datasets/VOC.yaml",
+      "sha": "7311d8917e96b2e2d9252cd086d8b209da849727",
+      "mode": "100644",
+      "bytes": 3657
+    },
+    {
+      "path": "ultralytics/cfg/datasets/VisDrone.yaml",
+      "sha": "9c28d918769b79c9b29b5671cea750bbc302c7fd",
+      "mode": "100644",
+      "bytes": 3081
+    },
+    {
+      "path": "ultralytics/cfg/datasets/african-wildlife.yaml",
+      "sha": "eaccb1a85a3d675b2efd03c1c7ad255e3fde474f",
+      "mode": "100644",
+      "bytes": 901
+    },
+    {
+      "path": "ultralytics/cfg/datasets/brain-tumor.yaml",
+      "sha": "115532a32ed0d3e82d20d66e472bf8ccfed5dd92",
+      "mode": "100644",
+      "bytes": 827
+    },
+    {
+      "path": "ultralytics/cfg/datasets/carparts-seg.yaml",
+      "sha": "d15da6e5b2ee2d1af7c576506d3597544dad9e44",
+      "mode": "100644",
+      "bytes": 1239
+    },
+    {
+      "path": "ultralytics/cfg/datasets/coco-pose.yaml",
+      "sha": "7d71c83de472c484c95e3282515d8799f9308691",
+      "mode": "100644",
+      "bytes": 1605
+    },
+    {
+      "path": "ultralytics/cfg/datasets/coco.yaml",
+      "sha": "3bb9aacc3f41dcd9a643b52f0b50a2f037e51972",
+      "mode": "100644",
+      "bytes": 2586
+    },
+    {
+      "path": "ultralytics/cfg/datasets/coco128-seg.yaml",
+      "sha": "c8349cee6606fece417ca8d659c983ae7593d529",
+      "mode": "100644",
+      "bytes": 1966
+    },
+    {
+      "path": "ultralytics/cfg/datasets/coco128.yaml",
+      "sha": "a085f5e9a696576df298a764914525d0dcea4b98",
+      "mode": "100644",
+      "bytes": 1949
+    },
+    {
+      "path": "ultralytics/cfg/datasets/coco8-pose.yaml",
+      "sha": "68678fa76d303d8fc7f505ff9d82d85cc103e810",
+      "mode": "100644",
+      "bytes": 993
+    },
+    {
+      "path": "ultralytics/cfg/datasets/coco8-seg.yaml",
+      "sha": "42fc02b08d7bb3e7d440121a5f22991facc812a8",
+      "mode": "100644",
+      "bytes": 1897
+    },
+    {
+      "path": "ultralytics/cfg/datasets/coco8.yaml",
+      "sha": "50a1133cdc3ad0527efeb421530c26d246747cd8",
+      "mode": "100644",
+      "bytes": 1872
+    },
+    {
+      "path": "ultralytics/cfg/datasets/crack-seg.yaml",
+      "sha": "f6fe9aa2297e540c0cfa9e8338dee42d92657e9d",
+      "mode": "100644",
+      "bytes": 823
+    },
+    {
+      "path": "ultralytics/cfg/datasets/dog-pose.yaml",
+      "sha": "4dab70a59db21b897bebbb6de023881131c7b344",
+      "mode": "100644",
+      "bytes": 878
+    },
+    {
+      "path": "ultralytics/cfg/datasets/dota8.yaml",
+      "sha": "a4dbe61ca4756476608f19e11ecf2b96909ba557",
+      "mode": "100644",
+      "bytes": 1044
+    },
+    {
+      "path": "ultralytics/cfg/datasets/hand-keypoints.yaml",
+      "sha": "475a7c013794f9835606fdbbe91fdd237889cd2a",
+      "mode": "100644",
+      "bytes": 960
+    },
+    {
+      "path": "ultralytics/cfg/datasets/lvis.yaml",
+      "sha": "9a79bde621b0e730ca42b382f95f0075d7fd38f7",
+      "mode": "100644",
+      "bytes": 29691
+    },
+    {
+      "path": "ultralytics/cfg/datasets/open-images-v7.yaml",
+      "sha": "d9cad9f1d766d0c3dff35fb8c49822b3b32bd7c7",
+      "mode": "100644",
+      "bytes": 12493
+    },
+    {
+      "path": "ultralytics/cfg/datasets/package-seg.yaml",
+      "sha": "6c2a6b60babf041ce72bfcf1edcb8e9b72636bd0",
+      "mode": "100644",
+      "bytes": 833
+    },
+    {
+      "path": "ultralytics/cfg/datasets/signature.yaml",
+      "sha": "d838fd7872df819d87eb82323faa2b1c35191932",
+      "mode": "100644",
+      "bytes": 760
+    },
+    {
+      "path": "ultralytics/cfg/datasets/tiger-pose.yaml",
+      "sha": "dbcda757780f27b4919ba569eb4f14ff0aa6ce3d",
+      "mode": "100644",
+      "bytes": 896
+    },
+    {
+      "path": "ultralytics/cfg/datasets/xView.yaml",
+      "sha": "d2e957ad5e7b8cc22338622bce01ce3727946cb4",
+      "mode": "100644",
+      "bytes": 5217
+    },
+    {
+      "path": "ultralytics/cfg/default.yaml",
+      "sha": "2ef1f4284fd4368bfeafb42aa1e74decd8f11372",
+      "mode": "100644",
+      "bytes": 8342
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-112-PPHG-CBAM.yaml",
+      "sha": "2196c46422821ca400e9e736fe0e50f3cbb353fe",
+      "mode": "100644",
+      "bytes": 2153
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-4head.yaml",
+      "sha": "d7d6dc0d267b3b745f1abd008ccd4cb2f373d961",
+      "mode": "100644",
+      "bytes": 2197
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-All-BDD100K.yaml",
+      "sha": "1c9fb4c99020e44a6f59b96fc6044e933b434342",
+      "mode": "100644",
+      "bytes": 1823
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-All-COCO.yaml",
+      "sha": "63090dedf9f2a3f06b5364313d736f46ffad1511",
+      "mode": "100644",
+      "bytes": 1823
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-All-City.yaml",
+      "sha": "d33a81a875338ba188425667ad943ca419d7562f",
+      "mode": "100644",
+      "bytes": 1822
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-All-KITTI.yaml",
+      "sha": "d33a81a875338ba188425667ad943ca419d7562f",
+      "mode": "100644",
+      "bytes": 1822
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-CBAM-10.yaml",
+      "sha": "0fbbd5ab89089af225bf295cef113789cab19db7",
+      "mode": "100644",
+      "bytes": 1916
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-CBAM-11.yaml",
+      "sha": "3820a915c1ca6efa889b7e9868b605ee121de8d4",
+      "mode": "100644",
+      "bytes": 1947
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-CBAM-22.yaml",
+      "sha": "d2fb6f04d88aa1d82825a79183de1012974201d4",
+      "mode": "100644",
+      "bytes": 1949
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-FAFCE-NEW-1024.yaml",
+      "sha": "eb88011607544d4f39be19692346fa5b45e916e1",
+      "mode": "100644",
+      "bytes": 1776
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-FAFCE-NEW-PHFFNet4Head.yaml",
+      "sha": "9edbafd9efbb341f826fcb32e93f6aa96a14f70e",
+      "mode": "100644",
+      "bytes": 1781
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-FAFCE-NEW.yaml",
+      "sha": "190ff2d8323f4188fffd3273b289a63f2a1c12c6",
+      "mode": "100644",
+      "bytes": 1772
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-FAFCE.yaml",
+      "sha": "02d84b7a3e9fd420529792fa289db56d39b612a5",
+      "mode": "100644",
+      "bytes": 2025
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-Only-PHFFNet4Head.yaml",
+      "sha": "618d2904298b8d50dddb38fbfd1c58cbd6548a5f",
+      "mode": "100644",
+      "bytes": 1396
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-PHFFNet4Head-PPHG3-CBAM22.yaml",
+      "sha": "b0f97f51e3306bd7b9d5966648d4c2a8f6fb284c",
+      "mode": "100644",
+      "bytes": 2544
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-PHFFNet4Head.yaml",
+      "sha": "72237d74563ba6ef98bfd60b316086110f9d587f",
+      "mode": "100644",
+      "bytes": 2308
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-PPHG-3-CBAM-10-PHFFNet4Head.yaml",
+      "sha": "78efa777d35060d87ef83f5f24323a929f43c187",
+      "mode": "100644",
+      "bytes": 2569
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-PPHG-3-CBAM-10.yaml",
+      "sha": "ffb782888bcd1d2575b441f101a2dd4d2f637121",
+      "mode": "100644",
+      "bytes": 2151
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-PPHG-3-CBAM-22.yaml",
+      "sha": "34bee906aa1ab6f6133619fb8f9ddd05bed72e03",
+      "mode": "100644",
+      "bytes": 2152
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-PPHG-3.yaml",
+      "sha": "bcf79badaac58ffad746de44d7050be711882785",
+      "mode": "100644",
+      "bytes": 2120
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-cls.yaml",
+      "sha": "ea21e7922f8d0c04b9069faef0703ea19060198e",
+      "mode": "100644",
+      "bytes": 1329
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-test-FAFCE-2.yaml",
+      "sha": "a7862f0f3d890ef0cd86db4e65138007c2ef7860",
+      "mode": "100644",
+      "bytes": 1585
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/Butter-test-FAFCE.yaml",
+      "sha": "f2a4327a21b0274e50dc981bed97d2bd652e9570",
+      "mode": "100644",
+      "bytes": 1690
+    },
+    {
+      "path": "ultralytics/cfg/models/Butter/yolov11.yaml",
+      "sha": "6ba432a8c3e22023a206f4097f9d3f0b0df246e7",
+      "mode": "100644",
+      "bytes": 1917
+    },
+    {
+      "path": "ultralytics/cfg/solutions/default.yaml",
+      "sha": "69e430b8c3457a63b66d85267cda7d059a4846bf",
+      "mode": "100644",
+      "bytes": 1239
+    },
+    {
+      "path": "ultralytics/cfg/trackers/botsort.yaml",
+      "sha": "c15fbcd8952217b3c5c17d3376f925a228762900",
+      "mode": "100644",
+      "bytes": 918
+    },
+    {
+      "path": "ultralytics/cfg/trackers/bytetrack.yaml",
+      "sha": "7cdec59b3305eb6df793d7ef959a968ea48ea516",
+      "mode": "100644",
+      "bytes": 723
+    },
+    {
+      "path": "ultralytics/data/__init__.py",
+      "sha": "834432e23f4f424654e1c53f661ef43dd7e6174a",
+      "mode": "100644",
+      "bytes": 616
+    },
+    {
+      "path": "ultralytics/data/annotator.py",
+      "sha": "fc3b8d0765d7f9af921acc9e051f1a139770882b",
+      "mode": "100644",
+      "bytes": 3117
+    },
+    {
+      "path": "ultralytics/data/augment.py",
+      "sha": "d092e3c3703e2251a5c01be03162c929eeb5d507",
+      "mode": "100644",
+      "bytes": 120509
+    },
+    {
+      "path": "ultralytics/data/base.py",
+      "sha": "02b3b87ba8d388d159e0b3297745460afecd5d34",
+      "mode": "100644",
+      "bytes": 15168
+    },
+    {
+      "path": "ultralytics/data/build.py",
+      "sha": "df3425037cdf9f65e623a9e53e568708faa6f89f",
+      "mode": "100644",
+      "bytes": 7261
+    },
+    {
+      "path": "ultralytics/data/converter.py",
+      "sha": "e854c60de9ab609cf7ebb688510d2eed8ba779ee",
+      "mode": "100644",
+      "bytes": 24388
+    },
+    {
+      "path": "ultralytics/data/dataset.py",
+      "sha": "e9462b342b5980295c3d31a049b623677f55df45",
+      "mode": "100644",
+      "bytes": 22936
+    },
+    {
+      "path": "ultralytics/data/loaders.py",
+      "sha": "ead7d6138a6b70d53c526e91d979430be0002e9d",
+      "mode": "100644",
+      "bytes": 28449
+    },
+    {
+      "path": "ultralytics/data/scripts/download_weights.sh",
+      "sha": "87db31fe1e673146b0dbe2c3a318a01b709b7c14",
+      "mode": "100644",
+      "bytes": 568
+    },
+    {
+      "path": "ultralytics/data/scripts/get_coco.sh",
+      "sha": "780e3e0022d7355e855c921e222e26b64db2bf08",
+      "mode": "100644",
+      "bytes": 1729
+    },
+    {
+      "path": "ultralytics/data/scripts/get_coco128.sh",
+      "sha": "8260f018643af86d3944c9dbea727d8a32229eab",
+      "mode": "100644",
+      "bytes": 621
+    },
+    {
+      "path": "ultralytics/data/scripts/get_imagenet.sh",
+      "sha": "d6650a2d0983c497c9d0a4238ff7f8fd3eb2ac4d",
+      "mode": "100644",
+      "bytes": 1672
+    },
+    {
+      "path": "ultralytics/data/split_dota.py",
+      "sha": "b745b3662ce5f56bda1129e87f1a55588bca8865",
+      "mode": "100644",
+      "bytes": 10688
+    },
+    {
+      "path": "ultralytics/data/utils.py",
+      "sha": "6307c4e46bbd5f322b961ecd209129bc8d597f56",
+      "mode": "100644",
+      "bytes": 31073
+    },
+    {
+      "path": "ultralytics/engine/__init__.py",
+      "sha": "9e68dc12245afb4f72ba5f7c1227df74613a427d",
+      "mode": "100644",
+      "bytes": 42
+    },
+    {
+      "path": "ultralytics/engine/exporter.py",
+      "sha": "211282f7eee2f67f60b1ca33e12b81c6ce224d0a",
+      "mode": "100644",
+      "bytes": 67009
+    },
+    {
+      "path": "ultralytics/engine/model.py",
+      "sha": "718176726f033911cc50f417c9124b8f6f5e4c7a",
+      "mode": "100644",
+      "bytes": 51472
+    },
+    {
+      "path": "ultralytics/engine/predictor.py",
+      "sha": "ce926d825527ff529e44b6940ad449709911b326",
+      "mode": "100644",
+      "bytes": 17726
+    },
+    {
+      "path": "ultralytics/engine/results.py",
+      "sha": "8de0a2e6a1c10865b4b6d8e139598a0b4e91581e",
+      "mode": "100644",
+      "bytes": 75058
+    },
+    {
+      "path": "ultralytics/engine/trainer.py",
+      "sha": "81ad5d3c1d47a129ece29c8d2e4c2fd3e3520664",
+      "mode": "100644",
+      "bytes": 37391
+    },
+    {
+      "path": "ultralytics/engine/tuner.py",
+      "sha": "0330abb83d971e9d159c71b55f245653ee3a1f5a",
+      "mode": "100644",
+      "bytes": 11838
+    },
+    {
+      "path": "ultralytics/engine/validator.py",
+      "sha": "1f6f6912c0dcf36bb2cb836ea2f967d27d4d967d",
+      "mode": "100644",
+      "bytes": 14870
+    },
+    {
+      "path": "ultralytics/hub/__init__.py",
+      "sha": "5b1fc9faeb4c37f723f6a73a0b86fc88ea007c34",
+      "mode": "100644",
+      "bytes": 5632
+    },
+    {
+      "path": "ultralytics/hub/auth.py",
+      "sha": "a12215bb207b084cfe4dd34acc7dd04fed2d591d",
+      "mode": "100644",
+      "bytes": 5541
+    },
+    {
+      "path": "ultralytics/hub/google/__init__.py",
+      "sha": "9090297a71346f167a3a330291b36da2a3f81d23",
+      "mode": "100644",
+      "bytes": 7504
+    },
+    {
+      "path": "ultralytics/hub/session.py",
+      "sha": "89b5ddfc1e9d5aca20ed374f3b504ea4722d0d45",
+      "mode": "100644",
+      "bytes": 16411
+    },
+    {
+      "path": "ultralytics/hub/utils.py",
+      "sha": "469a1c37e7dfb80ff319953db38526f665e69070",
+      "mode": "100644",
+      "bytes": 9705
+    },
+    {
+      "path": "ultralytics/models/__init__.py",
+      "sha": "aff620a9a92955b60566fd772339fbce7d027bf4",
+      "mode": "100644",
+      "bytes": 265
+    },
+    {
+      "path": "ultralytics/models/fastsam/__init__.py",
+      "sha": "7be2ba1edfaa2e49546bc14af51915f90332b28f",
+      "mode": "100644",
+      "bytes": 203
+    },
+    {
+      "path": "ultralytics/models/fastsam/model.py",
+      "sha": "4e3f44f83781002ae40f405b7b400ecf3f930bab",
+      "mode": "100644",
+      "bytes": 2008
+    },
+    {
+      "path": "ultralytics/models/fastsam/predict.py",
+      "sha": "0fbe16ffe972b863715a26639f96f5935bb48d02",
+      "mode": "100644",
+      "bytes": 7481
+    },
+    {
+      "path": "ultralytics/models/fastsam/utils.py",
+      "sha": "0f41b1ad4cbf437d3469c75115a7648f2cfcce54",
+      "mode": "100644",
+      "bytes": 714
+    },
+    {
+      "path": "ultralytics/models/fastsam/val.py",
+      "sha": "9014b27a767eefc4cc0e692f00c9a020456edbfe",
+      "mode": "100644",
+      "bytes": 1967
+    },
+    {
+      "path": "ultralytics/models/nas/__init__.py",
+      "sha": "b095a050bad9d7b8d56b4776ec8f51351a2d41f3",
+      "mode": "100644",
+      "bytes": 179
+    },
+    {
+      "path": "ultralytics/models/nas/model.py",
+      "sha": "bc0ccc5942dd4989e48f805892e9dd6247c10493",
+      "mode": "100644",
+      "bytes": 3234
+    },
+    {
+      "path": "ultralytics/models/nas/predict.py",
+      "sha": "1978f395bc4fb89b448ccb4f5001ea83d4e1a629",
+      "mode": "100644",
+      "bytes": 2096
+    },
+    {
+      "path": "ultralytics/models/nas/val.py",
+      "sha": "c4fb73b699b2b21b28850d103706955e7841721b",
+      "mode": "100644",
+      "bytes": 1695
+    },
+    {
+      "path": "ultralytics/models/rtdetr/__init__.py",
+      "sha": "172c74b45cc8b70a274266ebdbf3b996f29c15b6",
+      "mode": "100644",
+      "bytes": 197
+    },
+    {
+      "path": "ultralytics/models/rtdetr/model.py",
+      "sha": "440df1798fe6bbe4995450dbacc6990c9f1b5f0a",
+      "mode": "100644",
+      "bytes": 1988
+    },
+    {
+      "path": "ultralytics/models/rtdetr/predict.py",
+      "sha": "492254356d915f302c41f196f3e29639c2336f48",
+      "mode": "100644",
+      "bytes": 3568
+    },
+    {
+      "path": "ultralytics/models/rtdetr/train.py",
+      "sha": "962aeaf9bcf03b8ab2606731b6e91b9d8d4e0d58",
+      "mode": "100644",
+      "bytes": 3847
+    },
+    {
+      "path": "ultralytics/models/rtdetr/val.py",
+      "sha": "6ecc1d2c8cc8ce27fc1cd5c484be90644ab87f55",
+      "mode": "100644",
+      "bytes": 5566
+    },
+    {
+      "path": "ultralytics/models/sam/__init__.py",
+      "sha": "a29f5cb3f3c953cbe0bd24970a763e96578ecfe4",
+      "mode": "100644",
+      "bytes": 176
+    },
+    {
+      "path": "ultralytics/models/sam/amg.py",
+      "sha": "55db3e011cbbee5a06351d2da7d11fa9f701ddbf",
+      "mode": "100644",
+      "bytes": 8709
+    },
+    {
+      "path": "ultralytics/models/sam/build.py",
+      "sha": "cee5133a0914d7b7098ad414ce56f1fb34324ec9",
+      "mode": "100644",
+      "bytes": 12487
+    },
+    {
+      "path": "ultralytics/models/sam/model.py",
+      "sha": "e685dc4e4fdcbec73f2b03d19cd50f398b3eb4d2",
+      "mode": "100644",
+      "bytes": 7382
+    },
+    {
+      "path": "ultralytics/models/sam/modules/__init__.py",
+      "sha": "9e68dc12245afb4f72ba5f7c1227df74613a427d",
+      "mode": "100644",
+      "bytes": 42
+    },
+    {
+      "path": "ultralytics/models/sam/modules/blocks.py",
+      "sha": "026443c69fab78dd42962d88880d47606d9d946a",
+      "mode": "100644",
+      "bytes": 45919
+    },
+    {
+      "path": "ultralytics/models/sam/modules/decoders.py",
+      "sha": "7c27ca176b5a70204d91e355fd636113bb06ec47",
+      "mode": "100644",
+      "bytes": 25830
+    },
+    {
+      "path": "ultralytics/models/sam/modules/encoders.py",
+      "sha": "7fa7b405d33f39f1c1617ca1b4b0dc243b4cc4c8",
+      "mode": "100644",
+      "bytes": 34824
+    },
+    {
+      "path": "ultralytics/models/sam/modules/memory_attention.py",
+      "sha": "b55b0730274aedd92cba130693569bf0ad9f1c50",
+      "mode": "100644",
+      "bytes": 9722
+    },
+    {
+      "path": "ultralytics/models/sam/modules/sam.py",
+      "sha": "7bfd7166152046a1da07556d6e9187e8c934b11f",
+      "mode": "100644",
+      "bytes": 53102
+    },
+    {
+      "path": "ultralytics/models/sam/modules/tiny_encoder.py",
+      "sha": "d036ab987453bc02a30bcd896f7ae238a89b27d9",
+      "mode": "100644",
+      "bytes": 41332
+    },
+    {
+      "path": "ultralytics/models/sam/modules/transformer.py",
+      "sha": "5cc0b02f7f19643e2a50343a3bd3b088fa21ee83",
+      "mode": "100644",
+      "bytes": 16081
+    },
+    {
+      "path": "ultralytics/models/sam/modules/utils.py",
+      "sha": "8bfb13760d9619f78e03b5ad66fd1b5e739285c4",
+      "mode": "100644",
+      "bytes": 12315
+    },
+    {
+      "path": "ultralytics/models/sam/predict.py",
+      "sha": "a83159080fbe51a05b4dffdef6dc9ad84caaab0c",
+      "mode": "100644",
+      "bytes": 40444
+    },
+    {
+      "path": "ultralytics/models/utils/__init__.py",
+      "sha": "9e68dc12245afb4f72ba5f7c1227df74613a427d",
+      "mode": "100644",
+      "bytes": 42
+    },
+    {
+      "path": "ultralytics/models/utils/loss.py",
+      "sha": "a42b13413fdd6ef9959da0ac6b7c31f3dfc0799c",
+      "mode": "100644",
+      "bytes": 15840
+    },
+    {
+      "path": "ultralytics/models/utils/ops.py",
+      "sha": "51dba006c8d16ec96b72ce4f63be5e0021932335",
+      "mode": "100644",
+      "bytes": 13221
+    },
+    {
+      "path": "ultralytics/models/yolo/__init__.py",
+      "sha": "8d9aedfecb836c159c935d290b38b149cbd8e21e",
+      "mode": "100644",
+      "bytes": 247
+    },
+    {
+      "path": "ultralytics/models/yolo/classify/__init__.py",
+      "sha": "ca92f892de42f1857c9205fc68848b7c76b56506",
+      "mode": "100644",
+      "bytes": 355
+    },
+    {
+      "path": "ultralytics/models/yolo/classify/predict.py",
+      "sha": "596931a176ae4a636a562e3f86de925ce74ea43d",
+      "mode": "100644",
+      "bytes": 2444
+    },
+    {
+      "path": "ultralytics/models/yolo/classify/train.py",
+      "sha": "9ff353858bad0a642b5531fdc95df8f5b97767c7",
+      "mode": "100644",
+      "bytes": 6273
+    },
+    {
+      "path": "ultralytics/models/yolo/classify/val.py",
+      "sha": "e54f04118a24532600037eedb1cd3750f329d5a1",
+      "mode": "100644",
+      "bytes": 4909
+    },
+    {
+      "path": "ultralytics/models/yolo/detect/__init__.py",
+      "sha": "5f3e62c18626a5221daaa93c6789ffbb903d3c6b",
+      "mode": "100644",
+      "bytes": 229
+    },
+    {
+      "path": "ultralytics/models/yolo/detect/predict.py",
+      "sha": "136f988299498e9d1159a6614f4b57895ec3519a",
+      "mode": "100644",
+      "bytes": 1471
+    },
+    {
+      "path": "ultralytics/models/yolo/detect/train.py",
+      "sha": "606b9fb92bc7c5e53e7c8c648a9830b308bf4f94",
+      "mode": "100644",
+      "bytes": 6702
+    },
+    {
+      "path": "ultralytics/models/yolo/detect/val.py",
+      "sha": "31f0fdc0b8db7f2d77a9118c71787491308163b0",
+      "mode": "100644",
+      "bytes": 15144
+    },
+    {
+      "path": "ultralytics/models/yolo/model.py",
+      "sha": "63819603991806634742f0419df188c8b6f8fc5f",
+      "mode": "100644",
+      "bytes": 4233
+    },
+    {
+      "path": "ultralytics/models/yolo/obb/__init__.py",
+      "sha": "f60349a79d1e5f08f203a055aa884a1d51af9705",
+      "mode": "100644",
+      "bytes": 193
+    },
+    {
+      "path": "ultralytics/models/yolo/obb/predict.py",
+      "sha": "19308cb6c44291ead785b16b3bdf660476d391ba",
+      "mode": "100644",
+      "bytes": 2037
+    },
+    {
+      "path": "ultralytics/models/yolo/obb/train.py",
+      "sha": "18def219748b696ee4a5f427ea5398b0777eed15",
+      "mode": "100644",
+      "bytes": 1473
+    },
+    {
+      "path": "ultralytics/models/yolo/obb/val.py",
+      "sha": "93bb2bfabb2d0805f1a50d48650a0902127c56e0",
+      "mode": "100644",
+      "bytes": 9329
+    },
+    {
+      "path": "ultralytics/models/yolo/pose/__init__.py",
+      "sha": "d56694301f11a587fc9c50a6c08c67c781212d8d",
+      "mode": "100644",
+      "bytes": 199
+    },
+    {
+      "path": "ultralytics/models/yolo/pose/predict.py",
+      "sha": "c9d0a23a6fefac5f1fc6e552cf6e88f8113186b7",
+      "mode": "100644",
+      "bytes": 2365
+    },
+    {
+      "path": "ultralytics/models/yolo/pose/train.py",
+      "sha": "e52f449cf82345072e6396428398e855bea14b7d",
+      "mode": "100644",
+      "bytes": 2926
+    },
+    {
+      "path": "ultralytics/models/yolo/pose/val.py",
+      "sha": "12d812a7f8dd0505d667b26dbd19cff69470f0ad",
+      "mode": "100644",
+      "bytes": 12382
+    },
+    {
+      "path": "ultralytics/models/yolo/segment/__init__.py",
+      "sha": "ec1ac7991a9222a6cc9739954b45d34ecf06e09e",
+      "mode": "100644",
+      "bytes": 247
+    },
+    {
+      "path": "ultralytics/models/yolo/segment/predict.py",
+      "sha": "736e03ebe4b3c23cda6d1700c1ab50795450788b",
+      "mode": "100644",
+      "bytes": 2468
+    },
+    {
+      "path": "ultralytics/models/yolo/segment/train.py",
+      "sha": "f5b25ed6115a4b7ae99afc077c8df321b5e65ed9",
+      "mode": "100644",
+      "bytes": 2298
+    },
+    {
+      "path": "ultralytics/models/yolo/segment/val.py",
+      "sha": "d8fe4aae97649b560ff1353b050940070b1b9ebe",
+      "mode": "100644",
+      "bytes": 14052
+    },
+    {
+      "path": "ultralytics/models/yolo/world/__init__.py",
+      "sha": "1d401999cdf6d0ac5e8dcaa9964d606cabef0492",
+      "mode": "100644",
+      "bytes": 103
+    },
+    {
+      "path": "ultralytics/models/yolo/world/train.py",
+      "sha": "5fffd0974c8578783fb0b3cf0931a4eeaf7fee8a",
+      "mode": "100644",
+      "bytes": 3686
+    },
+    {
+      "path": "ultralytics/models/yolo/world/train_world.py",
+      "sha": "df26986d9c519d7effdb561d04a15a43f3d2193c",
+      "mode": "100644",
+      "bytes": 4857
+    },
+    {
+      "path": "ultralytics/nn/FAFCE.py",
+      "sha": "2a17aa3cf6a4a73335ca0824c05814385b701fb1",
+      "mode": "100644",
+      "bytes": 19039
+    },
+    {
+      "path": "ultralytics/nn/FAFCE_Bi_FPN.py",
+      "sha": "91336c9844336d63fd4e8130004c79c0090c9898",
+      "mode": "100644",
+      "bytes": 901
+    },
+    {
+      "path": "ultralytics/nn/PHFFNet.py",
+      "sha": "1cd381bc19e408ea2e20a08df91e0ecaa9dbd937",
+      "mode": "100644",
+      "bytes": 9655
+    },
+    {
+      "path": "ultralytics/nn/PHFFNetHead.py",
+      "sha": "bf78973ce0400434860c461de958c6e81a39a5de",
+      "mode": "100644",
+      "bytes": 18456
+    },
+    {
+      "path": "ultralytics/nn/PPHGNetV2.py",
+      "sha": "1a4966330213b04cf74923e75353044fe9abe08b",
+      "mode": "100644",
+      "bytes": 12001
+    },
+    {
+      "path": "ultralytics/nn/ZCBAM.py",
+      "sha": "4321f1dfb441aed8d54ec2b4c332243778718cdb",
+      "mode": "100644",
+      "bytes": 2003
+    },
+    {
+      "path": "ultralytics/nn/__init__.py",
+      "sha": "6905d34988d4ffec204fc3aced9a6f58e8ef727a",
+      "mode": "100644",
+      "bytes": 587
+    },
+    {
+      "path": "ultralytics/nn/autobackend.py",
+      "sha": "60b9f6389ab1d1ac5209a47bd63fdb0ee36d7ac0",
+      "mode": "100644",
+      "bytes": 35625
+    },
+    {
+      "path": "ultralytics/nn/modules/__init__.py",
+      "sha": "a840c5a71ae1ad17b43ab681348fb7be0acf5e9c",
+      "mode": "100644",
+      "bytes": 2625
+    },
+    {
+      "path": "ultralytics/nn/modules/activation.py",
+      "sha": "aaf636e7625f72d10851b85e26eee7047ca69aae",
+      "mode": "100644",
+      "bytes": 895
+    },
+    {
+      "path": "ultralytics/nn/modules/block.py",
+      "sha": "08188b6e7a7e049929e4ae33b7c2545ffe50009c",
+      "mode": "100644",
+      "bytes": 41851
+    },
+    {
+      "path": "ultralytics/nn/modules/conv.py",
+      "sha": "bc587d2ff1f1e75abbe3071299246278a5e283d3",
+      "mode": "100644",
+      "bytes": 12747
+    },
+    {
+      "path": "ultralytics/nn/modules/head.py",
+      "sha": "face5c71d803d33f6ca8d3bee28a09f031d7268d",
+      "mode": "100644",
+      "bytes": 27891
+    },
+    {
+      "path": "ultralytics/nn/modules/transformer.py",
+      "sha": "bae008ac6c28c65cf49ce6baded1f75bfa3dd6c1",
+      "mode": "100644",
+      "bytes": 18069
+    },
+    {
+      "path": "ultralytics/nn/modules/utils.py",
+      "sha": "a7c86391c42f3a5412e47d3cff010b30aa321d64",
+      "mode": "100644",
+      "bytes": 3195
+    },
+    {
+      "path": "ultralytics/nn/tasks.py",
+      "sha": "177f80c73e338c5fe9054817c3ab25cabe10ffba",
+      "mode": "100644",
+      "bytes": 51243
+    },
+    {
+      "path": "ultralytics/solutions/__init__.py",
+      "sha": "9de61edce2f221314f3dad89dde4ddf9c693fd97",
+      "mode": "100644",
+      "bytes": 711
+    },
+    {
+      "path": "ultralytics/solutions/ai_gym.py",
+      "sha": "68e36976275d8e036844ce033c4efc3682acef5a",
+      "mode": "100644",
+      "bytes": 5232
+    },
+    {
+      "path": "ultralytics/solutions/analytics.py",
+      "sha": "9be192448c58b4fd84afd9cbaba7d571cc8f170c",
+      "mode": "100644",
+      "bytes": 11535
+    },
+    {
+      "path": "ultralytics/solutions/distance_calculation.py",
+      "sha": "608aa97d7e415a5ae456139c07addcabea45272b",
+      "mode": "100644",
+      "bytes": 5461
+    },
+    {
+      "path": "ultralytics/solutions/heatmap.py",
+      "sha": "c9dd80879833b39c6ccf57c2ffbfe43d766cf7b3",
+      "mode": "100644",
+      "bytes": 5449
+    },
+    {
+      "path": "ultralytics/solutions/object_counter.py",
+      "sha": "94e7d87caa69b75baa284c77bf5acef357d9f5a2",
+      "mode": "100644",
+      "bytes": 9976
+    },
+    {
+      "path": "ultralytics/solutions/parking_management.py",
+      "sha": "a62de995244df661debe504968975a035546b183",
+      "mode": "100644",
+      "bytes": 11198
+    },
+    {
+      "path": "ultralytics/solutions/queue_management.py",
+      "sha": "ca0acb14f84ce038ea4db127e4261054be6b2b2c",
+      "mode": "100644",
+      "bytes": 4881
+    },
+    {
+      "path": "ultralytics/solutions/region_counter.py",
+      "sha": "03575100d58a2e62ef89f916bdb911a53fc14c38",
+      "mode": "100644",
+      "bytes": 4947
+    },
+    {
+      "path": "ultralytics/solutions/solutions.py",
+      "sha": "ba3f1ec2cc840378a82551fb3dd732e4d12cba5a",
+      "mode": "100644",
+      "bytes": 7275
+    },
+    {
+      "path": "ultralytics/solutions/speed_estimation.py",
+      "sha": "0c4bc5f057e0527d98e1136d23871f4718b091e8",
+      "mode": "100644",
+      "bytes": 4936
+    },
+    {
+      "path": "ultralytics/solutions/streamlit_inference.py",
+      "sha": "dcae3add764805b5fbc9048551c203c29b6ccd37",
+      "mode": "100644",
+      "bytes": 5701
+    },
+    {
+      "path": "ultralytics/trackers/README.md",
+      "sha": "3743d5374c54f75ec33699d45a9b70fde9ec1e54",
+      "mode": "100644",
+      "bytes": 13532
+    },
+    {
+      "path": "ultralytics/trackers/__init__.py",
+      "sha": "bf51b8df699ea74019fcdad2018019cb3b5176e8",
+      "mode": "100644",
+      "bytes": 227
+    },
+    {
+      "path": "ultralytics/trackers/basetrack.py",
+      "sha": "f3baaf4e4be936ae41695c5d41032000b729c107",
+      "mode": "100644",
+      "bytes": 4423
+    },
+    {
+      "path": "ultralytics/trackers/bot_sort.py",
+      "sha": "1f10dc7f59e004390aefb3f4038c33a8a6e88fe6",
+      "mode": "100644",
+      "bytes": 10494
+    },
+    {
+      "path": "ultralytics/trackers/byte_tracker.py",
+      "sha": "31637de920ce05c9b505b9c06f3ee9d5180bf60b",
+      "mode": "100644",
+      "bytes": 20818
+    },
+    {
+      "path": "ultralytics/trackers/track.py",
+      "sha": "b0103cf98e2ea49c645c3df29403b35ac391a221",
+      "mode": "100644",
+      "bytes": 3874
+    },
+    {
+      "path": "ultralytics/trackers/utils/__init__.py",
+      "sha": "9e68dc12245afb4f72ba5f7c1227df74613a427d",
+      "mode": "100644",
+      "bytes": 42
+    },
+    {
+      "path": "ultralytics/trackers/utils/gmc.py",
+      "sha": "3619057fa72974d99bd7fcfd3cbcf6e8864043b2",
+      "mode": "100644",
+      "bytes": 14557
+    },
+    {
+      "path": "ultralytics/trackers/utils/kalman_filter.py",
+      "sha": "d103d0bb112f142bd7f08d5ca724b27efd005973",
+      "mode": "100644",
+      "bytes": 21349
+    },
+    {
+      "path": "ultralytics/trackers/utils/matching.py",
+      "sha": "f969f1126af8d1b22b4cf1a490652cd4ace3db60",
+      "mode": "100644",
+      "bytes": 7162
+    },
+    {
+      "path": "ultralytics/utils/__init__.py",
+      "sha": "a2540c6b85c9b45b8d21ea9d6a26b9cb96466d39",
+      "mode": "100644",
+      "bytes": 49159
+    },
+    {
+      "path": "ultralytics/utils/autobatch.py",
+      "sha": "0c3e8e4bd022eba83b097e39b6389644d950e370",
+      "mode": "100644",
+      "bytes": 4594
+    },
+    {
+      "path": "ultralytics/utils/benchmarks.py",
+      "sha": "e65d128876b9585ff326a74c7c1e9396952d335b",
+      "mode": "100644",
+      "bytes": 25625
+    },
+    {
+      "path": "ultralytics/utils/callbacks/__init__.py",
+      "sha": "116babe9b7f0d7fd2a71a2a366f778bb9dd6bb79",
+      "mode": "100644",
+      "bytes": 214
+    },
+    {
+      "path": "ultralytics/utils/callbacks/base.py",
+      "sha": "98b20256e527631b24021df7d38e61a674e0a488",
+      "mode": "100644",
+      "bytes": 5775
+    },
+    {
+      "path": "ultralytics/utils/callbacks/clearml.py",
+      "sha": "05c518d0b605f91cd9ca4971e6c49efc2b270703",
+      "mode": "100644",
+      "bytes": 5933
+    },
+    {
+      "path": "ultralytics/utils/callbacks/comet.py",
+      "sha": "ef6e88c3f1b8f99252a397decb5679f5b2e3d4b6",
+      "mode": "100644",
+      "bytes": 15018
+    },
+    {
+      "path": "ultralytics/utils/callbacks/dvc.py",
+      "sha": "ab51dc52946dd89f34485f48d0d92c133b7c98e3",
+      "mode": "100644",
+      "bytes": 5045
+    },
+    {
+      "path": "ultralytics/utils/callbacks/hub.py",
+      "sha": "fbcd1667efd5b322a699c2cbe1bb31df7434836c",
+      "mode": "100644",
+      "bytes": 3997
+    },
+    {
+      "path": "ultralytics/utils/callbacks/mlflow.py",
+      "sha": "8e2d30f9030898fce80b179d07bcdb0f6d69f54e",
+      "mode": "100644",
+      "bytes": 5396
+    },
+    {
+      "path": "ultralytics/utils/callbacks/neptune.py",
+      "sha": "978a445bd206a467d90c92bddb689bab2327f1dc",
+      "mode": "100644",
+      "bytes": 3813
+    },
+    {
+      "path": "ultralytics/utils/callbacks/raytune.py",
+      "sha": "d92dc3221c3fef894b0f087644facae2d216ab41",
+      "mode": "100644",
+      "bytes": 700
+    },
+    {
+      "path": "ultralytics/utils/callbacks/tensorboard.py",
+      "sha": "5f4e0f02604ec6d624108b13b79fddde5d2c9a6d",
+      "mode": "100644",
+      "bytes": 4167
+    },
+    {
+      "path": "ultralytics/utils/callbacks/wb.py",
+      "sha": "0898a293339a298e9fc8df1e53f086927c4c40db",
+      "mode": "100644",
+      "bytes": 7058
+    },
+    {
+      "path": "ultralytics/utils/checks.py",
+      "sha": "3a8201a54e1ab65545a505b779e094bcc736bf31",
+      "mode": "100644",
+      "bytes": 29582
+    },
+    {
+      "path": "ultralytics/utils/dist.py",
+      "sha": "ff980967fb94beb85c7841c5655a7a88c280419c",
+      "mode": "100644",
+      "bytes": 2358
+    },
+    {
+      "path": "ultralytics/utils/downloads.py",
+      "sha": "be182f40b28d77c07af5c1377e3caf3a1cb9483f",
+      "mode": "100644",
+      "bytes": 21974
+    },
+    {
+      "path": "ultralytics/utils/errors.py",
+      "sha": "86aee1d90aac4f088bedf00bd7f225d47cae071f",
+      "mode": "100644",
+      "bytes": 816
+    },
+    {
+      "path": "ultralytics/utils/files.py",
+      "sha": "059e95886efa2becaffb45987d91764deb1585e5",
+      "mode": "100644",
+      "bytes": 8224
+    },
+    {
+      "path": "ultralytics/utils/instance.py",
+      "sha": "d18bdb612c3e90c8a42f8874e57df32f6a5da4c0",
+      "mode": "100644",
+      "bytes": 16252
+    },
+    {
+      "path": "ultralytics/utils/loss.py",
+      "sha": "94038aefec8460bb102a54bc7ff970343c68cdbd",
+      "mode": "100644",
+      "bytes": 34174
+    },
+    {
+      "path": "ultralytics/utils/metrics.py",
+      "sha": "2b80c02fe11702581913170026ef7cb20a23a410",
+      "mode": "100644",
+      "bytes": 53918
+    },
+    {
+      "path": "ultralytics/utils/ops.py",
+      "sha": "b76168f95e5518d89f13ddf9a60c62c6eca896f3",
+      "mode": "100644",
+      "bytes": 32888
+    },
+    {
+      "path": "ultralytics/utils/patches.py",
+      "sha": "e9ba5dfb309af81b12a3ce332f67abf4d55d3ced",
+      "mode": "100644",
+      "bytes": 3270
+    },
+    {
+      "path": "ultralytics/utils/plotting.py",
+      "sha": "6e257634d7c2f34436f759d43b07e9bd41c2398a",
+      "mode": "100644",
+      "bytes": 61089
+    },
+    {
+      "path": "ultralytics/utils/tal.py",
+      "sha": "eec2a3b2d2c4c021b4b2c0f905d8a5575a97fbbf",
+      "mode": "100644",
+      "bytes": 18470
+    },
+    {
+      "path": "ultralytics/utils/torch_utils.py",
+      "sha": "4bacc79adb35aa568fd246538cdab4ced423da02",
+      "mode": "100644",
+      "bytes": 32070
+    },
+    {
+      "path": "ultralytics/utils/triton.py",
+      "sha": "3f873a6fafcde12f7ea797852ddef14e585d6eff",
+      "mode": "100644",
+      "bytes": 3936
+    },
+    {
+      "path": "ultralytics/utils/tuner.py",
+      "sha": "165c788a7523561071740b1d8ad9bba758854592",
+      "mode": "100644",
+      "bytes": 6198
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

@@ -1,0 +1,6 @@
+Original source: https://github.com/Aveiro-Lin/Butter
+Resolved source: https://github.com/Aveiro-Lin/Butter
+Imported upstream SHA: 9800809f3f96b8bc51ed46b410b3b461145d653d
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
