@@ -1,0 +1,6 @@
+Original source: https://github.com/Maricalce/UIS-Mamba
+Resolved source: https://github.com/Maricalce/UIS-Mamba
+Imported upstream SHA: bff3b8f36c6b3f8edd21e380507f0c3c59a3e25a
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
