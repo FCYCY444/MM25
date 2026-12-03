@@ -1,0 +1,801 @@
+{
+  "version": 1,
+  "target": "FCYCY444/MM25",
+  "checked_on": "2026-12-03",
+  "records": [
+    {
+      "repo": "RicePasteM/Dome-DETR",
+      "folder": "Dome-DETR",
+      "paper_ids": [
+        "MM25-0016"
+      ],
+      "titles": [
+        "Dome-DETR: DETR with Density-Oriented Feature-Query Manipulation for Efficient Tiny Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "master",
+      "resolved_repo": "RicePasteM/Dome-DETR",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "MM25-0016\n\nDome-DETR: DETR with Density-Oriented Feature-Query Manipulation for Efficient Tiny Object Detection\n\n- 检测实现。先看密度前景提取、查询初始化和训练配置。 [作者仓库](https://github.com/RicePasteM/Dome-DETR)\n- 查看 [run.sh](https://github.com/RicePasteM/Dome-DETR/blob/master/run.sh)、[train.py](https://github.com/RicePasteM/Dome-DETR/blob/master/train.py)、[configs](https://github.com/RicePasteM/Dome-DETR/tree/master/configs)。[Apache-2.0](https://github.com/RicePasteM/Dome-DETR/blob/master/LICENSE)。"
+      }
+    },
+    {
+      "repo": "Aveiro-Lin/Butter",
+      "folder": "Butter",
+      "paper_ids": [
+        "MM25-0017"
+      ],
+      "titles": [
+        "Butter: Frequency Consistency and Hierarchical Fusion for Autonomous Driving Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "master",
+      "resolved_repo": "Aveiro-Lin/Butter",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "MM25-0017\n\nButter: Frequency Consistency and Hierarchical Fusion for Autonomous Driving Object Detection\n\n- 检测实现。先看频域一致性组件、颈部融合与训练入口。 [作者仓库](https://github.com/Aveiro-Lin/Butter)\n- 查看 [Butter-City-train.py](https://github.com/Aveiro-Lin/Butter/blob/master/Butter-City-train.py)、[Butter-coco-train.py](https://github.com/Aveiro-Lin/Butter/blob/master/Butter-coco-train.py)、[datasets](https://github.com/Aveiro-Lin/Butter/tree/master/datasets)。[GPL-3.0](https://github.com/Aveiro-Lin/Butter/blob/master/LICENSE)。"
+      }
+    },
+    {
+      "repo": "qinhongda8/OPCD",
+      "folder": "OPCD",
+      "paper_ids": [
+        "MM25-0025"
+      ],
+      "titles": [
+        "Object-Preserving Counterfactual Diffusion Augmentation for Single-Domain Generalized Object Detection"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "qinhongda8/OPCD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "MM25-0025\n\nObject-Preserving Counterfactual Diffusion Augmentation for Single-Domain Generalized Object Detection\n\n- 部分增强实现。作者说明当前主要提供获取目标掩膜阶段，生成和随机插入还依赖原训练流程。 [作者仓库](https://github.com/qinhongda8/OPCD)\n- 查看 [OCA.py](https://github.com/qinhongda8/OPCD/blob/main/OCA.py)、[object_mask.py](https://github.com/qinhongda8/OPCD/blob/main/object_mask.py)、[OCA_demo_data](https://github.com/qinhongda8/OPCD/tree/main/OCA_demo_data)。[Apache-2.0](https://github.com/qinhongda8/OPCD/blob/main/LICENSE)。",
+        "叶面斑块": "MM25-0025\n\nObject-Preserving Counterfactual Diffusion Augmentation for Single-Domain Generalized Object Detection\n\n- 部分增强实现。作者说明当前主要提供获取目标掩膜阶段，生成和随机插入还依赖原训练流程。 [作者仓库](https://github.com/qinhongda8/OPCD)\n- 查看 [OCA.py](https://github.com/qinhongda8/OPCD/blob/main/OCA.py)、[object_mask.py](https://github.com/qinhongda8/OPCD/blob/main/object_mask.py)、[OCA_demo_data](https://github.com/qinhongda8/OPCD/tree/main/OCA_demo_data)。[Apache-2.0](https://github.com/qinhongda8/OPCD/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "startracker0/Boost",
+      "folder": "Boost",
+      "paper_ids": [
+        "MM25-0019"
+      ],
+      "titles": [
+        "Boosting Single-Domain Generalized Object Detection via Vision-Language Knowledge Interaction"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "startracker0/Boost",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "MM25-0019\n\nBoosting Single-Domain Generalized Object Detection via Vision-Language Knowledge Interaction\n\n- 训练实现。核对区域交互、原型训练配置和验证脚本。 [作者仓库](https://github.com/startracker0/Boost)\n- 查看 [test.sh](https://github.com/startracker0/Boost/blob/main/test.sh)、[train_dwd.sh](https://github.com/startracker0/Boost/blob/main/train_dwd.sh)、[configs](https://github.com/startracker0/Boost/tree/main/configs)。[Apache-2.0](https://github.com/startracker0/Boost/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "Med-Process/DS-Det",
+      "folder": "DS-Det",
+      "paper_ids": [
+        "MM25-0035"
+      ],
+      "titles": [
+        "DS-Det: Single-Query Paradigm and Attention Disentangled Learning for Flexible Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "Med-Process/DS-Det",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "MM25-0035\n\nDS-Det: Single-Query Paradigm and Attention Disentangled Learning for Flexible Object Detection\n\n- 检测实现。训练入口及 DSDet 配置适合核对匹配和解码器。 [作者仓库](https://github.com/Med-Process/DS-Det)\n- 查看 [main.py](https://github.com/Med-Process/DS-Det/blob/main/main.py)、[engine.py](https://github.com/Med-Process/DS-Det/blob/main/engine.py)、[config/DSDet](https://github.com/Med-Process/DS-Det/tree/main/config/DSDet)。[Apache-2.0](https://github.com/Med-Process/DS-Det/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "pywin/SeMi",
+      "folder": "SeMi",
+      "paper_ids": [
+        "MM25-0057"
+      ],
+      "titles": [
+        "SeMi: When Imbalanced Semi-Supervised Learning Meets Mining Hard Examples"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "pywin/SeMi",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "MM25-0057\n\nSeMi: When Imbalanced Semi-Supervised Learning Meets Mining Hard Examples\n\n- 半监督训练实现。训练入口可用于核对难例选取与置信历史。 [作者仓库](https://github.com/pywin/SeMi)\n- 查看 [train_semi.py](https://github.com/pywin/SeMi/blob/main/train_semi.py)、[dataset](https://github.com/pywin/SeMi/tree/main/dataset)、[models](https://github.com/pywin/SeMi/tree/main/models)。[MIT](https://github.com/pywin/SeMi/blob/main/LICENSE)。",
+        "叶面斑块": "MM25-0057\n\nSeMi: When Imbalanced Semi-Supervised Learning Meets Mining Hard Examples\n\n- 半监督训练实现。训练入口可用于核对难例选取与置信历史。 [作者仓库](https://github.com/pywin/SeMi)\n- 查看 [train_semi.py](https://github.com/pywin/SeMi/blob/main/train_semi.py)、[dataset](https://github.com/pywin/SeMi/tree/main/dataset)、[models](https://github.com/pywin/SeMi/tree/main/models)。[MIT](https://github.com/pywin/SeMi/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "mlvccn/SAKD_ActionRec",
+      "folder": "SAKD_ActionRec",
+      "paper_ids": [
+        "MM25-0062"
+      ],
+      "titles": [
+        "Sample-level Adaptive Knowledge Distillation for Action Recognition"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "mlvccn/SAKD_ActionRec",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "MM25-0062\n\nSample-level Adaptive Knowledge Distillation for Action Recognition\n\n- 蒸馏训练实现。关注样本级难度权重，原训练任务为动作识别。 [作者仓库](https://github.com/mlvccn/SAKD_ActionRec)\n- 查看 [utils.py](https://github.com/mlvccn/SAKD_ActionRec/blob/main/utils.py)、[slowfast.py](https://github.com/mlvccn/SAKD_ActionRec/blob/main/slowfast.py)、[config](https://github.com/mlvccn/SAKD_ActionRec/tree/main/config)。许可证待核实。",
+        "叶面斑块": "MM25-0062\n\nSample-level Adaptive Knowledge Distillation for Action Recognition\n\n- 蒸馏训练实现。关注样本级难度权重，原训练任务为动作识别。 [作者仓库](https://github.com/mlvccn/SAKD_ActionRec)\n- 查看 [utils.py](https://github.com/mlvccn/SAKD_ActionRec/blob/main/utils.py)、[slowfast.py](https://github.com/mlvccn/SAKD_ActionRec/blob/main/slowfast.py)、[config](https://github.com/mlvccn/SAKD_ActionRec/tree/main/config)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "xulsh8/FlickCD",
+      "folder": "FlickCD",
+      "paper_ids": [
+        "MM25-0072"
+      ],
+      "titles": [
+        "Pushing Trade-Off Boundaries: Compact yet Effective Remote Sensing Change Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "xulsh8/FlickCD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "MM25-0072\n\nPushing Trade-Off Boundaries: Compact yet Effective Remote Sensing Change Detection\n\n- 轻量模型实现。查看模型目录和训练入口，识别能用标准算子替换的组件。 [作者仓库](https://github.com/xulsh8/FlickCD)\n- 查看 [train.py](https://github.com/xulsh8/FlickCD/blob/main/train.py)、[trainAndtest.sh](https://github.com/xulsh8/FlickCD/blob/main/trainAndtest.sh)、[model](https://github.com/xulsh8/FlickCD/tree/main/model)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "Gray-OREO/MST-Distill",
+      "folder": "MST-Distill",
+      "paper_ids": [
+        "MM25-0185"
+      ],
+      "titles": [
+        "MST-Distill: Mixture of Specialized Teachers for Cross-Modal Knowledge Distillation"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "Gray-OREO/MST-Distill",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "MM25-0185\n\nMST-Distill: Mixture of Specialized Teachers for Cross-Modal Knowledge Distillation\n\n- 蒸馏训练实现。关注教师路由与学生训练入口。 [作者仓库](https://github.com/Gray-OREO/MST-Distill)\n- 查看 [main-S.py](https://github.com/Gray-OREO/MST-Distill/blob/main/main-S.py)、[main-T.py](https://github.com/Gray-OREO/MST-Distill/blob/main/main-T.py)、[KD_methods](https://github.com/Gray-OREO/MST-Distill/tree/main/KD_methods)。[MIT](https://github.com/Gray-OREO/MST-Distill/blob/main/LICENSE)。",
+        "叶面斑块": "MM25-0185\n\nMST-Distill: Mixture of Specialized Teachers for Cross-Modal Knowledge Distillation\n\n- 蒸馏训练实现。关注教师路由与学生训练入口。 [作者仓库](https://github.com/Gray-OREO/MST-Distill)\n- 查看 [main-S.py](https://github.com/Gray-OREO/MST-Distill/blob/main/main-S.py)、[main-T.py](https://github.com/Gray-OREO/MST-Distill/blob/main/main-T.py)、[KD_methods](https://github.com/Gray-OREO/MST-Distill/tree/main/KD_methods)。[MIT](https://github.com/Gray-OREO/MST-Distill/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "DengZeshuai/ZOA",
+      "folder": "ZOA",
+      "paper_ids": [
+        "MM25-0563"
+      ],
+      "titles": [
+        "Test-Time Model Adaptation for Quantized Neural Networks"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "DengZeshuai/ZOA",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "MM25-0563\n\nTest-Time Model Adaptation for Quantized Neural Networks\n\n- 量化模型适应实现。可对照零阶适应和量化模块。 [作者仓库](https://github.com/DengZeshuai/ZOA)\n- 查看 [main.py](https://github.com/DengZeshuai/ZOA/blob/main/main.py)、[quant_model.py](https://github.com/DengZeshuai/ZOA/blob/main/quant_model.py)、[dataset](https://github.com/DengZeshuai/ZOA/tree/main/dataset)。[MIT](https://github.com/DengZeshuai/ZOA/blob/main/LICENSE)。",
+        "叶面斑块": "MM25-0563\n\nTest-Time Model Adaptation for Quantized Neural Networks\n\n- 量化模型适应实现。可对照零阶适应和量化模块。 [作者仓库](https://github.com/DengZeshuai/ZOA)\n- 查看 [main.py](https://github.com/DengZeshuai/ZOA/blob/main/main.py)、[quant_model.py](https://github.com/DengZeshuai/ZOA/blob/main/quant_model.py)、[dataset](https://github.com/DengZeshuai/ZOA/tree/main/dataset)。[MIT](https://github.com/DengZeshuai/ZOA/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "Lqm26/ESOD",
+      "folder": "ESOD",
+      "paper_ids": [
+        "MM25-0059"
+      ],
+      "titles": [
+        "ESOD: Event-Based Small Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "Lqm26/ESOD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "MM25-0059\n\nESOD: Event-Based Small Object Detection\n\n- 模型组件。作者仓库含模型与可变形 Transformer 源码，另有事件数据链接。 [作者仓库](https://github.com/Lqm26/ESOD)\n- 查看 [Defor transformer.py](https://github.com/Lqm26/ESOD/blob/main/model/Defor_transformer.py)、[ESOD model.py](https://github.com/Lqm26/ESOD/blob/main/model/ESOD_model.py)、[model](https://github.com/Lqm26/ESOD/tree/main/model)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "White-cat-ed/HyUOD",
+      "folder": "HyUOD",
+      "paper_ids": [
+        "MM25-0256"
+      ],
+      "titles": [
+        "Physics-Coupled Frequency Dynamic Adaptation Network for Domain Generalized Underwater Object Detection"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "master",
+      "resolved_repo": "White-cat-ed/HyUOD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "MM25-0256\n\nPhysics-Coupled Frequency Dynamic Adaptation Network for Domain Generalized Underwater Object Detection\n\n- 检测实现。从多频调制模块和训练配置入手。 [作者仓库](https://github.com/White-cat-ed/HyUOD)\n- 查看 [train.py](https://github.com/White-cat-ed/HyUOD/blob/master/train.py)、[val.py](https://github.com/White-cat-ed/HyUOD/blob/master/val.py)、[tests](https://github.com/White-cat-ed/HyUOD/tree/master/tests)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "shangwei5/M2AENet",
+      "folder": "M2AENet",
+      "paper_ids": [
+        "MM25-0616"
+      ],
+      "titles": [
+        "Motion-Aware Adaptive Pixel Pruning for Efficient Local Motion Deblurring"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "shangwei5/M2AENet",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "MM25-0616\n\nMotion-Aware Adaptive Pixel Pruning for Efficient Local Motion Deblurring\n\n- 图像恢复实现。查看局部剪除和掩膜感知卷积相关配置。 [作者仓库](https://github.com/shangwei5/M2AENet)\n- 查看 [M2AENet_test_gopro.py](https://github.com/shangwei5/M2AENet/blob/main/M2AENet_test_gopro.py)、[M2AENet_test_reloblur.py](https://github.com/shangwei5/M2AENet/blob/main/M2AENet_test_reloblur.py)、[configs](https://github.com/shangwei5/M2AENet/tree/main/configs)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "BNU-ERC-ITEA/DeflareMamba",
+      "folder": "DeflareMamba",
+      "paper_ids": [
+        "MM25-0650"
+      ],
+      "titles": [
+        "DeflareMamba: Hierarchical Vision Mamba for Contextually Consistent Lens Flare Removal"
+      ],
+      "directions": [
+        "冠层图",
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "BNU-ERC-ITEA/DeflareMamba",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "MM25-0650\n\nDeflareMamba: Hierarchical Vision Mamba for Contextually Consistent Lens Flare Removal\n\n- 图像恢复实现。用测试脚本核对去光晕开销及接口。 [作者仓库](https://github.com/BNU-ERC-ITEA/DeflareMamba)\n- 查看 [evaluate.py](https://github.com/BNU-ERC-ITEA/DeflareMamba/blob/main/evaluate.py)、[test_large.py](https://github.com/BNU-ERC-ITEA/DeflareMamba/blob/main/test_large.py)、[scripts](https://github.com/BNU-ERC-ITEA/DeflareMamba/tree/main/scripts)。许可证待核实。",
+        "叶面斑块": "MM25-0650\n\nDeflareMamba: Hierarchical Vision Mamba for Contextually Consistent Lens Flare Removal\n\n- 图像恢复实现。用测试脚本核对去光晕开销及接口。 [作者仓库](https://github.com/BNU-ERC-ITEA/DeflareMamba)\n- 查看 [evaluate.py](https://github.com/BNU-ERC-ITEA/DeflareMamba/blob/main/evaluate.py)、[test_large.py](https://github.com/BNU-ERC-ITEA/DeflareMamba/blob/main/test_large.py)、[scripts](https://github.com/BNU-ERC-ITEA/DeflareMamba/tree/main/scripts)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "BienLuky/DilateQuant",
+      "folder": "DilateQuant",
+      "paper_ids": [
+        "MM25-0688"
+      ],
+      "titles": [
+        "DilateQuant: Accurate and Efficient Quantization-Aware Training for Diffusion Models via Weight Dilation"
+      ],
+      "directions": [
+        "冠层图"
+      ],
+      "ref": "main",
+      "resolved_repo": "BienLuky/DilateQuant",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "冠层图": "MM25-0688\n\nDilateQuant: Accurate and Efficient Quantization-Aware Training for Diffusion Models via Weight Dilation\n\n- 量化感知训练实现。查看权重扩张和位宽配置，原实现面向扩散网络。 [作者仓库](https://github.com/BienLuky/DilateQuant)\n- 查看 [configs](https://github.com/BienLuky/DilateQuant/tree/main/configs)、[models](https://github.com/BienLuky/DilateQuant/tree/main/models)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "Muscape/S2R-COD",
+      "folder": "S2R-COD",
+      "paper_ids": [
+        "MM25-0685"
+      ],
+      "titles": [
+        "Synthetic-to-Real Camouflaged Object Detection"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "Muscape/S2R-COD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-0685\n\nSynthetic-to-Real Camouflaged Object Detection\n\n- 训练及评估实现。对照合成数据和无标注真图的学生教师流程。 [作者仓库](https://github.com/Muscape/S2R-COD)\n- 查看 [MyTest.py](https://github.com/Muscape/S2R-COD/blob/main/MyTest.py)、[MyTrain.py](https://github.com/Muscape/S2R-COD/blob/main/MyTrain.py)、[Eval](https://github.com/Muscape/S2R-COD/tree/main/Eval)。[MIT](https://github.com/Muscape/S2R-COD/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "lingboboo/DENSE",
+      "folder": "DENSE",
+      "paper_ids": [
+        "MM25-0866"
+      ],
+      "titles": [
+        "Counting by Points: Density-Guided Weakly-Supervised Nuclei Segmentation in Histopathological Images"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "lingboboo/DENSE",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-0866\n\nCounting by Points: Density-Guided Weakly-Supervised Nuclei Segmentation in Histopathological Images\n\n- 点监督分割实现。查看点到密度图生成及 DeNSe 训练入口。 [作者仓库](https://github.com/lingboboo/DENSE)\n- 查看 [gen den map.py](https://github.com/lingboboo/DENSE/blob/main/datamodel/gen_den_map.py)、[nuclei segmentation](https://github.com/lingboboo/DENSE/tree/main/nuclei_segmentation)、[configs](https://github.com/lingboboo/DENSE/tree/main/configs)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "FengheTan9/Mobile-U-ViT",
+      "folder": "Mobile-U-ViT",
+      "paper_ids": [
+        "MM25-0914"
+      ],
+      "titles": [
+        "Mobile U-ViT: Revisiting large kernel and U-shaped ViT for efficient medical image segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "FengheTan9/Mobile-U-ViT",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-0914\n\nMobile U-ViT: Revisiting large kernel and U-shaped ViT for efficient medical image segmentation\n\n- 轻量分割实现。查看骨干、级联解码和模型配置。 [作者仓库](https://github.com/FengheTan9/Mobile-U-ViT)\n- 查看 [main.py](https://github.com/FengheTan9/Mobile-U-ViT/blob/main/main.py)、[split.py](https://github.com/FengheTan9/Mobile-U-ViT/blob/main/split.py)、[network](https://github.com/FengheTan9/Mobile-U-ViT/tree/main/network)。[Apache-2.0](https://github.com/FengheTan9/Mobile-U-ViT/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "ILoveACM-MM/RoDeCon-Net",
+      "folder": "RoDeCon-Net",
+      "paper_ids": [
+        "MM25-1019"
+      ],
+      "titles": [
+        "Rodecon-net: Medical Image Segmentation via Robust Decoupling and Contrast-enhanced Fusion"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "ILoveACM-MM/RoDeCon-Net",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-1019\n\nRodecon-net: Medical Image Segmentation via Robust Decoupling and Contrast-enhanced Fusion\n\n- 分割实现。查看前景、背景与不确定区域的网络分支。 [作者仓库](https://github.com/ILoveACM-MM/RoDeCon-Net)\n- 查看 [test.py](https://github.com/ILoveACM-MM/RoDeCon-Net/blob/main/test.py)、[train.py](https://github.com/ILoveACM-MM/RoDeCon-Net/blob/main/train.py)、[dataset](https://github.com/ILoveACM-MM/RoDeCon-Net/tree/main/dataset)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "ChunyanWang1/DGKD-WLSS",
+      "folder": "DGKD-WLSS",
+      "paper_ids": [
+        "MM25-1108"
+      ],
+      "titles": [
+        "Diffusion-Guided Knowledge Distillation for Weakly-Supervised Low-Light Semantic Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "ChunyanWang1/DGKD-WLSS",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-1108\n\nDiffusion-Guided Knowledge Distillation for Weakly-Supervised Low-Light Semantic Segmentation\n\n- 分割蒸馏实现。可核对模型和评估代码，低光扩散教师优先用于离线训练。 [作者仓库](https://github.com/ChunyanWang1/DGKD-WLSS)\n- 查看 [eval.py](https://github.com/ChunyanWang1/DGKD-WLSS/blob/main/eval.py)、[eval_seg.py](https://github.com/ChunyanWang1/DGKD-WLSS/blob/main/eval_seg.py)、[dataset](https://github.com/ChunyanWang1/DGKD-WLSS/tree/main/dataset)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "Maricalce/UIS-Mamba",
+      "folder": "UIS-Mamba",
+      "paper_ids": [
+        "MM25-0041"
+      ],
+      "titles": [
+        "UIS-Mamba: Exploring Mamba for Underwater Instance Segmentation via Dynamic Tree Scan and Hidden State Weaken"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "Maricalce/UIS-Mamba",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-0041\n\nUIS-Mamba: Exploring Mamba for Underwater Instance Segmentation via Dynamic Tree Scan and Hidden State Weaken\n\n- 实例分割实现。可定位模块和配置，迁移时先看动态扫描与背景状态。 [作者仓库](https://github.com/Maricalce/UIS-Mamba)\n- 查看 [model.py](https://github.com/Maricalce/UIS-Mamba/blob/main/model.py)、[configs](https://github.com/Maricalce/UIS-Mamba/tree/main/configs)。[Apache-2.0](https://github.com/Maricalce/UIS-Mamba/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "Karl1109/LIDAR-Mamba",
+      "folder": "LIDAR-Mamba",
+      "paper_ids": [
+        "MM25-0209"
+      ],
+      "titles": [
+        "LIDAR: Lightweight Adaptive Cue-Aware Fusion Vision Mamba for Multimodal Segmentation of Structural Cracks"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "Karl1109/LIDAR-Mamba",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-0209\n\nLIDAR: Lightweight Adaptive Cue-Aware Fusion Vision Mamba for Multimodal Segmentation of Structural Cracks\n\n- 分割实现。查看实现与配置，先追踪扫描和双域融合模块。 [作者仓库](https://github.com/Karl1109/LIDAR-Mamba)\n- 查看 [main.py](https://github.com/Karl1109/LIDAR-Mamba/blob/main/main.py)、[test.py](https://github.com/Karl1109/LIDAR-Mamba/blob/main/test.py)、[datasets](https://github.com/Karl1109/LIDAR-Mamba/tree/main/datasets)。[Apache-2.0](https://github.com/Karl1109/LIDAR-Mamba/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "dilamei/FMS-Net",
+      "folder": "FMS-Net",
+      "paper_ids": [
+        "MM25-0225"
+      ],
+      "titles": [
+        "Frequency Meets Semantics: Text-Visual Fusion with Directional Spectral Enhancement for Salient Object Detection in Optical Remote Sensing Images"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "dilamei/FMS-Net",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-0225\n\nFrequency Meets Semantics: Text-Visual Fusion with Directional Spectral Enhancement for Salient Object Detection in Optical Remote Sensing Images\n\n- 显著分割实现。查看方向频域增强与训练模型。 [作者仓库](https://github.com/dilamei/FMS-Net)\n- 查看 [test.py](https://github.com/dilamei/FMS-Net/blob/main/test.py)、[train.py](https://github.com/dilamei/FMS-Net/blob/main/train.py)、[model](https://github.com/dilamei/FMS-Net/tree/main/model)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "bogao-code/Free_Mask",
+      "folder": "Free_Mask",
+      "paper_ids": [
+        "MM25-0453"
+      ],
+      "titles": [
+        "Free-Mask: A Novel Paradigm of Integration Between the Segmentation Diffusion Model and Image Editing"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "bogao-code/Free_Mask",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-0453\n\nFree-Mask: A Novel Paradigm of Integration Between the Segmentation Diffusion Model and Image Editing\n\n- 生成数据工具。关注样本选择和生成增强流程，训练前人工核对掩膜。 [作者仓库](https://github.com/bogao-code/Free_Mask)\n- 查看 [sample_select.py](https://github.com/bogao-code/Free_Mask/blob/main/sample_select.py)、[class_relation.py](https://github.com/bogao-code/Free_Mask/blob/main/class_relation.py)、[FOPA](https://github.com/bogao-code/Free_Mask/tree/main/FOPA)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "lgwplay/FSCDiff",
+      "folder": "FSCDiff",
+      "paper_ids": [
+        "MM25-0686"
+      ],
+      "titles": [
+        "FSCDiff: Fourier-Spatial Entangled Conditional Diffusion model for Underwater Salient Object Detection"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "lgwplay/FSCDiff",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-0686\n\nFSCDiff: Fourier-Spatial Entangled Conditional Diffusion model for Underwater Salient Object Detection\n\n- 模型与训练文件。子目录可定位模型和训练代码，子目录说明沿用 CamoDiffusion，复现前应核对 FSCDiff 对应配置。 [作者仓库](https://github.com/lgwplay/FSCDiff)\n- 查看 [net.py](https://github.com/lgwplay/FSCDiff/blob/main/FSCDiff-main/model/net.py)、[train.py](https://github.com/lgwplay/FSCDiff/blob/main/FSCDiff-main/train.py)、[FSCDiff-main](https://github.com/lgwplay/FSCDiff/tree/main/FSCDiff-main)。[Apache-2.0](https://github.com/lgwplay/FSCDiff/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "akafourteenSeven/Anom-DINO",
+      "folder": "Anom-DINO",
+      "paper_ids": [
+        "MM25-0834"
+      ],
+      "titles": [
+        "OoDDINO:A Multi-level Framework for Anomaly Segmentation on Complex Road Scenes"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "akafourteenSeven/Anom-DINO",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-0834\n\nOoDDINO:A Multi-level Framework for Anomaly Segmentation on Complex Road Scenes\n\n- 异常分割实现。作者链接重定向至 Anom-DINO，入口可定位异常区域推理和训练。 [作者仓库](https://github.com/akafourteenSeven/Anom-DINO)\n- 查看 [train_adt.py](https://github.com/akafourteenSeven/Anom-DINO/blob/main/train_adt.py)、[inferenece_ra.py](https://github.com/akafourteenSeven/Anom-DINO/blob/main/inferenece_ra.py)、[configs](https://github.com/akafourteenSeven/Anom-DINO/tree/main/configs)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "guobaoxiao/SAM-TTT",
+      "folder": "SAM-TTT",
+      "paper_ids": [
+        "MM25-0978"
+      ],
+      "titles": [
+        "SAM-TTT: Segment Anything Model via Reverse Parameter Configuration and Test-Time Training for Camouflaged Object Detection"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "guobaoxiao/SAM-TTT",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-0978\n\nSAM-TTT: Segment Anything Model via Reverse Parameter Configuration and Test-Time Training for Camouflaged Object Detection\n\n- 分割适配实现。查看 SAM 调参和推理入口。 [作者仓库](https://github.com/guobaoxiao/SAM-TTT)\n- 查看 [My_Train.py](https://github.com/guobaoxiao/SAM-TTT/blob/main/My_Train.py)、[Inference.py](https://github.com/guobaoxiao/SAM-TTT/blob/main/Inference.py)、[MSCAF_COD_evaluation](https://github.com/guobaoxiao/SAM-TTT/tree/main/MSCAF_COD_evaluation)。[Apache-2.0](https://github.com/guobaoxiao/SAM-TTT/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "bbdjj/CGCOD",
+      "folder": "CGCOD",
+      "paper_ids": [
+        "MM25-1013"
+      ],
+      "titles": [
+        "CGCOD: Class-Guided Camouflaged Object Detection"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "bbdjj/CGCOD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-1013\n\nCGCOD: Class-Guided Camouflaged Object Detection\n\n- 伪装分割实现。查看训练入口和类别引导模块。 [作者仓库](https://github.com/bbdjj/CGCOD)\n- 查看 [etest.py](https://github.com/bbdjj/CGCOD/blob/main/etest.py)、[train.py](https://github.com/bbdjj/CGCOD/blob/main/train.py)、[CGNet](https://github.com/bbdjj/CGCOD/tree/main/CGNet)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "ljm198134/TVGTANet",
+      "folder": "TVGTANet",
+      "paper_ids": [
+        "MM25-1093"
+      ],
+      "titles": [
+        "Textual and Visual Guided Task Adaptation for Source-Free Cross-Domain Few-Shot Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "ljm198134/TVGTANet",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-1093\n\nTextual and Visual Guided Task Adaptation for Source-Free Cross-Domain Few-Shot Segmentation\n\n- 任务适配实现。查看轻量注意力适配器及评估入口。 [作者仓库](https://github.com/ljm198134/TVGTANet)\n- 查看 [main.py](https://github.com/ljm198134/TVGTANet/blob/main/main.py)、[core](https://github.com/ljm198134/TVGTANet/tree/main/core)、[eval](https://github.com/ljm198134/TVGTANet/tree/main/eval)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "Evergreen0929/EEMTL",
+      "folder": "EEMTL",
+      "paper_ids": [
+        "MM25-0080"
+      ],
+      "titles": [
+        "Multi-Task Label Discovery via Hierarchical Task Tokens for Partially Annotated Dense Predictions"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "Evergreen0929/EEMTL",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-0080\n\nMulti-Task Label Discovery via Hierarchical Task Tokens for Partially Annotated Dense Predictions\n\n- 部分标注联合训练实现。同仓库含 BridgeNet 和 HiTTs。论文《Multi-Task Label Discovery》对应 HiTTs 目录。 [作者仓库](https://github.com/Evergreen0929/EEMTL)\n- 查看 [HiTTs](https://github.com/Evergreen0929/EEMTL/tree/main/HiTTs)、[BridgeNet](https://github.com/Evergreen0929/EEMTL/tree/main/BridgeNet)。[MIT](https://github.com/Evergreen0929/EEMTL/blob/main/LICENSE)。"
+      }
+    },
+    {
+      "repo": "lixinHUST/Gated-Conditional-Diffusion-Model",
+      "folder": "Gated-Conditional-Diffusion-Model",
+      "paper_ids": [
+        "MM25-0467"
+      ],
+      "titles": [
+        "Joint Holistic and Lesion Controllable Mammogram Synthesis via Gated Conditional Diffusion Model"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "resolved_repo": "lixinHUST/Gated-Conditional-Diffusion-Model",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-0467\n\nJoint Holistic and Lesion Controllable Mammogram Synthesis via Gated Conditional Diffusion Model\n\n- 生成数据实现。查看软掩膜条件和数据配置。 [作者仓库](https://github.com/lixinHUST/Gated-Conditional-Diffusion-Model)\n- 查看 [main.py](https://github.com/lixinHUST/Gated-Conditional-Diffusion-Model/blob/master/main.py)、[train.sh](https://github.com/lixinHUST/Gated-Conditional-Diffusion-Model/blob/master/train.sh)、[configs](https://github.com/lixinHUST/Gated-Conditional-Diffusion-Model/tree/master/configs)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "1e12Leon/RemoteSAM",
+      "folder": "RemoteSAM",
+      "paper_ids": [
+        "MM25-0879"
+      ],
+      "titles": [
+        "RemoteSAM: Towards Segment Anything for Earth Observation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "master",
+      "resolved_repo": "1e12Leon/RemoteSAM",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-0879\n\nRemoteSAM: Towards Segment Anything for Earth Observation\n\n- 遥感分割实现。可借鉴自动掩膜流程和切片训练入口。 [作者仓库](https://github.com/1e12Leon/RemoteSAM)\n- 查看 [train.py](https://github.com/1e12Leon/RemoteSAM/blob/master/train.py)、[args.py](https://github.com/1e12Leon/RemoteSAM/blob/master/args.py)、[lib](https://github.com/1e12Leon/RemoteSAM/tree/master/lib)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "ycyinchao/RDVP-MSD",
+      "folder": "RDVP-MSD",
+      "paper_ids": [
+        "MM25-0948"
+      ],
+      "titles": [
+        "Stepwise Decomposition and Dual-stream Focus: A Novel Approach for Training-free Camouflaged Object Segmentation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "ycyinchao/RDVP-MSD",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-0948\n\nStepwise Decomposition and Dual-stream Focus: A Novel Approach for Training-free Camouflaged Object Segmentation\n\n- 离线标注实现。查看训练免调的提示与掩膜流程。 [作者仓库](https://github.com/ycyinchao/RDVP-MSD)\n- 查看 [main.py](https://github.com/ycyinchao/RDVP-MSD/blob/main/main.py)、[demo.ipynb](https://github.com/ycyinchao/RDVP-MSD/blob/main/demo.ipynb)、[config](https://github.com/ycyinchao/RDVP-MSD/tree/main/config)。许可证待核实。"
+      }
+    },
+    {
+      "repo": "Genera1Z/DIAS",
+      "folder": "DIAS",
+      "paper_ids": [
+        "MM25-0994"
+      ],
+      "titles": [
+        "Slot Attention with Re-Initialization and Self-Distillation"
+      ],
+      "directions": [
+        "叶面斑块"
+      ],
+      "ref": "main",
+      "resolved_repo": "Genera1Z/DIAS",
+      "scope_paths": [],
+      "license_checks": [],
+      "license_label": "unverified",
+      "decision": "link_only",
+      "license_notes": "尚未完成许可核验；不得视为源码已导入。",
+      "source_entries": {
+        "叶面斑块": "MM25-0994\n\nSlot Attention with Re-Initialization and Self-Distillation\n\n- 槽分割实现。查看 DIAS 槽初始化与训练入口。 [作者仓库](https://github.com/Genera1Z/DIAS)\n- 查看 [eval.py](https://github.com/Genera1Z/DIAS/blob/main/eval.py)、[train.py](https://github.com/Genera1Z/DIAS/blob/main/train.py)、[config-dias](https://github.com/Genera1Z/DIAS/tree/main/config-dias)。[MIT](https://github.com/Genera1Z/DIAS/blob/main/LICENSE)。"
+      }
+    }
+  ]
+}
