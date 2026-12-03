@@ -1,0 +1,6 @@
+Original source: https://github.com/qinhongda8/OPCD
+Resolved source: https://github.com/qinhongda8/OPCD
+Imported upstream SHA: 9d3573b751e47c8840dc1bd6082080fe4f5c4f65
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
