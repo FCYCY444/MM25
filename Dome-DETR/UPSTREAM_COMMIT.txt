@@ -1,0 +1,6 @@
+Original source: https://github.com/RicePasteM/Dome-DETR
+Resolved source: https://github.com/RicePasteM/Dome-DETR
+Imported upstream SHA: 2dde3bc1946a3e9fad9abd0612b59fc39bd6b861
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

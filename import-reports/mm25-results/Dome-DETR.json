@@ -1,0 +1,1782 @@
+{
+  "folder": "Dome-DETR",
+  "repo": "RicePasteM/Dome-DETR",
+  "resolved_repo": "RicePasteM/Dome-DETR",
+  "status": "imported",
+  "upstream_commit": "2dde3bc1946a3e9fad9abd0612b59fc39bd6b861",
+  "ref": "master",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "7186e7a624f43c2001a9bf130ca9d589597920aff111e421882e43ff58833a79",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 293,
+  "code_file_count": 134,
+  "source_bytes": 34602554,
+  "example_file": "train.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".DS_Store",
+      "sha": "a9d1b0e915ae0145d2fb5b59b235224a684cd0df",
+      "mode": "100644",
+      "bytes": 6148
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug-report-中文版本-.md",
+      "sha": "0d0f5f48fce00073f2d9d227cade79cb46e873ed",
+      "mode": "100644",
+      "bytes": 1134
+    },
+    {
+      "path": ".sync.ffs_db",
+      "sha": "b4584fa8c7adf2c16f61ba56388adb2b05da2a36",
+      "mode": "100644",
+      "bytes": 1939
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "sha": "37c57e1be9c62e4a1273ce21bf2de8c213897585",
+      "mode": "100644",
+      "bytes": 5229
+    },
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "ca23acacf188c720e9209b1d13ef86236d1cfe0d",
+      "mode": "100644",
+      "bytes": 6264
+    },
+    {
+      "path": "configs/dataset/aitod_detection.yml",
+      "sha": "d7258f2fdfae293840e92a37f84c74cc50c8d045",
+      "mode": "100644",
+      "bytes": 975
+    },
+    {
+      "path": "configs/dataset/coco_detection.yml",
+      "sha": "78d07ee0afbc1e6940bc3300a4014233b522eeab",
+      "mode": "100644",
+      "bytes": 882
+    },
+    {
+      "path": "configs/dataset/visdrone_detection.yml",
+      "sha": "a4d6f15fb8e6a3096c358fb0533dbc512b50632e",
+      "mode": "100644",
+      "bytes": 2012
+    },
+    {
+      "path": "configs/dome/Dome-L-AITOD.yml",
+      "sha": "5ec2f3186f470e0184d8403f0e96a2a0c7bfe296",
+      "mode": "100644",
+      "bytes": 1664
+    },
+    {
+      "path": "configs/dome/Dome-L-VisDrone.yml",
+      "sha": "2eeb004a927ae05d5f9772921870800f7f05ad48",
+      "mode": "100644",
+      "bytes": 1669
+    },
+    {
+      "path": "configs/dome/Dome-M-AITOD.yml",
+      "sha": "d91b474467066fd2573ee97b340c0a0b118ea0ed",
+      "mode": "100644",
+      "bytes": 1657
+    },
+    {
+      "path": "configs/dome/Dome-M-VisDrone.yml",
+      "sha": "f35e3952bf1a2409b5861d085987c897252d77fe",
+      "mode": "100644",
+      "bytes": 1660
+    },
+    {
+      "path": "configs/dome/Dome-S-AITOD.yml",
+      "sha": "9cc93ea3d2cb1eb0143dbb78c5844f19c782c2ee",
+      "mode": "100644",
+      "bytes": 1659
+    },
+    {
+      "path": "configs/dome/Dome-S-VisDrone.yml",
+      "sha": "2ddfb719628f1d709e6caaebe8263e024edce904",
+      "mode": "100644",
+      "bytes": 1663
+    },
+    {
+      "path": "configs/dome/include/dataloader.yml",
+      "sha": "2b78dc72f23c0b47a8a94c0228efa36a79796e05",
+      "mode": "100644",
+      "bytes": 1099
+    },
+    {
+      "path": "configs/dome/include/dome_hgnetv2.yml",
+      "sha": "868f3d027c5794ab946dd123b1fd85db8d2577d8",
+      "mode": "100644",
+      "bytes": 1441
+    },
+    {
+      "path": "configs/dome/include/optimizer.yml",
+      "sha": "4a416a95686d27ef6417fca0c25fb7b2a7fc3403",
+      "mode": "100644",
+      "bytes": 522
+    },
+    {
+      "path": "configs/runtime.yml",
+      "sha": "004a27c674c771d7d4a67ec1992897b5abe57916",
+      "mode": "100644",
+      "bytes": 234
+    },
+    {
+      "path": "dist_test.sh",
+      "sha": "f362eaf77704f61ba1fef661453ca08a77a9d11f",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "dist_train.sh",
+      "sha": "d6f2184350af77bb89c765d50279e5fc3820c8e8",
+      "mode": "100644",
+      "bytes": 322
+    },
+    {
+      "path": "inference.sh",
+      "sha": "a5d6e82dcbfff32fd353d6dd49e7ebdb3c230355",
+      "mode": "100644",
+      "bytes": 435
+    },
+    {
+      "path": "logs/.DS_Store",
+      "sha": "5008ddfcf53c02e82d7eee2e57c38e5672ef89f6",
+      "mode": "100644",
+      "bytes": 6148
+    },
+    {
+      "path": "logs/Dome-L-AITOD-20260112_162005.log",
+      "sha": "182fc9f4bd4c70934880e34c0f7f010c41d13a1b",
+      "mode": "100644",
+      "bytes": 6364144
+    },
+    {
+      "path": "logs/Dome-L-VisDrone-20260313_111659.log",
+      "sha": "15561783ce0b7205ae3d8ac0ae9274e8f02bc7f5",
+      "mode": "100644",
+      "bytes": 3109405
+    },
+    {
+      "path": "logs/Dome-M-AITOD-20260109_111347.log",
+      "sha": "67e11d7acc613b6645eee2f2fb2c0c032a04b115",
+      "mode": "100644",
+      "bytes": 7763265
+    },
+    {
+      "path": "logs/Dome-M-VisDrone-20260313_100546.log",
+      "sha": "251b433efee59e22e4ab642d57875a1eb11c8ddd",
+      "mode": "100644",
+      "bytes": 2471272
+    },
+    {
+      "path": "logs/Dome-S-AITOD-20260118_225531.log",
+      "sha": "e311c0c802f6fda0754333fbe20cd26c6b837465",
+      "mode": "100644",
+      "bytes": 5465755
+    },
+    {
+      "path": "logs/Dome-S-VisDrone-20260412_121040.log",
+      "sha": "74c7c812decc52414ed6abc08526bc94bf5088b8",
+      "mode": "100644",
+      "bytes": 2474283
+    },
+    {
+      "path": "reference/convert_weight.py",
+      "sha": "6dd3207064fcda2b14c2a9ef58f375d1984965ac",
+      "mode": "100644",
+      "bytes": 926
+    },
+    {
+      "path": "reference/safe_training.sh",
+      "sha": "d268e4f4e9074095333409670ee45feeac1eac10",
+      "mode": "100644",
+      "bytes": 2757
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "361aabc603617a4f0ca5fb19e2e3842db736540f",
+      "mode": "100644",
+      "bytes": 150
+    },
+    {
+      "path": "run.sh",
+      "sha": "e1a50bb0ccfd042a467d9672cfc61c7452d839f6",
+      "mode": "100644",
+      "bytes": 68
+    },
+    {
+      "path": "src/__init__.py",
+      "sha": "3ad908f243191218a1f06b026bc78e135f022693",
+      "mode": "100644",
+      "bytes": 130
+    },
+    {
+      "path": "src/__pycache__/__init__.cpython-310.pyc",
+      "sha": "8951cde989d25662501cd223410820cbc5a99ba1",
+      "mode": "100644",
+      "bytes": 321
+    },
+    {
+      "path": "src/__pycache__/__init__.cpython-311.pyc",
+      "sha": "d86401d1afb69d7f277c25854c4f0e2da98d4d29",
+      "mode": "100644",
+      "bytes": 379
+    },
+    {
+      "path": "src/core/__init__.py",
+      "sha": "b0d0211af95568baae4098f510b57873c69162ff",
+      "mode": "100644",
+      "bytes": 274
+    },
+    {
+      "path": "src/core/__pycache__/__init__.cpython-310.pyc",
+      "sha": "13f9c203f3e2a8c7dec8ed1e50af0022f322b2d1",
+      "mode": "100644",
+      "bytes": 505
+    },
+    {
+      "path": "src/core/__pycache__/__init__.cpython-311.pyc",
+      "sha": "50ed85cec17de97899edf2909a88603728da6acb",
+      "mode": "100644",
+      "bytes": 599
+    },
+    {
+      "path": "src/core/__pycache__/_config.cpython-310.pyc",
+      "sha": "88293271adc72b9347666dbe9b96680709b44f64",
+      "mode": "100644",
+      "bytes": 8324
+    },
+    {
+      "path": "src/core/__pycache__/_config.cpython-311.pyc",
+      "sha": "3fe7aed27e2b0728930e23133fc6edf66e03930c",
+      "mode": "100644",
+      "bytes": 15422
+    },
+    {
+      "path": "src/core/__pycache__/workspace.cpython-310.pyc",
+      "sha": "3b27a3037f92c692034c73a699094d650d427762",
+      "mode": "100644",
+      "bytes": 4143
+    },
+    {
+      "path": "src/core/__pycache__/workspace.cpython-311.pyc",
+      "sha": "85fdb5fc30b5ef0d68ac477035c725be95f73e84",
+      "mode": "100644",
+      "bytes": 8070
+    },
+    {
+      "path": "src/core/__pycache__/yaml_config.cpython-310.pyc",
+      "sha": "58632e962c406042fbf0f1292d92c32ba34d7cbe",
+      "mode": "100644",
+      "bytes": 6676
+    },
+    {
+      "path": "src/core/__pycache__/yaml_config.cpython-311.pyc",
+      "sha": "01b4d198f5b20fc996579785a5f8335797cedca0",
+      "mode": "100644",
+      "bytes": 12682
+    },
+    {
+      "path": "src/core/__pycache__/yaml_utils.cpython-310.pyc",
+      "sha": "e15221e95ae207a4c08846bd78a9fccdf6d584a3",
+      "mode": "100644",
+      "bytes": 3152
+    },
+    {
+      "path": "src/core/__pycache__/yaml_utils.cpython-311.pyc",
+      "sha": "9c0fe667ab0c212d7bceeca3e6f53976ec9c6ff0",
+      "mode": "100644",
+      "bytes": 5688
+    },
+    {
+      "path": "src/core/_config.py",
+      "sha": "7c525d0cbbc71b52893d047b5003393b19f34a43",
+      "mode": "100644",
+      "bytes": 9210
+    },
+    {
+      "path": "src/core/workspace.py",
+      "sha": "13ed6fd9502f0f3f75180de68c34980208d893da",
+      "mode": "100644",
+      "bytes": 5455
+    },
+    {
+      "path": "src/core/yaml_config.py",
+      "sha": "c00ba8d8765113c1da548bc121761061d3ff5d0a",
+      "mode": "100644",
+      "bytes": 7167
+    },
+    {
+      "path": "src/core/yaml_utils.py",
+      "sha": "44016ab4fb2c4d08063f75ec6b484d8bcd7d7a8f",
+      "mode": "100644",
+      "bytes": 3107
+    },
+    {
+      "path": "src/data/__init__.py",
+      "sha": "4eb4afb1cd0f1a798b758578a6070b7ca58abd00",
+      "mode": "100644",
+      "bytes": 538
+    },
+    {
+      "path": "src/data/__pycache__/__init__.cpython-310.pyc",
+      "sha": "0a185fdb583f9b1f6a3514dd473839e886ccc69c",
+      "mode": "100644",
+      "bytes": 425
+    },
+    {
+      "path": "src/data/__pycache__/__init__.cpython-311.pyc",
+      "sha": "dbd3ff3ddd465a879470dcbf20f06fac4119cf7b",
+      "mode": "100644",
+      "bytes": 495
+    },
+    {
+      "path": "src/data/__pycache__/_misc.cpython-310.pyc",
+      "sha": "4ae059c4a5baea6c60890a6ae03acace455ff771",
+      "mode": "100644",
+      "bytes": 1692
+    },
+    {
+      "path": "src/data/__pycache__/_misc.cpython-311.pyc",
+      "sha": "74b80cda9905ebdd01a16f76284d2ca2bc05ec5d",
+      "mode": "100644",
+      "bytes": 2682
+    },
+    {
+      "path": "src/data/__pycache__/dataloader.cpython-310.pyc",
+      "sha": "544f862e44bd421cd68f4d7a1bc2e8ce3e51f8b2",
+      "mode": "100644",
+      "bytes": 5998
+    },
+    {
+      "path": "src/data/__pycache__/dataloader.cpython-311.pyc",
+      "sha": "92694fc66532aa4fa2fa180fca93ed39fb4531bb",
+      "mode": "100644",
+      "bytes": 10395
+    },
+    {
+      "path": "src/data/_misc.py",
+      "sha": "a5248182a61f1e596f0eb81f07c303642e9020b6",
+      "mode": "100644",
+      "bytes": 1897
+    },
+    {
+      "path": "src/data/dataloader.py",
+      "sha": "1b538525bc0788bc567ffa36f92c641d46600999",
+      "mode": "100644",
+      "bytes": 8646
+    },
+    {
+      "path": "src/data/dataset/__init__.py",
+      "sha": "86d9755963ecae93f0e006f24a2f6754716b2ea6",
+      "mode": "100644",
+      "bytes": 754
+    },
+    {
+      "path": "src/data/dataset/__pycache__/__init__.cpython-310.pyc",
+      "sha": "12a66d37d7fee72109b1d800cf6c4e9764d17964",
+      "mode": "100644",
+      "bytes": 956
+    },
+    {
+      "path": "src/data/dataset/__pycache__/__init__.cpython-311.pyc",
+      "sha": "f1aaed5e908e014a35fc0b13767013defa8a31a3",
+      "mode": "100644",
+      "bytes": 1184
+    },
+    {
+      "path": "src/data/dataset/__pycache__/_dataset.cpython-310.pyc",
+      "sha": "5876c79ab7b2477caec0b1e139c51b99f7e6c00c",
+      "mode": "100644",
+      "bytes": 1321
+    },
+    {
+      "path": "src/data/dataset/__pycache__/_dataset.cpython-311.pyc",
+      "sha": "22bc3ebf6fe5688f926bf920fa8878e14af04c9b",
+      "mode": "100644",
+      "bytes": 1784
+    },
+    {
+      "path": "src/data/dataset/__pycache__/cifar_dataset.cpython-310.pyc",
+      "sha": "c91c89ac7d2e801c87a00d57482fb1ad44a5b1b0",
+      "mode": "100644",
+      "bytes": 1012
+    },
+    {
+      "path": "src/data/dataset/__pycache__/cifar_dataset.cpython-311.pyc",
+      "sha": "2d2fb0ca814b27c84782935c877fda23852e4c75",
+      "mode": "100644",
+      "bytes": 1480
+    },
+    {
+      "path": "src/data/dataset/__pycache__/coco_dataset.cpython-310.pyc",
+      "sha": "ffefdfe4e49ef658375923085590f905781a57fe",
+      "mode": "100644",
+      "bytes": 8650
+    },
+    {
+      "path": "src/data/dataset/__pycache__/coco_dataset.cpython-311.pyc",
+      "sha": "c3d50c2fa6a0c4e3d0b8975e01ca36ad2cef7711",
+      "mode": "100644",
+      "bytes": 14863
+    },
+    {
+      "path": "src/data/dataset/__pycache__/coco_eval.cpython-311.pyc",
+      "sha": "19bbfa0963fe913b184dc141b841bfe31dc71d2f",
+      "mode": "100644",
+      "bytes": 12513
+    },
+    {
+      "path": "src/data/dataset/__pycache__/coco_eval_aitod.cpython-311.pyc",
+      "sha": "7c30939a0455680a86a7a075b2b04e060d4aeb93",
+      "mode": "100644",
+      "bytes": 12428
+    },
+    {
+      "path": "src/data/dataset/__pycache__/coco_eval_aitod_faster.cpython-311.pyc",
+      "sha": "df752bf4aa7d1dd94d2fddaa46d6164452bda4b9",
+      "mode": "100644",
+      "bytes": 21157
+    },
+    {
+      "path": "src/data/dataset/__pycache__/coco_eval_aitod_slow.cpython-311.pyc",
+      "sha": "9067f6812e8ae108760bdcf4fe34de5a489a919c",
+      "mode": "100644",
+      "bytes": 15655
+    },
+    {
+      "path": "src/data/dataset/__pycache__/coco_eval_slow.cpython-310.pyc",
+      "sha": "ee34a463309581192de13d9517123a500a11b200",
+      "mode": "100644",
+      "bytes": 6522
+    },
+    {
+      "path": "src/data/dataset/__pycache__/coco_eval_slow.cpython-311.pyc",
+      "sha": "7be3e04d42949c7c6acdb363180b0d4a69def6cb",
+      "mode": "100644",
+      "bytes": 12600
+    },
+    {
+      "path": "src/data/dataset/__pycache__/coco_eval_visdrone.cpython-311.pyc",
+      "sha": "a3996fb631e183fba34a0c7047cd7b7ee27027de",
+      "mode": "100644",
+      "bytes": 20993
+    },
+    {
+      "path": "src/data/dataset/__pycache__/coco_eval_visdrone.cpython-313.pyc",
+      "sha": "fad125172722d0661b7c211175c008bbff8fb333",
+      "mode": "100644",
+      "bytes": 21496
+    },
+    {
+      "path": "src/data/dataset/__pycache__/coco_utils.cpython-311.pyc",
+      "sha": "aeb9b368a2032d48d0d630eb02353689643efbc9",
+      "mode": "100644",
+      "bytes": 12858
+    },
+    {
+      "path": "src/data/dataset/__pycache__/voc_detection.cpython-311.pyc",
+      "sha": "471a4ea4544732e968672e784e6113628d230f1b",
+      "mode": "100644",
+      "bytes": 7485
+    },
+    {
+      "path": "src/data/dataset/__pycache__/voc_eval.cpython-311.pyc",
+      "sha": "1992ca4f3e3798aeaa5d9a589a85e20377347e0e",
+      "mode": "100644",
+      "bytes": 804
+    },
+    {
+      "path": "src/data/dataset/_dataset.py",
+      "sha": "e38f43216d54bb874129d6c656e7eb044f5a1074",
+      "mode": "100644",
+      "bytes": 739
+    },
+    {
+      "path": "src/data/dataset/cifar_dataset.py",
+      "sha": "93ebb356bafbd9d137b6f8d9f88cb16514bf6850",
+      "mode": "100644",
+      "bytes": 626
+    },
+    {
+      "path": "src/data/dataset/coco_dataset.py",
+      "sha": "829819a2c2450662b0af19289bae6dc35bde204b",
+      "mode": "100644",
+      "bytes": 7868
+    },
+    {
+      "path": "src/data/dataset/coco_eval.py",
+      "sha": "7d292a2815d31b2314ee11a5c7b753901561e06b",
+      "mode": "100644",
+      "bytes": 7206
+    },
+    {
+      "path": "src/data/dataset/coco_eval_aitod.py",
+      "sha": "74bba9b662bf8ea9ad841ee5adf2ad9948ab6d9e",
+      "mode": "100644",
+      "bytes": 7043
+    },
+    {
+      "path": "src/data/dataset/coco_eval_aitod_faster.py",
+      "sha": "e97a300b774b7e5ed4e9ffc5cd58513d47661fde",
+      "mode": "100644",
+      "bytes": 13348
+    },
+    {
+      "path": "src/data/dataset/coco_eval_aitod_slow.py",
+      "sha": "6a985bd3ee3d959876b1d9d5325877d402204352",
+      "mode": "100644",
+      "bytes": 9319
+    },
+    {
+      "path": "src/data/dataset/coco_eval_slow.py",
+      "sha": "3b0af20baf71008a7054fddb614e179ee0315765",
+      "mode": "100644",
+      "bytes": 7220
+    },
+    {
+      "path": "src/data/dataset/coco_eval_visdrone.py",
+      "sha": "f96652d3eb065097866a0f1fb95c884a792e50e4",
+      "mode": "100644",
+      "bytes": 15049
+    },
+    {
+      "path": "src/data/dataset/coco_utils.py",
+      "sha": "6bfa02a5202019e4407fadc4c6f5dfa7eaaa27fa",
+      "mode": "100644",
+      "bytes": 6731
+    },
+    {
+      "path": "src/data/dataset/voc_detection.py",
+      "sha": "eaa8bb396d801815bc574e713aa29b657b5db0e6",
+      "mode": "100644",
+      "bytes": 2955
+    },
+    {
+      "path": "src/data/dataset/voc_eval.py",
+      "sha": "18d56227d16070ca5302d32ea8715e5d83f20dcc",
+      "mode": "100644",
+      "bytes": 232
+    },
+    {
+      "path": "src/data/transforms/__init__.py",
+      "sha": "35963b6bc7a9e53cede1ad601daf9b3b21dc3fdc",
+      "mode": "100644",
+      "bytes": 475
+    },
+    {
+      "path": "src/data/transforms/__pycache__/__init__.cpython-311.pyc",
+      "sha": "fcf62e1050a5b91faf58760585e52543fbdffe8f",
+      "mode": "100644",
+      "bytes": 964
+    },
+    {
+      "path": "src/data/transforms/__pycache__/_transforms.cpython-311.pyc",
+      "sha": "7014fb5267e246518202d0660b93ae8531e5e1dd",
+      "mode": "100644",
+      "bytes": 10170
+    },
+    {
+      "path": "src/data/transforms/__pycache__/container.cpython-311.pyc",
+      "sha": "2aa65a2878d75791eb49c2d7d667e98509531eb7",
+      "mode": "100644",
+      "bytes": 4810
+    },
+    {
+      "path": "src/data/transforms/__pycache__/mixup.cpython-311.pyc",
+      "sha": "af510cb52850d735ddd125e9d7a04fb05b1d8bf1",
+      "mode": "100644",
+      "bytes": 3641
+    },
+    {
+      "path": "src/data/transforms/__pycache__/mosaic.cpython-311.pyc",
+      "sha": "70c29ee9fe59998ca5e7fc5c3c949c54be16c3ca",
+      "mode": "100644",
+      "bytes": 5203
+    },
+    {
+      "path": "src/data/transforms/_transforms.py",
+      "sha": "1d381e4fc64eb358aa42299a8f123a038324aede",
+      "mode": "100644",
+      "bytes": 4592
+    },
+    {
+      "path": "src/data/transforms/container.py",
+      "sha": "5efaf9743de43e9454a557b58754bc23e2c5c2f3",
+      "mode": "100644",
+      "bytes": 2900
+    },
+    {
+      "path": "src/data/transforms/functional.py",
+      "sha": "10ef8b582740e7efb73fd7472948770d8c5169a6",
+      "mode": "100644",
+      "bytes": 5809
+    },
+    {
+      "path": "src/data/transforms/mixup.py",
+      "sha": "a889649fa69c527196ba2837ad7244007dbd09c8",
+      "mode": "100644",
+      "bytes": 2145
+    },
+    {
+      "path": "src/data/transforms/mosaic.py",
+      "sha": "f9079b1c2035828a19816c98435ee2e3e75bb501",
+      "mode": "100644",
+      "bytes": 2879
+    },
+    {
+      "path": "src/data/transforms/presets.py",
+      "sha": "00feb66f89e80265e683dd1ab41dc935fef028bd",
+      "mode": "100644",
+      "bytes": 124
+    },
+    {
+      "path": "src/misc/__init__.py",
+      "sha": "7b5e2dc8abc970fe547474c9e6c33f9b04a173c2",
+      "mode": "100644",
+      "bytes": 255
+    },
+    {
+      "path": "src/misc/__pycache__/__init__.cpython-310.pyc",
+      "sha": "2362e59a07bef0591d377c1867fa4322fa0fea34",
+      "mode": "100644",
+      "bytes": 463
+    },
+    {
+      "path": "src/misc/__pycache__/__init__.cpython-311.pyc",
+      "sha": "0f00ee235aa1b50863466f4466674b241b231786",
+      "mode": "100644",
+      "bytes": 545
+    },
+    {
+      "path": "src/misc/__pycache__/box_ops.cpython-311.pyc",
+      "sha": "c52854ddbf4dedd97b76c9fb57388afbc40b4ce3",
+      "mode": "100644",
+      "bytes": 5966
+    },
+    {
+      "path": "src/misc/__pycache__/dist_utils.cpython-310.pyc",
+      "sha": "b2a675673fb610c8738f1c62ef01082bbb4b5be0",
+      "mode": "100644",
+      "bytes": 7129
+    },
+    {
+      "path": "src/misc/__pycache__/dist_utils.cpython-311.pyc",
+      "sha": "4d4dc3696c33f04701a72ff3db58afcf1eeda725",
+      "mode": "100644",
+      "bytes": 12277
+    },
+    {
+      "path": "src/misc/__pycache__/logger.cpython-310.pyc",
+      "sha": "bfcb40d0bd28a499e65b976a3645e2c222222478",
+      "mode": "100644",
+      "bytes": 7802
+    },
+    {
+      "path": "src/misc/__pycache__/logger.cpython-311.pyc",
+      "sha": "742a859b121866e2ccc3140bf8bdf3f53fbb1dae",
+      "mode": "100644",
+      "bytes": 14531
+    },
+    {
+      "path": "src/misc/__pycache__/profiler_utils.cpython-310.pyc",
+      "sha": "0399970768ac565149c6d32eaf420a29cfd61b00",
+      "mode": "100644",
+      "bytes": 1156
+    },
+    {
+      "path": "src/misc/__pycache__/profiler_utils.cpython-311.pyc",
+      "sha": "81ae6af92500ce7d79bf3a0765f09f727cd44564",
+      "mode": "100644",
+      "bytes": 1840
+    },
+    {
+      "path": "src/misc/__pycache__/visualizer.cpython-311.pyc",
+      "sha": "735b80b4b4aa0bb69b5a84a68d9790fadf6fce98",
+      "mode": "100644",
+      "bytes": 2001
+    },
+    {
+      "path": "src/misc/box_ops.py",
+      "sha": "35d8082b0aea6660c86faab5757f1318d1c91782",
+      "mode": "100644",
+      "bytes": 2917
+    },
+    {
+      "path": "src/misc/dist_utils.py",
+      "sha": "41011ad5eb96be81e54c2c9de17a728431ca8a2f",
+      "mode": "100644",
+      "bytes": 7234
+    },
+    {
+      "path": "src/misc/lazy_loader.py",
+      "sha": "208fb1230eb8a9a8d3051489d5c694b16020f169",
+      "mode": "100644",
+      "bytes": 2365
+    },
+    {
+      "path": "src/misc/logger.py",
+      "sha": "0c1ca1897e02114b3d6d3c55ffc88a72e8fdc593",
+      "mode": "100644",
+      "bytes": 8198
+    },
+    {
+      "path": "src/misc/profiler_utils.py",
+      "sha": "885b80a368aceed68f363a60fae0d71a919bb250",
+      "mode": "100644",
+      "bytes": 905
+    },
+    {
+      "path": "src/misc/visualizer.py",
+      "sha": "09c399786d088338a2af59df52b6039928291c22",
+      "mode": "100644",
+      "bytes": 938
+    },
+    {
+      "path": "src/nn/__init__.py",
+      "sha": "46c1a22f1a5d4103822d8f3ed97f98bcc8680f02",
+      "mode": "100644",
+      "bytes": 320
+    },
+    {
+      "path": "src/nn/__pycache__/__init__.cpython-311.pyc",
+      "sha": "0a9eff441319f650138a5de488af99e1906c6c5c",
+      "mode": "100644",
+      "bytes": 603
+    },
+    {
+      "path": "src/nn/arch/__init__.py",
+      "sha": "51e4f882127f8abefde142f419ad4bd58fdcb74b",
+      "mode": "100644",
+      "bytes": 202
+    },
+    {
+      "path": "src/nn/arch/__pycache__/__init__.cpython-311.pyc",
+      "sha": "8033e0ae76eda9cd30f9abfe6b66ba3ba2a0b08e",
+      "mode": "100644",
+      "bytes": 478
+    },
+    {
+      "path": "src/nn/arch/__pycache__/classification.cpython-311.pyc",
+      "sha": "e943fcd178a61d31974bbc42082e5ac943c4ff03",
+      "mode": "100644",
+      "bytes": 2841
+    },
+    {
+      "path": "src/nn/arch/__pycache__/yolo.cpython-311.pyc",
+      "sha": "f43312b78ba956b51febae3db73e05d4ea7fa13e",
+      "mode": "100644",
+      "bytes": 1980
+    },
+    {
+      "path": "src/nn/arch/classification.py",
+      "sha": "66f16baa0fde82491fa312b9ce200580b0ad31b3",
+      "mode": "100644",
+      "bytes": 1023
+    },
+    {
+      "path": "src/nn/arch/yolo.py",
+      "sha": "42a443e4a8ee3e58bb2395c31ca1b71d72015f14",
+      "mode": "100644",
+      "bytes": 815
+    },
+    {
+      "path": "src/nn/backbone/__init__.py",
+      "sha": "0d8d467e87fcb9023826e04763933911b16d62cb",
+      "mode": "100644",
+      "bytes": 468
+    },
+    {
+      "path": "src/nn/backbone/__pycache__/__init__.cpython-311.pyc",
+      "sha": "37af53a514b63029ac3c63cb69526808b1b2c814",
+      "mode": "100644",
+      "bytes": 937
+    },
+    {
+      "path": "src/nn/backbone/__pycache__/common.cpython-311.pyc",
+      "sha": "b0d0e3a3a5c2741188dc55f4aec64d6e0a0ef40a",
+      "mode": "100644",
+      "bytes": 6563
+    },
+    {
+      "path": "src/nn/backbone/__pycache__/csp_darknet.cpython-311.pyc",
+      "sha": "31b2da08b916784136fe6d5fbba9d77f9b9b81f1",
+      "mode": "100644",
+      "bytes": 16282
+    },
+    {
+      "path": "src/nn/backbone/__pycache__/csp_resnet.cpython-311.pyc",
+      "sha": "da573a716eebe0c1362ff4aaff9cbfffa992b7d7",
+      "mode": "100644",
+      "bytes": 16307
+    },
+    {
+      "path": "src/nn/backbone/__pycache__/hgnetv2.cpython-311.pyc",
+      "sha": "8ca9214a40f5d723001b17129d3b6f71e1784616",
+      "mode": "100644",
+      "bytes": 22228
+    },
+    {
+      "path": "src/nn/backbone/__pycache__/presnet.cpython-311.pyc",
+      "sha": "08a0c316bcc9a196ea0c058652b98b58f30accc4",
+      "mode": "100644",
+      "bytes": 13312
+    },
+    {
+      "path": "src/nn/backbone/__pycache__/test_resnet.cpython-311.pyc",
+      "sha": "1a86bec4bccca5c170f368035c9396cad4a0c3de",
+      "mode": "100644",
+      "bytes": 6124
+    },
+    {
+      "path": "src/nn/backbone/__pycache__/timm_model.cpython-311.pyc",
+      "sha": "b3f160fba358c4fed7da738308b2fcd0db84f8d6",
+      "mode": "100644",
+      "bytes": 3740
+    },
+    {
+      "path": "src/nn/backbone/__pycache__/torchvision_model.cpython-311.pyc",
+      "sha": "431ddc483068091c9890531407e92ba88daffacb",
+      "mode": "100644",
+      "bytes": 1957
+    },
+    {
+      "path": "src/nn/backbone/__pycache__/utils.cpython-311.pyc",
+      "sha": "f330440c69ff13b429cceb36a5435e12a3610d91",
+      "mode": "100644",
+      "bytes": 3636
+    },
+    {
+      "path": "src/nn/backbone/common.py",
+      "sha": "7c137396e20896e14607e136632aa2dcede460e3",
+      "mode": "100644",
+      "bytes": 3519
+    },
+    {
+      "path": "src/nn/backbone/csp_darknet.py",
+      "sha": "e701420b38ff88ac3b2828c26d0866e4a5e6c47e",
+      "mode": "100644",
+      "bytes": 6593
+    },
+    {
+      "path": "src/nn/backbone/csp_resnet.py",
+      "sha": "6a5d290a180d3dcc7e2d0df1aec1b3cd39933a64",
+      "mode": "100644",
+      "bytes": 9708
+    },
+    {
+      "path": "src/nn/backbone/hgnetv2.py",
+      "sha": "b2b3ac3253d95552d18e7eff3c0457cdc6163013",
+      "mode": "100644",
+      "bytes": 18701
+    },
+    {
+      "path": "src/nn/backbone/presnet.py",
+      "sha": "ec33169a87d58dd0572523d0ac4fbc7bbaafa197",
+      "mode": "100644",
+      "bytes": 7907
+    },
+    {
+      "path": "src/nn/backbone/test_resnet.py",
+      "sha": "ab877ff459dbb67c9c86eddd6e764f385145a6f0",
+      "mode": "100644",
+      "bytes": 2685
+    },
+    {
+      "path": "src/nn/backbone/timm_model.py",
+      "sha": "2d99c9d4fc482d35e862dff275ccf4d4b33ed650",
+      "mode": "100644",
+      "bytes": 2071
+    },
+    {
+      "path": "src/nn/backbone/torchvision_model.py",
+      "sha": "983177c9dbeca42d013b3965c6dbc71cd77acc2b",
+      "mode": "100644",
+      "bytes": 1284
+    },
+    {
+      "path": "src/nn/backbone/utils.py",
+      "sha": "76894a69fdb6c5d2b56b2b65aff7bae8dd017b6a",
+      "mode": "100644",
+      "bytes": 1834
+    },
+    {
+      "path": "src/nn/criterion/__init__.py",
+      "sha": "6282f3a0f898ee9b2721ec90ba138da2af18e4ab",
+      "mode": "100644",
+      "bytes": 269
+    },
+    {
+      "path": "src/nn/criterion/__pycache__/__init__.cpython-311.pyc",
+      "sha": "ddeb48267193948893ac13c5ba77ad7b543f9319",
+      "mode": "100644",
+      "bytes": 603
+    },
+    {
+      "path": "src/nn/criterion/__pycache__/det_criterion.cpython-311.pyc",
+      "sha": "29114005f17d2488cfbca009c9b3d8fbc0533b3c",
+      "mode": "100644",
+      "bytes": 13476
+    },
+    {
+      "path": "src/nn/criterion/det_criterion.py",
+      "sha": "f4160676f9b406a4e814d76312b2f02895ef8d66",
+      "mode": "100644",
+      "bytes": 7593
+    },
+    {
+      "path": "src/nn/postprocessor/__init__.py",
+      "sha": "c716cee8db1250945542012c2bd9b9abb163c27d",
+      "mode": "100644",
+      "bytes": 176
+    },
+    {
+      "path": "src/nn/postprocessor/__pycache__/__init__.cpython-311.pyc",
+      "sha": "ff25acdd350980570f886b69841126f99140eb3f",
+      "mode": "100644",
+      "bytes": 420
+    },
+    {
+      "path": "src/nn/postprocessor/__pycache__/nms_postprocessor.cpython-311.pyc",
+      "sha": "e328fd8ea139e455bbf18f83ef47753c49a69d7c",
+      "mode": "100644",
+      "bytes": 3902
+    },
+    {
+      "path": "src/nn/postprocessor/box_revert.py",
+      "sha": "6278a134c19e62eba33c435e8b8ec3747088bd77",
+      "mode": "100644",
+      "bytes": 1853
+    },
+    {
+      "path": "src/nn/postprocessor/detr_postprocessor.py",
+      "sha": "994866e42201f5f45dccf033d69b0231876c35c2",
+      "mode": "100644",
+      "bytes": 2667
+    },
+    {
+      "path": "src/nn/postprocessor/nms_postprocessor.py",
+      "sha": "ccb510f47deef19e71cbf4055ac568f425add8bd",
+      "mode": "100644",
+      "bytes": 2401
+    },
+    {
+      "path": "src/optim/__init__.py",
+      "sha": "a916f9755ac40a1210b4c65e48d751e8744a494d",
+      "mode": "100644",
+      "bytes": 206
+    },
+    {
+      "path": "src/optim/__pycache__/__init__.cpython-311.pyc",
+      "sha": "f3474283f59ae7c18e1b1b4da2decaa1df8830e2",
+      "mode": "100644",
+      "bytes": 442
+    },
+    {
+      "path": "src/optim/__pycache__/amp.cpython-311.pyc",
+      "sha": "84cb54f025f54a571f64a3a94f40bd0bd44940b6",
+      "mode": "100644",
+      "bytes": 591
+    },
+    {
+      "path": "src/optim/__pycache__/ema.cpython-311.pyc",
+      "sha": "061ff2763593c499811d5967fa85be12ab5fc745",
+      "mode": "100644",
+      "bytes": 7063
+    },
+    {
+      "path": "src/optim/__pycache__/optim.cpython-311.pyc",
+      "sha": "5c5ca1ee7af7af7fceb4e47564e3c0d91fe07901",
+      "mode": "100644",
+      "bytes": 1163
+    },
+    {
+      "path": "src/optim/__pycache__/warmup.cpython-311.pyc",
+      "sha": "bc13856fef623ec2751352cf9c5614a0174900ba",
+      "mode": "100644",
+      "bytes": 4028
+    },
+    {
+      "path": "src/optim/amp.py",
+      "sha": "fb4c2ed6f715f70a858f83066aec407c83d662d3",
+      "mode": "100644",
+      "bytes": 262
+    },
+    {
+      "path": "src/optim/ema.py",
+      "sha": "c4c6397f73b8a541b42c3e2d40f76eded0622efb",
+      "mode": "100644",
+      "bytes": 3567
+    },
+    {
+      "path": "src/optim/optim.py",
+      "sha": "21fa9508e5e238d6af0bdc9415cfa0e96f4ee6b9",
+      "mode": "100644",
+      "bytes": 630
+    },
+    {
+      "path": "src/optim/warmup.py",
+      "sha": "c4a7f23d54f943e83a7ac5ff8a39cb1dd5dfaccd",
+      "mode": "100644",
+      "bytes": 1633
+    },
+    {
+      "path": "src/solver/__init__.py",
+      "sha": "220bb5f3f2dbd50752b4ff1ea9c28cbfcd880132",
+      "mode": "100644",
+      "bytes": 350
+    },
+    {
+      "path": "src/solver/__pycache__/__init__.cpython-311.pyc",
+      "sha": "f60cbe40de9173e05fb330e81c9b05c6e30536ff",
+      "mode": "100644",
+      "bytes": 725
+    },
+    {
+      "path": "src/solver/__pycache__/_solver.cpython-311.pyc",
+      "sha": "dd2c40b02718dfa74fb4ee4f65454bf4b3174843",
+      "mode": "100644",
+      "bytes": 14034
+    },
+    {
+      "path": "src/solver/__pycache__/clas_engine.cpython-311.pyc",
+      "sha": "c36e5bdea411e2d47b088536ad29b14ccd677d87",
+      "mode": "100644",
+      "bytes": 4894
+    },
+    {
+      "path": "src/solver/__pycache__/clas_solver.cpython-311.pyc",
+      "sha": "5d0e7bd320f67c83e067b0a684c7c8da86ad63f5",
+      "mode": "100644",
+      "bytes": 4927
+    },
+    {
+      "path": "src/solver/__pycache__/det_engine.cpython-311.pyc",
+      "sha": "406b31caf1eb44868978e2750c5b9b708219f8b7",
+      "mode": "100644",
+      "bytes": 17597
+    },
+    {
+      "path": "src/solver/__pycache__/det_solver.cpython-311.pyc",
+      "sha": "0c3c70ac95a71433e96019fb6d6bb3ba9aa7e8d8",
+      "mode": "100644",
+      "bytes": 12109
+    },
+    {
+      "path": "src/solver/_solver.py",
+      "sha": "7561ed453922201a5c40b34e1cd774d178a819e4",
+      "mode": "100644",
+      "bytes": 25266
+    },
+    {
+      "path": "src/solver/clas_engine.py",
+      "sha": "6ec88c2baeaff6a42cc236b16739a07e1e5cc32b",
+      "mode": "100644",
+      "bytes": 2451
+    },
+    {
+      "path": "src/solver/clas_solver.py",
+      "sha": "319a2a1a0ac236fa8dcd5fa5ac46df7841a24e24",
+      "mode": "100644",
+      "bytes": 2542
+    },
+    {
+      "path": "src/solver/det_engine.py",
+      "sha": "66f351bdb70c9f3766646c62247f8db30dde1fe8",
+      "mode": "100644",
+      "bytes": 10991
+    },
+    {
+      "path": "src/solver/det_solver.py",
+      "sha": "a9a122d335a582fa51031cb5d9bfcd4805642c31",
+      "mode": "100644",
+      "bytes": 9357
+    },
+    {
+      "path": "src/zoo/__init__.py",
+      "sha": "966bc1f598f8ee792fe54709d3db014dfc3eb1e1",
+      "mode": "100644",
+      "bytes": 144
+    },
+    {
+      "path": "src/zoo/__pycache__/__init__.cpython-311.pyc",
+      "sha": "ae8e716e8180c48ed6404c451acd22ceea87fb79",
+      "mode": "100644",
+      "bytes": 375
+    },
+    {
+      "path": "src/zoo/dome/__init__.py",
+      "sha": "f009d9f9a93d8e76cb903b8b664fe9d3a41d4c30",
+      "mode": "100644",
+      "bytes": 357
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/__init__.cpython-311.pyc",
+      "sha": "c3481d95727d7a9400865b43e07560341f1edc1d",
+      "mode": "100644",
+      "bytes": 723
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/box_ops.cpython-311.pyc",
+      "sha": "cc9b3bcb3df659daa8f19cb75f118ef55142b9d9",
+      "mode": "100644",
+      "bytes": 5811
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/ccm.cpython-311.pyc",
+      "sha": "c86bdb1e75b66856664045568b29c04c78daf28a",
+      "mode": "100644",
+      "bytes": 3222
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/ccm_optimized.cpython-311.pyc",
+      "sha": "808c14f85305d43769e8a671467961da4d234027",
+      "mode": "100644",
+      "bytes": 11101
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/cgfe.cpython-311.pyc",
+      "sha": "ba6f845b7a38cc656606fe4ba023d4db35264c31",
+      "mode": "100644",
+      "bytes": 11874
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/defe.cpython-311.pyc",
+      "sha": "f1b228f914eaf990d7036cd4be02f20b917d80c9",
+      "mode": "100644",
+      "bytes": 11305
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/deformable_encoder.cpython-311.pyc",
+      "sha": "d52d68dd825d4ac192ace1334ceb76e07cf17da9",
+      "mode": "100644",
+      "bytes": 8506
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/denoising.cpython-311.pyc",
+      "sha": "9a404712bb7b92e53e1cfbca4261dfa7c2eb02be",
+      "mode": "100644",
+      "bytes": 6452
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/dfine.cpython-311.pyc",
+      "sha": "53293ab18cd8d8b6db6f5563e05c0a502afe26bc",
+      "mode": "100644",
+      "bytes": 2105
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/dfine_criterion.cpython-311.pyc",
+      "sha": "417d715696e9e42222b3d26b9708dc67cd0e10af",
+      "mode": "100644",
+      "bytes": 40017
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/dfine_decoder.cpython-311.pyc",
+      "sha": "f44f62745b447c2e13e58f96734cbd24e2156006",
+      "mode": "100644",
+      "bytes": 57789
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/dfine_utils.cpython-311.pyc",
+      "sha": "1c04a7cd2bb814f8761a9e02716325ffb071ff88",
+      "mode": "100644",
+      "bytes": 9560
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/dome.cpython-311.pyc",
+      "sha": "c07ecd1b8a128704934a44a7e223f71fec41a78b",
+      "mode": "100644",
+      "bytes": 2448
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/dome_criterion.cpython-311.pyc",
+      "sha": "90aa6c014f552b86c38b67dc04d37a5ee6fc69f2",
+      "mode": "100644",
+      "bytes": 41403
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/dome_decoder.cpython-311.pyc",
+      "sha": "631e432635daa4f6507da8e5adcd49aede40e647",
+      "mode": "100644",
+      "bytes": 57256
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/dome_utils.cpython-311.pyc",
+      "sha": "6fcfbca7fbf293284a0b9b08d59697b1df6dae63",
+      "mode": "100644",
+      "bytes": 9907
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/dynamic_nms.cpython-311.pyc",
+      "sha": "6adaafb3bbbe1541ff272d01cdd2c1819dacde40",
+      "mode": "100644",
+      "bytes": 4170
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/get_roi_features.cpython-311.pyc",
+      "sha": "60eaf1a9de8915a834a8fd90a2f49f806756c274",
+      "mode": "100644",
+      "bytes": 19156
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/hybrid_encoder.cpython-311.pyc",
+      "sha": "b390528fd29fe14810cdb74c7d0a50ca572cf09a",
+      "mode": "100644",
+      "bytes": 39946
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/matcher.cpython-311.pyc",
+      "sha": "9a7e6b3cb51f88e0ec8d0ece1b6bafbc211b99a6",
+      "mode": "100644",
+      "bytes": 10399
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/postprocessor.cpython-311.pyc",
+      "sha": "2e2e0536d9472649091934e2da9cecc9977b25f9",
+      "mode": "100644",
+      "bytes": 5403
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/srtod.cpython-311.pyc",
+      "sha": "0889837b15f8ec144064d110920ee0ebd63678fa",
+      "mode": "100644",
+      "bytes": 8278
+    },
+    {
+      "path": "src/zoo/dome/__pycache__/utils.cpython-311.pyc",
+      "sha": "2c7e65f0d3cb0d6f01b29b4558b10587eaea0262",
+      "mode": "100644",
+      "bytes": 8614
+    },
+    {
+      "path": "src/zoo/dome/box_ops.py",
+      "sha": "1e2acba0601a8dd97e58c21356d22e61c361394c",
+      "mode": "100644",
+      "bytes": 2715
+    },
+    {
+      "path": "src/zoo/dome/defe.py",
+      "sha": "75571b2c6e6089f08910676391fe944bfa7baeaa",
+      "mode": "100644",
+      "bytes": 6842
+    },
+    {
+      "path": "src/zoo/dome/deformable_encoder.py",
+      "sha": "0c26954b8020bd29d8cce5e481f829a962830d67",
+      "mode": "100644",
+      "bytes": 4870
+    },
+    {
+      "path": "src/zoo/dome/denoising.py",
+      "sha": "756a9cefede5e88078842a6289571e9407552436",
+      "mode": "100644",
+      "bytes": 7005
+    },
+    {
+      "path": "src/zoo/dome/dome.py",
+      "sha": "289ab4ea6aecbfc8372314644f2ca6485f7b6662",
+      "mode": "100644",
+      "bytes": 1245
+    },
+    {
+      "path": "src/zoo/dome/dome_criterion.py",
+      "sha": "08ba1052bf0dd0cb1266b123bbef423f12cbeac1",
+      "mode": "100644",
+      "bytes": 29283
+    },
+    {
+      "path": "src/zoo/dome/dome_decoder.py",
+      "sha": "cef2c48dd956126da9225e72217a02de97a18703",
+      "mode": "100644",
+      "bytes": 42507
+    },
+    {
+      "path": "src/zoo/dome/dome_utils.py",
+      "sha": "c1ecf7f911551efd7c8876bae5c11f8c665c3f15",
+      "mode": "100644",
+      "bytes": 7272
+    },
+    {
+      "path": "src/zoo/dome/dynamic_nms.py",
+      "sha": "f0078524b56e3d0390b19faa409dcd99ae78065e",
+      "mode": "100644",
+      "bytes": 2985
+    },
+    {
+      "path": "src/zoo/dome/get_roi_features.py",
+      "sha": "533965606a529122113afd213f61306bc92bc8fa",
+      "mode": "100644",
+      "bytes": 12767
+    },
+    {
+      "path": "src/zoo/dome/hybrid_encoder.py",
+      "sha": "bb8277eb531909b49590202af93c6b4488ac7c9a",
+      "mode": "100644",
+      "bytes": 27662
+    },
+    {
+      "path": "src/zoo/dome/matcher.py",
+      "sha": "06a2a29cd60afc3450fdc5785c6eaa172e46012f",
+      "mode": "100644",
+      "bytes": 6566
+    },
+    {
+      "path": "src/zoo/dome/ops/build/lib.linux-x86_64-cpython-311/MultiScaleDeformableAttention.cpython-311-x86_64-linux-gnu.so",
+      "sha": "c632900b6682af0eee1edbd4249787735cc40bd5",
+      "mode": "100644",
+      "bytes": 931584
+    },
+    {
+      "path": "src/zoo/dome/ops/build/lib.linux-x86_64-cpython-311/functions/__init__.py",
+      "sha": "8a2197bda3199aa32cafc5b9d396479609853dd2",
+      "mode": "100644",
+      "bytes": 598
+    },
+    {
+      "path": "src/zoo/dome/ops/build/lib.linux-x86_64-cpython-311/functions/ms_deform_attn_func.py",
+      "sha": "8c5df8cf5d23aca963eec6c1133c180b37289607",
+      "mode": "100644",
+      "bytes": 3298
+    },
+    {
+      "path": "src/zoo/dome/ops/build/lib.linux-x86_64-cpython-311/modules/__init__.py",
+      "sha": "f82cb1ad9d634a87b54ba6a71b58a230bcade5fe",
+      "mode": "100644",
+      "bytes": 584
+    },
+    {
+      "path": "src/zoo/dome/ops/build/lib.linux-x86_64-cpython-311/modules/ms_deform_attn.py",
+      "sha": "0c22ac8b7611a7920115ce253bc9ef5510744dfd",
+      "mode": "100644",
+      "bytes": 6692
+    },
+    {
+      "path": "src/zoo/dome/ops/build/lib.linux-x86_64-cpython-39/MultiScaleDeformableAttention.cpython-39-x86_64-linux-gnu.so",
+      "sha": "1ecec22cd6b70d06d544fc88820e4a9d8387b8a7",
+      "mode": "100644",
+      "bytes": 1155664
+    },
+    {
+      "path": "src/zoo/dome/ops/build/lib.linux-x86_64-cpython-39/functions/__init__.py",
+      "sha": "8a2197bda3199aa32cafc5b9d396479609853dd2",
+      "mode": "100644",
+      "bytes": 598
+    },
+    {
+      "path": "src/zoo/dome/ops/build/lib.linux-x86_64-cpython-39/functions/ms_deform_attn_func.py",
+      "sha": "8c5df8cf5d23aca963eec6c1133c180b37289607",
+      "mode": "100644",
+      "bytes": 3298
+    },
+    {
+      "path": "src/zoo/dome/ops/build/lib.linux-x86_64-cpython-39/modules/__init__.py",
+      "sha": "f82cb1ad9d634a87b54ba6a71b58a230bcade5fe",
+      "mode": "100644",
+      "bytes": 584
+    },
+    {
+      "path": "src/zoo/dome/ops/build/lib.linux-x86_64-cpython-39/modules/ms_deform_attn.py",
+      "sha": "0c22ac8b7611a7920115ce253bc9ef5510744dfd",
+      "mode": "100644",
+      "bytes": 6692
+    },
+    {
+      "path": "src/zoo/dome/ops/build/temp.linux-x86_64-cpython-311/mnt/d/tinydetection/D-FINE-TINY-20250221/src/zoo/dfine/ops/src/vision.o",
+      "sha": "f114fa1e0380e807f50c10cf87eec126edf9ea25",
+      "mode": "100644",
+      "bytes": 243920
+    },
+    {
+      "path": "src/zoo/dome/ops/build/temp.linux-x86_64-cpython-39/home/lihb/3detection/DQ-DETR/models/dqdetr/ops/src/cpu/ms_deform_attn_cpu.o",
+      "sha": "2512a22452ad5dcd7c5520dffcad408f014488ee",
+      "mode": "100644",
+      "bytes": 2248
+    },
+    {
+      "path": "src/zoo/dome/ops/build/temp.linux-x86_64-cpython-39/home/lihb/3detection/DQ-DETR/models/dqdetr/ops/src/cuda/ms_deform_attn_cuda.o",
+      "sha": "0795d5cca793d4802d029b0dc718703d27c184db",
+      "mode": "100644",
+      "bytes": 1196984
+    },
+    {
+      "path": "src/zoo/dome/ops/build/temp.linux-x86_64-cpython-39/home/lihb/3detection/DQ-DETR/models/dqdetr/ops/src/vision.o",
+      "sha": "9453e19c1c4671552471ae10f181b7f7efb61735",
+      "mode": "100644",
+      "bytes": 236960
+    },
+    {
+      "path": "src/zoo/dome/ops/dist/MultiScaleDeformableAttention-1.0-py3.11-linux-x86_64.egg",
+      "sha": "47f39c4ce00491cb2341fd0fb8538f5ab96b5d6b",
+      "mode": "100644",
+      "bytes": 254015
+    },
+    {
+      "path": "src/zoo/dome/ops/dist/MultiScaleDeformableAttention-1.0-py3.9-linux-x86_64.egg",
+      "sha": "5c1f3d8d89c329aab87242b09ee1860373fb798d",
+      "mode": "100644",
+      "bytes": 278078
+    },
+    {
+      "path": "src/zoo/dome/ops/functions/__init__.py",
+      "sha": "8a2197bda3199aa32cafc5b9d396479609853dd2",
+      "mode": "100644",
+      "bytes": 598
+    },
+    {
+      "path": "src/zoo/dome/ops/functions/__pycache__/__init__.cpython-311.pyc",
+      "sha": "e2a49eb8f9eb9e98570614e23cfda0eaf74a8d85",
+      "mode": "100644",
+      "bytes": 269
+    },
+    {
+      "path": "src/zoo/dome/ops/functions/__pycache__/__init__.cpython-39.pyc",
+      "sha": "a382bc27456b78851ebc3149031f635e373a4d49",
+      "mode": "100644",
+      "bytes": 224
+    },
+    {
+      "path": "src/zoo/dome/ops/functions/__pycache__/ms_deform_attn_func.cpython-311.pyc",
+      "sha": "7b7571e9b5e06bd96de4b3ec9868a888ed34b8ac",
+      "mode": "100644",
+      "bytes": 4158
+    },
+    {
+      "path": "src/zoo/dome/ops/functions/__pycache__/ms_deform_attn_func.cpython-39.pyc",
+      "sha": "6f91aba15e6e9d4929a71816da34a9fc877fabb4",
+      "mode": "100644",
+      "bytes": 2387
+    },
+    {
+      "path": "src/zoo/dome/ops/functions/ms_deform_attn_func.py",
+      "sha": "8c5df8cf5d23aca963eec6c1133c180b37289607",
+      "mode": "100644",
+      "bytes": 3298
+    },
+    {
+      "path": "src/zoo/dome/ops/make.sh",
+      "sha": "eae08d075c2424214b9ddf616c5ad05c29ac724a",
+      "mode": "100644",
+      "bytes": 660
+    },
+    {
+      "path": "src/zoo/dome/ops/modules/__init__.py",
+      "sha": "f82cb1ad9d634a87b54ba6a71b58a230bcade5fe",
+      "mode": "100644",
+      "bytes": 584
+    },
+    {
+      "path": "src/zoo/dome/ops/modules/__pycache__/__init__.cpython-311.pyc",
+      "sha": "41edb58b052893799afd256740e14733cdadaf26",
+      "mode": "100644",
+      "bytes": 254
+    },
+    {
+      "path": "src/zoo/dome/ops/modules/__pycache__/__init__.cpython-39.pyc",
+      "sha": "308469b8a9ade1abd6ea993f85d160b55f6eca25",
+      "mode": "100644",
+      "bytes": 209
+    },
+    {
+      "path": "src/zoo/dome/ops/modules/__pycache__/ms_deform_attn.cpython-311.pyc",
+      "sha": "86e980e805b840cd8ecd206cbd7d9cdb0850e853",
+      "mode": "100644",
+      "bytes": 9529
+    },
+    {
+      "path": "src/zoo/dome/ops/modules/__pycache__/ms_deform_attn.cpython-39.pyc",
+      "sha": "9f371f4084c3f110e9801cba9ef960e3bda3b6ca",
+      "mode": "100644",
+      "bytes": 4999
+    },
+    {
+      "path": "src/zoo/dome/ops/modules/ms_deform_attn.py",
+      "sha": "0c22ac8b7611a7920115ce253bc9ef5510744dfd",
+      "mode": "100644",
+      "bytes": 6692
+    },
+    {
+      "path": "src/zoo/dome/ops/setup.py",
+      "sha": "c76d823200c0a3bbad37444958e8af8889fe653e",
+      "mode": "100644",
+      "bytes": 2561
+    },
+    {
+      "path": "src/zoo/dome/ops/src/cpu/ms_deform_attn_cpu.cpp",
+      "sha": "e1bf854de1f3860d20b6fef5c1a17817c268e70a",
+      "mode": "100644",
+      "bytes": 1256
+    },
+    {
+      "path": "src/zoo/dome/ops/src/cpu/ms_deform_attn_cpu.h",
+      "sha": "81b7b58a3d9502bbb684dc84687a526dedf94cae",
+      "mode": "100644",
+      "bytes": 1139
+    },
+    {
+      "path": "src/zoo/dome/ops/src/cuda/ms_deform_attn_cuda.cu",
+      "sha": "d6d583647cce987196d5ad1968a8a365a379e774",
+      "mode": "100644",
+      "bytes": 7316
+    },
+    {
+      "path": "src/zoo/dome/ops/src/cuda/ms_deform_attn_cuda.h",
+      "sha": "c7ae53f99c820ce6193b608ad344550348a0b42c",
+      "mode": "100644",
+      "bytes": 1140
+    },
+    {
+      "path": "src/zoo/dome/ops/src/cuda/ms_deform_im2col_cuda.cuh",
+      "sha": "6bc2acb7aea0eab2e9e91e769a16861e1652c284",
+      "mode": "100644",
+      "bytes": 54694
+    },
+    {
+      "path": "src/zoo/dome/ops/src/ms_deform_attn.h",
+      "sha": "ac0ef2ec25f7d0ee51ca2d807b159ddf85652017",
+      "mode": "100644",
+      "bytes": 1838
+    },
+    {
+      "path": "src/zoo/dome/ops/src/vision.cpp",
+      "sha": "2201f63a51dca16d0b31148ed2c9e8e47ec15bdc",
+      "mode": "100644",
+      "bytes": 799
+    },
+    {
+      "path": "src/zoo/dome/ops/test.py",
+      "sha": "8dbf6d5547d131f01a8c5c28b76557bd27a9334b",
+      "mode": "100644",
+      "bytes": 4087
+    },
+    {
+      "path": "src/zoo/dome/postprocessor.py",
+      "sha": "20582d8ea158074ee1344400a1e70d0526c5fac8",
+      "mode": "100644",
+      "bytes": 3302
+    },
+    {
+      "path": "src/zoo/dome/utils.py",
+      "sha": "707ae8cd880a6c1d51d2b42861038a3268bee3e8",
+      "mode": "100644",
+      "bytes": 5923
+    },
+    {
+      "path": "static/method.png",
+      "sha": "51dad403d0fba7ef386f53248a30fc3dd430c5aa",
+      "mode": "100644",
+      "bytes": 984363
+    },
+    {
+      "path": "tools/__pycache__/concatenate_images.cpython-311.pyc",
+      "sha": "ad33692cdb3af2b6bef8c84c5d007a991c67d28c",
+      "mode": "100644",
+      "bytes": 1672
+    },
+    {
+      "path": "tools/__pycache__/visualize_image_annotation.cpython-311.pyc",
+      "sha": "98098674ba386e06824d312690535e880b0927b5",
+      "mode": "100644",
+      "bytes": 5903
+    },
+    {
+      "path": "tools/__pycache__/visualize_src_flatten.cpython-311.pyc",
+      "sha": "6537d2be2d7f5d50cf0e2a2fac9c12c24e3e7678",
+      "mode": "100644",
+      "bytes": 2285
+    },
+    {
+      "path": "tools/benchmark/dataset.py",
+      "sha": "cf94cbed43bc89d7e42f4f3ff7dba749acdbdf03",
+      "mode": "100644",
+      "bytes": 3194
+    },
+    {
+      "path": "tools/benchmark/get_info.py",
+      "sha": "641797e7926ceb86b69d4afc989c065dc78b1173",
+      "mode": "100644",
+      "bytes": 1374
+    },
+    {
+      "path": "tools/benchmark/requirements.txt",
+      "sha": "55a3c0f0a63f0ad81e1d41a19753d7c550231c27",
+      "mode": "100644",
+      "bytes": 74
+    },
+    {
+      "path": "tools/benchmark/trt_benchmark.py",
+      "sha": "135ac3ae257fdc04771548b3ae8e603c7ce0161f",
+      "mode": "100644",
+      "bytes": 7676
+    },
+    {
+      "path": "tools/benchmark/utils.py",
+      "sha": "aaa6c1eb6b54089a165334b6c19e7579a0a25988",
+      "mode": "100644",
+      "bytes": 2509
+    },
+    {
+      "path": "tools/concatenate_images.py",
+      "sha": "cfa2d9705d32cdd71c36879af4020452b3315a9b",
+      "mode": "100644",
+      "bytes": 1371
+    },
+    {
+      "path": "tools/dataset/__pycache__/visdrone2coco.cpython-313.pyc",
+      "sha": "ccb8e7de587d19c274fb2ca9fd4ca086f45f3ada",
+      "mode": "100644",
+      "bytes": 6050
+    },
+    {
+      "path": "tools/dataset/coco_analyze/analyze_regional_object_counts.py",
+      "sha": "c24fd54086f6649ff5abccab885bcad0588f0729",
+      "mode": "100644",
+      "bytes": 2820
+    },
+    {
+      "path": "tools/dataset/remap_obj365.py",
+      "sha": "f4d481d332d319f5d71bba9b3d70e9ed6ede601a",
+      "mode": "100644",
+      "bytes": 5979
+    },
+    {
+      "path": "tools/dataset/resize_obj365.py",
+      "sha": "21444aa26dc35ba6fa7b9c1efb739dcb4b7f10b2",
+      "mode": "100644",
+      "bytes": 5309
+    },
+    {
+      "path": "tools/dataset/visdrone2coco.py",
+      "sha": "15c33b7e25606a42b8e97f91520a042d4aaad6e9",
+      "mode": "100644",
+      "bytes": 5225
+    },
+    {
+      "path": "tools/deployment/export_onnx.py",
+      "sha": "b7a55f30e25e1b995e6d44a3a40abaea020ff889",
+      "mode": "100644",
+      "bytes": 3277
+    },
+    {
+      "path": "tools/deployment/export_yolo_w_nms.py",
+      "sha": "206ae269e537167074a6a75378db78ee399ad2ac",
+      "mode": "100644",
+      "bytes": 2196
+    },
+    {
+      "path": "tools/inference/cppExample/onnx/CMakeLists.txt",
+      "sha": "85f2ade72d79a4022b7f8a542e1deb83c728f8b4",
+      "mode": "100644",
+      "bytes": 647
+    },
+    {
+      "path": "tools/inference/cppExample/onnx/onnxExample.cpp",
+      "sha": "62c98dba08faa253efb690dba071ad819a050961",
+      "mode": "100644",
+      "bytes": 13357
+    },
+    {
+      "path": "tools/inference/cppExample/openvino/CMakeLists.txt",
+      "sha": "cd2d16834f3b99e328c6cd5e28eca1a3c652d85a",
+      "mode": "100644",
+      "bytes": 542
+    },
+    {
+      "path": "tools/inference/cppExample/openvino/openvinoExample.cpp",
+      "sha": "9cf4be5cf66345321ae0f7691b9c76339e7ed360",
+      "mode": "100644",
+      "bytes": 1757
+    },
+    {
+      "path": "tools/inference/cppExample/trt/CMakeLists.txt",
+      "sha": "c3a4751807c93b8bf0fa1722116a0dc15cbccd50",
+      "mode": "100644",
+      "bytes": 878
+    },
+    {
+      "path": "tools/inference/cppExample/trt/trtExample.cpp",
+      "sha": "9d76b156b82cca8e0274d20ff006ee8ca2be197d",
+      "mode": "100644",
+      "bytes": 4624
+    },
+    {
+      "path": "tools/inference/onnx_inf.py",
+      "sha": "0811c83599f171ca21cde6d0a771002161a913fc",
+      "mode": "100644",
+      "bytes": 5169
+    },
+    {
+      "path": "tools/inference/openvino_inf.py",
+      "sha": "2b3654238526c162905c38ad848d1874633e7ff1",
+      "mode": "100644",
+      "bytes": 3819
+    },
+    {
+      "path": "tools/inference/requirements.txt",
+      "sha": "7dfc48a0a45dd17e8fa416ef21dd23db8e607efe",
+      "mode": "100644",
+      "bytes": 30
+    },
+    {
+      "path": "tools/inference/torch_inf.py",
+      "sha": "aa0c4566caa13c7c1556e17420fc710bec459c89",
+      "mode": "100644",
+      "bytes": 6511
+    },
+    {
+      "path": "tools/inference/trt_inf.py",
+      "sha": "44589de47c8830c9c77b1e391a60068e8c981aef",
+      "mode": "100644",
+      "bytes": 7620
+    },
+    {
+      "path": "tools/train_curve.py",
+      "sha": "6caa0ec7d00f5fa3e134180d2ff2563196d81346",
+      "mode": "100644",
+      "bytes": 2049
+    },
+    {
+      "path": "tools/visualization/fiftyone_vis.py",
+      "sha": "baeed0204e1d30ab95ff617286f9ecb42cdd4304",
+      "mode": "100644",
+      "bytes": 12869
+    },
+    {
+      "path": "tools/visualize_image_annotation.py",
+      "sha": "4974fadc67f2abc039ebe98bcf1f3689f03162f5",
+      "mode": "100644",
+      "bytes": 3705
+    },
+    {
+      "path": "tools/visualize_src_flatten.py",
+      "sha": "ad160e0c8c8065ab9234e08d4d5998d69127aacc",
+      "mode": "100644",
+      "bytes": 1176
+    },
+    {
+      "path": "train.py",
+      "sha": "ecb5842f618584df28cdc7c98da3ca485e696ef0",
+      "mode": "100644",
+      "bytes": 2727
+    },
+    {
+      "path": "weight/.DS_Store",
+      "sha": "5008ddfcf53c02e82d7eee2e57c38e5672ef89f6",
+      "mode": "100644",
+      "bytes": 6148
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
