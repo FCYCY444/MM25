@@ -1,0 +1,6 @@
+Original source: https://github.com/Gray-OREO/MST-Distill
+Resolved source: https://github.com/Gray-OREO/MST-Distill
+Imported upstream SHA: 053c9154f763e29e9ec33bb743cc6c82ca3bda9a
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
