@@ -1,0 +1,6 @@
+Original source: https://github.com/Evergreen0929/EEMTL
+Resolved source: https://github.com/Evergreen0929/EEMTL
+Imported upstream SHA: a32125cc20e360246bb4cb6baa77860ba14e4e5d
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

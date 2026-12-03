@@ -1,0 +1,811 @@
+{
+  "folder": "EEMTL",
+  "repo": "Evergreen0929/EEMTL",
+  "resolved_repo": "Evergreen0929/EEMTL",
+  "status": "imported",
+  "upstream_commit": "a32125cc20e360246bb4cb6baa77860ba14e4e5d",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "3e79a882846bb828862c2c528ec21fdd25e572504dd355eda15e19f16f61d5f7",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 130,
+  "code_file_count": 91,
+  "source_bytes": 14803023,
+  "example_file": "BridgeNet/main.py",
+  "omitted": [
+    {
+      "path": "HiTTs/assets/vis_label_init.png",
+      "sha": "47c4944ebddba750018028c04834e4c5baf27dd2",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    }
+  ],
+  "files": [
+    {
+      "path": "BridgeNet/.gitignore",
+      "sha": "ec6b49d5c3385389fbb23d5ac5bb10cbe8aefd66",
+      "mode": "100644",
+      "bytes": 43
+    },
+    {
+      "path": "BridgeNet/Install.md",
+      "sha": "907a8fd2a071e34106363e96e5f918ef017f1434",
+      "mode": "100644",
+      "bytes": 432
+    },
+    {
+      "path": "BridgeNet/README.md",
+      "sha": "82539284f48033c20086bda8ae21138685d7e3f5",
+      "mode": "100644",
+      "bytes": 7517
+    },
+    {
+      "path": "BridgeNet/assets/compare_show.png",
+      "sha": "5e55f7445f5efdc708129d14770a358b71423bd6",
+      "mode": "100644",
+      "bytes": 3319342
+    },
+    {
+      "path": "BridgeNet/assets/main_arch.png",
+      "sha": "21ae476360e7e71e738ad4258dfaabf81c4d6e4f",
+      "mode": "100644",
+      "bytes": 4802005
+    },
+    {
+      "path": "BridgeNet/assets/teaser.png",
+      "sha": "9147a31c60ce9c42022dab6fb95a428072f955ce",
+      "mode": "100644",
+      "bytes": 92779
+    },
+    {
+      "path": "BridgeNet/configs/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "BridgeNet/configs/mypath.py",
+      "sha": "e3df38058025337c45052dbf8132737e745457a7",
+      "mode": "100644",
+      "bytes": 302
+    },
+    {
+      "path": "BridgeNet/configs/nyud/nyud_internimageB_bridgenet.yml",
+      "sha": "ea1f284009cabc5201dc7f17f272ce0dc0313a78",
+      "mode": "100644",
+      "bytes": 1337
+    },
+    {
+      "path": "BridgeNet/configs/nyud/nyud_internimageL_bridgenet.yml",
+      "sha": "1fa8f818f16b972f7cefb2b3a05bc2ed53168fb7",
+      "mode": "100644",
+      "bytes": 1337
+    },
+    {
+      "path": "BridgeNet/configs/nyud/nyud_vitB_bridgenet.yml",
+      "sha": "cb21b5a622ad029df07583d89e48f891dda8f7f4",
+      "mode": "100644",
+      "bytes": 1299
+    },
+    {
+      "path": "BridgeNet/configs/nyud/nyud_vitL_bridgenet.yml",
+      "sha": "f0f2ff0c33efbd20dce8378716d2289e30ba5b3f",
+      "mode": "100644",
+      "bytes": 1298
+    },
+    {
+      "path": "BridgeNet/configs/pascal/pascal_internimageB_bridgenet.yml",
+      "sha": "cfccf0510797d73d0739f92660d6df3c1d0ecc71",
+      "mode": "100644",
+      "bytes": 1299
+    },
+    {
+      "path": "BridgeNet/configs/pascal/pascal_internimageL_bridgenet.yml",
+      "sha": "afe9a84c56f091b15070cd605b80a24aaaeeec9a",
+      "mode": "100644",
+      "bytes": 1299
+    },
+    {
+      "path": "BridgeNet/configs/pascal/pascal_vitB_bridgenet.yml",
+      "sha": "61ccc3c5df1029755e757bae1b0c010caec84301",
+      "mode": "100644",
+      "bytes": 1256
+    },
+    {
+      "path": "BridgeNet/configs/pascal/pascal_vitL_bridgenet.yml",
+      "sha": "15fd6456232a556ba32d01cbfcf9fc3868ebe057",
+      "mode": "100644",
+      "bytes": 1256
+    },
+    {
+      "path": "BridgeNet/data/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "BridgeNet/data/db_info/context_classes.json",
+      "sha": "be4cab818666cb4684f51f88a9f25864c7b2e2db",
+      "mode": "100644",
+      "bytes": 7337
+    },
+    {
+      "path": "BridgeNet/data/db_info/nyu_classes.json",
+      "sha": "fb3c87059aec87ed560a6673a08469fa8d23baa0",
+      "mode": "100644",
+      "bytes": 16912
+    },
+    {
+      "path": "BridgeNet/data/db_info/pascal_map.npy",
+      "sha": "e18d329c90882f1587f0ba5f5a9074709d191fe3",
+      "mode": "100644",
+      "bytes": 1104
+    },
+    {
+      "path": "BridgeNet/data/db_info/pascal_part.json",
+      "sha": "a269c2a7d908a2b57751cbdbea8e37173a1079bc",
+      "mode": "100644",
+      "bytes": 6062
+    },
+    {
+      "path": "BridgeNet/data/nyud.py",
+      "sha": "230945a3d627edb2a3f9b9e4c5363b2f25750eb8",
+      "mode": "100644",
+      "bytes": 6844
+    },
+    {
+      "path": "BridgeNet/data/pascal_context.py",
+      "sha": "d606e153a4e70efdc14905cfdd4656ce59470f2d",
+      "mode": "100644",
+      "bytes": 17530
+    },
+    {
+      "path": "BridgeNet/data/transforms.py",
+      "sha": "2b84431c21ae5bace8e7815a35553fb0af115aaf",
+      "mode": "100644",
+      "bytes": 13930
+    },
+    {
+      "path": "BridgeNet/evaluation/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "BridgeNet/evaluation/eval_depth.py",
+      "sha": "43987eb9aef9054c08e63ecc0c3f0e6b25f34f16",
+      "mode": "100644",
+      "bytes": 2278
+    },
+    {
+      "path": "BridgeNet/evaluation/eval_edge.py",
+      "sha": "4351c4dee684928deee8184dd719295b3bcf7316",
+      "mode": "100644",
+      "bytes": 1310
+    },
+    {
+      "path": "BridgeNet/evaluation/eval_human_parts.py",
+      "sha": "463a438159ef15f4cca7ee8eb5cbd53db805be7f",
+      "mode": "100644",
+      "bytes": 2239
+    },
+    {
+      "path": "BridgeNet/evaluation/eval_normals.py",
+      "sha": "9c758c95455000aa00a1482982e986ae0824e536",
+      "mode": "100644",
+      "bytes": 1482
+    },
+    {
+      "path": "BridgeNet/evaluation/eval_sal.py",
+      "sha": "c8abbedd97fab8083467bca0aafb9f9bc408e0d2",
+      "mode": "100644",
+      "bytes": 2821
+    },
+    {
+      "path": "BridgeNet/evaluation/eval_semseg.py",
+      "sha": "152e0c961b34fb0028e5c194d1e4307dc3dd1268",
+      "mode": "100644",
+      "bytes": 3495
+    },
+    {
+      "path": "BridgeNet/evaluation/evaluate_utils.py",
+      "sha": "1f1f059386235d7585d7389d025b623ec364ea16",
+      "mode": "100644",
+      "bytes": 4144
+    },
+    {
+      "path": "BridgeNet/evaluation/jaccard.py",
+      "sha": "a792e44c5e2e57cc4d8295322a91a34d0f5cafdf",
+      "mode": "100644",
+      "bytes": 1297
+    },
+    {
+      "path": "BridgeNet/losses/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "BridgeNet/losses/loss_functions.py",
+      "sha": "78f4f806505b0fff9923c894ba1ee5eb1be1b36f",
+      "mode": "100644",
+      "bytes": 6002
+    },
+    {
+      "path": "BridgeNet/losses/loss_schemes.py",
+      "sha": "c378baaed4d90a5f373857427e6e544bda7610f2",
+      "mode": "100644",
+      "bytes": 1491
+    },
+    {
+      "path": "BridgeNet/main.py",
+      "sha": "b20b2df9df820eb8781b3c487073f1d03483639e",
+      "mode": "100644",
+      "bytes": 6612
+    },
+    {
+      "path": "BridgeNet/models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "BridgeNet/models/intern_image.py",
+      "sha": "22d12b86baac7431055950a2fa6201ee631f7f8c",
+      "mode": "100644",
+      "bytes": 26767
+    },
+    {
+      "path": "BridgeNet/models/ops_dcnv3/functions/__init__.py",
+      "sha": "063487930895bf7b53bac670cd3d69d570b85833",
+      "mode": "100644",
+      "bytes": 281
+    },
+    {
+      "path": "BridgeNet/models/ops_dcnv3/functions/dcnv3_func.py",
+      "sha": "4dac8fbd6135e9cb9e8c0c92904bed463e817aa5",
+      "mode": "100644",
+      "bytes": 7346
+    },
+    {
+      "path": "BridgeNet/models/ops_dcnv3/make.sh",
+      "sha": "e950bb5060ec89c1716b7409673d3f25c689a227",
+      "mode": "100644",
+      "bytes": 272
+    },
+    {
+      "path": "BridgeNet/models/ops_dcnv3/modules/__init__.py",
+      "sha": "47216fdd1e65b6ee01b223195ba367d3424d7716",
+      "mode": "100644",
+      "bytes": 262
+    },
+    {
+      "path": "BridgeNet/models/ops_dcnv3/modules/dcnv3.py",
+      "sha": "a7d06507ced94af235c46d0ceba796c9cfe65654",
+      "mode": "100644",
+      "bytes": 12109
+    },
+    {
+      "path": "BridgeNet/models/ops_dcnv3/setup.py",
+      "sha": "28e12fdc68c84705f44228f176e3d51a4eebd0bd",
+      "mode": "100644",
+      "bytes": 2191
+    },
+    {
+      "path": "BridgeNet/models/ops_dcnv3/src/cpu/dcnv3_cpu.cpp",
+      "sha": "a3bddc1814e0cae6076102b94bed415f45f61f14",
+      "mode": "100644",
+      "bytes": 1742
+    },
+    {
+      "path": "BridgeNet/models/ops_dcnv3/src/cpu/dcnv3_cpu.h",
+      "sha": "d457bcbddf7c8fead715109591683012d341d4ea",
+      "mode": "100644",
+      "bytes": 1625
+    },
+    {
+      "path": "BridgeNet/models/ops_dcnv3/src/cuda/dcnv3_cuda.cu",
+      "sha": "528409571ee3062246e34205717795ba6b1b6f9f",
+      "mode": "100644",
+      "bytes": 8038
+    },
+    {
+      "path": "BridgeNet/models/ops_dcnv3/src/cuda/dcnv3_cuda.h",
+      "sha": "069f2829a927e27d7f341885509e837d09004a8c",
+      "mode": "100644",
+      "bytes": 1640
+    },
+    {
+      "path": "BridgeNet/models/ops_dcnv3/src/cuda/dcnv3_im2col_cuda.cuh",
+      "sha": "b551ba3fb99d75005056064d2dc3d4e896990462",
+      "mode": "100644",
+      "bytes": 49955
+    },
+    {
+      "path": "BridgeNet/models/ops_dcnv3/src/dcnv3.h",
+      "sha": "029648e17afb8556e90908fcdbe2da237973dca0",
+      "mode": "100644",
+      "bytes": 2518
+    },
+    {
+      "path": "BridgeNet/models/ops_dcnv3/src/vision.cpp",
+      "sha": "1f7a9087147bb8752202064c154c43078df3ad88",
+      "mode": "100644",
+      "bytes": 699
+    },
+    {
+      "path": "BridgeNet/models/ops_dcnv3/test.py",
+      "sha": "0277bef4fb537bfdaa69636b0753df62597b88be",
+      "mode": "100644",
+      "bytes": 9961
+    },
+    {
+      "path": "BridgeNet/models/transformer_net.py",
+      "sha": "4fff0ffea69cf919a36f572ccc2908cea24700dc",
+      "mode": "100644",
+      "bytes": 1328
+    },
+    {
+      "path": "BridgeNet/models/transformers/BridgeNet.py",
+      "sha": "7cc380c5d4f6e87390c805aa714b977cf15ec20c",
+      "mode": "100644",
+      "bytes": 36934
+    },
+    {
+      "path": "BridgeNet/models/transformers/attention_block.py",
+      "sha": "495c6183641667f2fc789c467a7095cd085b2d1d",
+      "mode": "100644",
+      "bytes": 9053
+    },
+    {
+      "path": "BridgeNet/models/transformers/transformer_decoder.py",
+      "sha": "49970975388a6d10668a1022e6cf17697a4f5f60",
+      "mode": "100644",
+      "bytes": 8803
+    },
+    {
+      "path": "BridgeNet/models/transformers/vit.py",
+      "sha": "6d03a7f39d709b23adcfc310e5f39b7824a44282",
+      "mode": "100644",
+      "bytes": 44816
+    },
+    {
+      "path": "BridgeNet/run.sh",
+      "sha": "a8d46ccc3a31fdad4ca991c731ca6742ad1703e0",
+      "mode": "100644",
+      "bytes": 272
+    },
+    {
+      "path": "BridgeNet/run_nyud.sh",
+      "sha": "75151ccd11cdcd522d494a1e0c0e8b1e5893aa00",
+      "mode": "100644",
+      "bytes": 273
+    },
+    {
+      "path": "BridgeNet/utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "BridgeNet/utils/common_config.py",
+      "sha": "b253433591e7856b5dfba7f12c8feadca2e183c2",
+      "mode": "100644",
+      "bytes": 11607
+    },
+    {
+      "path": "BridgeNet/utils/config.py",
+      "sha": "29bd5d8e611436df205e6516d7b4e634da52c9fb",
+      "mode": "100644",
+      "bytes": 4750
+    },
+    {
+      "path": "BridgeNet/utils/custom_collate.py",
+      "sha": "d996503a8aef3c59aef1c7c5e5b370ee19f6792f",
+      "mode": "100644",
+      "bytes": 3062
+    },
+    {
+      "path": "BridgeNet/utils/logger.py",
+      "sha": "9bc632d65a6e39918d750f21ddb76a0ad890acce",
+      "mode": "100644",
+      "bytes": 1074
+    },
+    {
+      "path": "BridgeNet/utils/test_utils.py",
+      "sha": "0f25bfbb67bcd54303596bdde054c59e00ed0da4",
+      "mode": "100644",
+      "bytes": 1488
+    },
+    {
+      "path": "BridgeNet/utils/train_utils.py",
+      "sha": "5405807651c5b6b2887a8ee4a5e0d5de9f713f3c",
+      "mode": "100644",
+      "bytes": 4310
+    },
+    {
+      "path": "BridgeNet/utils/utils.py",
+      "sha": "c377af760731612e77857e69accf44e1596abf87",
+      "mode": "100644",
+      "bytes": 2090
+    },
+    {
+      "path": "HiTTs/README.md",
+      "sha": "29e9eb140c2aeccc408a102e40b50d40d813109c",
+      "mode": "100644",
+      "bytes": 6081
+    },
+    {
+      "path": "HiTTs/assets/main_arch.png",
+      "sha": "a4a49ba86adac738a3bd94aacc875f2cba2e02d6",
+      "mode": "100644",
+      "bytes": 2527995
+    },
+    {
+      "path": "HiTTs/configs/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "HiTTs/configs/nyud/hitts.yml",
+      "sha": "03b29191ab7c48e2dde008c76b19f1a53d07265c",
+      "mode": "100644",
+      "bytes": 810
+    },
+    {
+      "path": "HiTTs/configs/nyud/hitts_random.yml",
+      "sha": "350e8e3c5d7cbd5a3e4f3335c5ef571c85a6b279",
+      "mode": "100644",
+      "bytes": 818
+    },
+    {
+      "path": "HiTTs/configs/nyud/hitts_vit.yml",
+      "sha": "07fa1555c8219761e1296cf58553392370a647ce",
+      "mode": "100644",
+      "bytes": 801
+    },
+    {
+      "path": "HiTTs/configs/pascal/hitts.yml",
+      "sha": "152dc3309b8b694d83a231c0001c49df75fc157a",
+      "mode": "100644",
+      "bytes": 936
+    },
+    {
+      "path": "HiTTs/configs/pascal/hitts_vit.yml",
+      "sha": "f30c3b24a198abb42b71edd2155d5417dc20927a",
+      "mode": "100644",
+      "bytes": 933
+    },
+    {
+      "path": "HiTTs/data/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "HiTTs/data/custom_collate.py",
+      "sha": "4839f9704b6c83cc4c18690bcd642c0c21348e40",
+      "mode": "100644",
+      "bytes": 2965
+    },
+    {
+      "path": "HiTTs/data/db_info/context_classes.json",
+      "sha": "be4cab818666cb4684f51f88a9f25864c7b2e2db",
+      "mode": "100644",
+      "bytes": 7337
+    },
+    {
+      "path": "HiTTs/data/db_info/nyu_classes.json",
+      "sha": "fb3c87059aec87ed560a6673a08469fa8d23baa0",
+      "mode": "100644",
+      "bytes": 16912
+    },
+    {
+      "path": "HiTTs/data/db_info/pascal_map.npy",
+      "sha": "e18d329c90882f1587f0ba5f5a9074709d191fe3",
+      "mode": "100644",
+      "bytes": 1104
+    },
+    {
+      "path": "HiTTs/data/db_info/pascal_part.json",
+      "sha": "a269c2a7d908a2b57751cbdbea8e37173a1079bc",
+      "mode": "100644",
+      "bytes": 6062
+    },
+    {
+      "path": "HiTTs/data/nyud.py",
+      "sha": "cce8fd84f365f08ad9ecc646760b005e1137e247",
+      "mode": "100644",
+      "bytes": 5948
+    },
+    {
+      "path": "HiTTs/data/pascal_context.py",
+      "sha": "f508ea34d7da0536f79d99ef8f76cf75bb23c1db",
+      "mode": "100644",
+      "bytes": 24451
+    },
+    {
+      "path": "HiTTs/data/ssl_mapping/cityscapes/onelabel.pth",
+      "sha": "5445acd33a4f0b3f3aabf29e65e2d898b9567500",
+      "mode": "100644",
+      "bytes": 24168
+    },
+    {
+      "path": "HiTTs/data/ssl_mapping/nyud_low/onelabel.pth",
+      "sha": "c629fdf0ccb1c689c0f35c3adeb28c18ddcfeeb2",
+      "mode": "100644",
+      "bytes": 9908
+    },
+    {
+      "path": "HiTTs/data/ssl_mapping/nyud_low/randomlabels.pth",
+      "sha": "9bf574d5191904dbf06fa8c23b917d9a5f106d24",
+      "mode": "100644",
+      "bytes": 9908
+    },
+    {
+      "path": "HiTTs/data/ssl_mapping/pascal/new_onelabel.pth",
+      "sha": "d2c4dd44c150ed7154033a6792b4974c55253099",
+      "mode": "100644",
+      "bytes": 759407
+    },
+    {
+      "path": "HiTTs/data/ssl_mapping/pascal/new_randomlabels.pth",
+      "sha": "517190c0284394194449e932d072a41cfa343d37",
+      "mode": "100644",
+      "bytes": 759407
+    },
+    {
+      "path": "HiTTs/data/ssl_mapping/pascal/onelabel.npy",
+      "sha": "2a447b8e3d1e8c516ba446b12433f359daee411e",
+      "mode": "100644",
+      "bytes": 574492
+    },
+    {
+      "path": "HiTTs/data/ssl_mapping/pascal/randomlabels.npy",
+      "sha": "ecf2fa83fea8ffd99ffd7144f46f3a31464fadd3",
+      "mode": "100644",
+      "bytes": 1239323
+    },
+    {
+      "path": "HiTTs/data/transforms.py",
+      "sha": "70ced5cc68773fb975a09101148db11cd4b9ec9b",
+      "mode": "100644",
+      "bytes": 13899
+    },
+    {
+      "path": "HiTTs/evaluation/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "HiTTs/evaluation/eval_depth.py",
+      "sha": "6ffd2f0a2d6edb1f651d06fa35bf846186d27c21",
+      "mode": "100644",
+      "bytes": 4971
+    },
+    {
+      "path": "HiTTs/evaluation/eval_edge.py",
+      "sha": "a4ff44dd96fc44a82737bc0c6b98e0d56a13aafd",
+      "mode": "100644",
+      "bytes": 1129
+    },
+    {
+      "path": "HiTTs/evaluation/eval_human_parts.py",
+      "sha": "9d280675e856706e213dc20bd953b69ef5f29ff2",
+      "mode": "100644",
+      "bytes": 5362
+    },
+    {
+      "path": "HiTTs/evaluation/eval_normals.py",
+      "sha": "7c1978cedb6c001dcdd24865cd00052544482bed",
+      "mode": "100644",
+      "bytes": 4268
+    },
+    {
+      "path": "HiTTs/evaluation/eval_sal.py",
+      "sha": "8cf5a78e45cfc20dfca8a27ba148ca5a1e7eed59",
+      "mode": "100644",
+      "bytes": 4070
+    },
+    {
+      "path": "HiTTs/evaluation/eval_semseg.py",
+      "sha": "08aeebdcce1405aae4ad56c9058016f001107e3a",
+      "mode": "100644",
+      "bytes": 6949
+    },
+    {
+      "path": "HiTTs/evaluation/evaluate_utils.py",
+      "sha": "60aa1c4ccea70f163a9f9d7fbb6da2d69252bdf3",
+      "mode": "100644",
+      "bytes": 4569
+    },
+    {
+      "path": "HiTTs/evaluation/jaccard.py",
+      "sha": "a792e44c5e2e57cc4d8295322a91a34d0f5cafdf",
+      "mode": "100644",
+      "bytes": 1297
+    },
+    {
+      "path": "HiTTs/evaluation/seism/README.md",
+      "sha": "d72dab66b923bae1801c0d0b86e94f50d9c8deae",
+      "mode": "100644",
+      "bytes": 1737
+    },
+    {
+      "path": "HiTTs/evaluation/seism/pr_curves_base.m",
+      "sha": "c3b3e4e52acf570d13a48eaa3e2003431bf72799",
+      "mode": "100644",
+      "bytes": 2537
+    },
+    {
+      "path": "HiTTs/evaluation/seism/read_one_png.m",
+      "sha": "057dc503fbf997b2283b0380190eeed57fe3bc34",
+      "mode": "100644",
+      "bytes": 285
+    },
+    {
+      "path": "HiTTs/losses/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "HiTTs/losses/loss_functions.py",
+      "sha": "7f360b9c269b738d33905373a15af7df665ce311",
+      "mode": "100644",
+      "bytes": 14072
+    },
+    {
+      "path": "HiTTs/losses/loss_schemes.py",
+      "sha": "f42e60ffb19f0cac788bba9233832a9012ca2ee4",
+      "mode": "100644",
+      "bytes": 12973
+    },
+    {
+      "path": "HiTTs/main_distill.py",
+      "sha": "644ec9dc74e79d37f2afa32eaca07e883999363c",
+      "mode": "100644",
+      "bytes": 9487
+    },
+    {
+      "path": "HiTTs/models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "HiTTs/models/mlphead.py",
+      "sha": "ccb6435fa191bd4ef44dbc491c67d8530bb7c950",
+      "mode": "100644",
+      "bytes": 330
+    },
+    {
+      "path": "HiTTs/models/models.py",
+      "sha": "07e0a42a67d10cd1cb6f76a927fb7375b9c1a9c9",
+      "mode": "100644",
+      "bytes": 15101
+    },
+    {
+      "path": "HiTTs/models/normal_clusters.py",
+      "sha": "21455d0af33514f8abce48f5f3af8490b06ca7fa",
+      "mode": "100644",
+      "bytes": 4830
+    },
+    {
+      "path": "HiTTs/models/prompt_aspp.py",
+      "sha": "c48eb535d6c274941866fe0b4b0e482b16c2ab13",
+      "mode": "100644",
+      "bytes": 13182
+    },
+    {
+      "path": "HiTTs/models/resnet.py",
+      "sha": "c3eb4fba521cddcb629b943220c1bd873ed5db2c",
+      "mode": "100644",
+      "bytes": 15756
+    },
+    {
+      "path": "HiTTs/models/resnet_dilated.py",
+      "sha": "e796fed4bc29e46245584f42264e5dd41ce5a3d3",
+      "mode": "100644",
+      "bytes": 3719
+    },
+    {
+      "path": "HiTTs/models/transformers/vit.py",
+      "sha": "6a9aecefe2c79a11173cac9e9a32f7c23f926860",
+      "mode": "100644",
+      "bytes": 44381
+    },
+    {
+      "path": "HiTTs/run_hitts.sh",
+      "sha": "4a78da4adbe0545a1aebc555766bab21570392ff",
+      "mode": "100644",
+      "bytes": 179
+    },
+    {
+      "path": "HiTTs/run_hitts_nyud.sh",
+      "sha": "dcc6da9c3fa889dfe25a6d9e6a9fee01ec183b71",
+      "mode": "100644",
+      "bytes": 179
+    },
+    {
+      "path": "HiTTs/utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "HiTTs/utils/common_config.py",
+      "sha": "8157382dfa9ee4af9ff0ef2580295898fa5964b8",
+      "mode": "100644",
+      "bytes": 10515
+    },
+    {
+      "path": "HiTTs/utils/config.py",
+      "sha": "a803626fc3340d0e2e36deff81daa583beca050c",
+      "mode": "100644",
+      "bytes": 6914
+    },
+    {
+      "path": "HiTTs/utils/custom_collate.py",
+      "sha": "6123a4443d15320bca3ae9ed300b83267b8be861",
+      "mode": "100644",
+      "bytes": 3069
+    },
+    {
+      "path": "HiTTs/utils/helpers.py",
+      "sha": "44f204eefa31ec87628d44bd9a1b70681b589440",
+      "mode": "100644",
+      "bytes": 3050
+    },
+    {
+      "path": "HiTTs/utils/logger.py",
+      "sha": "9bc632d65a6e39918d750f21ddb76a0ad890acce",
+      "mode": "100644",
+      "bytes": 1074
+    },
+    {
+      "path": "HiTTs/utils/mypath.py",
+      "sha": "89fcf863d2288bc5a68c18f268a27e6530b36b7a",
+      "mode": "100644",
+      "bytes": 340
+    },
+    {
+      "path": "HiTTs/utils/test_utils.py",
+      "sha": "5ca12d96126d825e67730ef031637c0a4b14fda0",
+      "mode": "100644",
+      "bytes": 3661
+    },
+    {
+      "path": "HiTTs/utils/train_utils.py",
+      "sha": "5010417d234e2bfe49904e3c5824157e16a2fd69",
+      "mode": "100644",
+      "bytes": 9271
+    },
+    {
+      "path": "HiTTs/utils/utils.py",
+      "sha": "eb25d381bd9317fe326c439ccf9e9f9309d7b589",
+      "mode": "100644",
+      "bytes": 3165
+    },
+    {
+      "path": "LICENSE",
+      "sha": "1c8b0984e1fc519199c938ace50787170b7759fb",
+      "mode": "100644",
+      "bytes": 1071
+    },
+    {
+      "path": "README.md",
+      "sha": "99f5f6334b704702af1d28cd095966caa30b2761",
+      "mode": "100644",
+      "bytes": 4908
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
