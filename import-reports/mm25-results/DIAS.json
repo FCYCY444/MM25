@@ -1,0 +1,210 @@
+{
+  "folder": "DIAS",
+  "repo": "Genera1Z/DIAS",
+  "resolved_repo": "Genera1Z/DIAS",
+  "status": "imported",
+  "upstream_commit": "41dedff9ceb06e65cc1bc54b31d8b71f056b1703",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "f8b7a17b5c3ccc17ae21b54f01b8f5c9d585476843660ab156193d6f979f014f",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 31,
+  "code_file_count": 27,
+  "source_bytes": 145447,
+  "example_file": "eval.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "03ded5fc059d57821a34bbc5ad39e1d0f2261e39",
+      "mode": "100644",
+      "bytes": 115
+    },
+    {
+      "path": "LICENSE",
+      "sha": "b21b71cdbd4ebd02b1c020ad555545aee3bb844f",
+      "mode": "100644",
+      "bytes": 1065
+    },
+    {
+      "path": "config-dias/dias_r-clevrtex.py",
+      "sha": "7d4676a7b401df2e2e48b86227e6c5d0b41d4e98",
+      "mode": "100644",
+      "bytes": 7938
+    },
+    {
+      "path": "config-dias/dias_r-coco.py",
+      "sha": "5cb6723494e6e2e2164198f59649294d52878633",
+      "mode": "100644",
+      "bytes": 7920
+    },
+    {
+      "path": "config-dias/dias_r-voc.py",
+      "sha": "bea2b9bb60d2433f91951c706796123434295d38",
+      "mode": "100644",
+      "bytes": 7926
+    },
+    {
+      "path": "eval.py",
+      "sha": "5cb5555ec1c66c6b690677c9307ba3f6a9877d2a",
+      "mode": "100644",
+      "bytes": 7828
+    },
+    {
+      "path": "object_centric_bench/__init__.py",
+      "sha": "f5c2c3ffb3450704457254de9eb53382dfd2626a",
+      "mode": "100644",
+      "bytes": 64
+    },
+    {
+      "path": "object_centric_bench/datum/__init__.py",
+      "sha": "a2381c979fe715ddca99ee9b2fbff98fbcb0f861",
+      "mode": "100644",
+      "bytes": 432
+    },
+    {
+      "path": "object_centric_bench/datum/collate.py",
+      "sha": "4596d2100843712d3a7e99dc945e891f78252c5d",
+      "mode": "100644",
+      "bytes": 2667
+    },
+    {
+      "path": "object_centric_bench/datum/dataset.py",
+      "sha": "8f39c588819db41dbec4639bc9e3e7f184e6beb1",
+      "mode": "100644",
+      "bytes": 922
+    },
+    {
+      "path": "object_centric_bench/datum/dataset_clevrtex.py",
+      "sha": "693ae8bce772e548f67411c1f94667f4a956088a",
+      "mode": "100755",
+      "bytes": 7750
+    },
+    {
+      "path": "object_centric_bench/datum/dataset_coco.py",
+      "sha": "44bfe1bdea025cae3b7416b34f5bcdbe50e4c6a4",
+      "mode": "100644",
+      "bytes": 13044
+    },
+    {
+      "path": "object_centric_bench/datum/dataset_voc.py",
+      "sha": "0964182f5381cd0072facca1a3920e03e74e5abc",
+      "mode": "100755",
+      "bytes": 7674
+    },
+    {
+      "path": "object_centric_bench/datum/transform.py",
+      "sha": "b75038018d29e847d9375ac2568929082946bb66",
+      "mode": "100644",
+      "bytes": 12624
+    },
+    {
+      "path": "object_centric_bench/learn/__init__.py",
+      "sha": "dc48cb53c734c5fb40d1b51b72b88f40bab5af0d",
+      "mode": "100644",
+      "bytes": 367
+    },
+    {
+      "path": "object_centric_bench/learn/callback.py",
+      "sha": "cb49c76ed8daa4d1decbca68b214c1fd45467699",
+      "mode": "100644",
+      "bytes": 1327
+    },
+    {
+      "path": "object_centric_bench/learn/callback_log.py",
+      "sha": "6b401568eeb77ca37160652a0d451bf2e8bf4444",
+      "mode": "100644",
+      "bytes": 3877
+    },
+    {
+      "path": "object_centric_bench/learn/callback_sched.py",
+      "sha": "47aeb79ca39d9a9dc3178b6eaad28c4791cdadba",
+      "mode": "100644",
+      "bytes": 2262
+    },
+    {
+      "path": "object_centric_bench/learn/metric.py",
+      "sha": "fc30035289314c3d804efcca4c4fd4d2cc1e1118",
+      "mode": "100644",
+      "bytes": 9446
+    },
+    {
+      "path": "object_centric_bench/learn/optim.py",
+      "sha": "e67b92702a2a35dddc726f4bdebe15b3bb2dc169",
+      "mode": "100644",
+      "bytes": 786
+    },
+    {
+      "path": "object_centric_bench/model/__init__.py",
+      "sha": "1fec3b31992a39b508db413e1ed2cd0054a67d12",
+      "mode": "100644",
+      "bytes": 667
+    },
+    {
+      "path": "object_centric_bench/model/basic.py",
+      "sha": "a5998445622d4dde30afed758bd769df2ee8072a",
+      "mode": "100644",
+      "bytes": 9430
+    },
+    {
+      "path": "object_centric_bench/model/dias.py",
+      "sha": "a4477520939b4ceec4affa00ad8950d49f7d7c7a",
+      "mode": "100644",
+      "bytes": 7675
+    },
+    {
+      "path": "object_centric_bench/model/ocl.py",
+      "sha": "a05c58f5d3941bad12341fa195f7aa0dc4cdabc6",
+      "mode": "100644",
+      "bytes": 5226
+    },
+    {
+      "path": "object_centric_bench/util.py",
+      "sha": "a84aab2c07567ac3cfb2f94881b73ebcc6e0ad20",
+      "mode": "100755",
+      "bytes": 5702
+    },
+    {
+      "path": "object_centric_bench/util_datum.py",
+      "sha": "914f45fde655d89628b7ae567908c8a13fd0c660",
+      "mode": "100755",
+      "bytes": 2424
+    },
+    {
+      "path": "object_centric_bench/util_learn.py",
+      "sha": "b45d3c35517500cdc6521b97b4510e81e557f259",
+      "mode": "100755",
+      "bytes": 1865
+    },
+    {
+      "path": "object_centric_bench/util_model.py",
+      "sha": "36378e3f15ee4b2842b11db1a0bb3529df747fcc",
+      "mode": "100755",
+      "bytes": 632
+    },
+    {
+      "path": "readme.md",
+      "sha": "6fb225dbf475dbf9c775a1414e447c581f1b7c2f",
+      "mode": "100644",
+      "bytes": 6737
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "e1d478b8c2b699ce20aa61d7d6d91d6c704ee975",
+      "mode": "100644",
+      "bytes": 485
+    },
+    {
+      "path": "train.py",
+      "sha": "2271083ad777aee22a83ac73d740bfb569d45ed6",
+      "mode": "100644",
+      "bytes": 8570
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

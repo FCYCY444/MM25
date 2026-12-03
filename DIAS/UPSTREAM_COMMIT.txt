@@ -1,0 +1,6 @@
+Original source: https://github.com/Genera1Z/DIAS
+Resolved source: https://github.com/Genera1Z/DIAS
+Imported upstream SHA: 41dedff9ceb06e65cc1bc54b31d8b71f056b1703
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
