@@ -1,0 +1,510 @@
+{
+  "folder": "FSCDiff",
+  "repo": "lgwplay/FSCDiff",
+  "resolved_repo": "lgwplay/FSCDiff",
+  "status": "imported",
+  "upstream_commit": "5a646739dc42ce5543cc0f5e0b2998dc29d4f1bd",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "e02e99380b0a6291b3ada58b330a844fef677f5818587c44add7d72944224443",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 81,
+  "code_file_count": 35,
+  "source_bytes": 15252280,
+  "example_file": "FSCDiff-main/sample.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "FSCDiff-main/README.md",
+      "sha": "7c58b9859688716ffa30d1d86f5f699e2c519549",
+      "mode": "100644",
+      "bytes": 3139
+    },
+    {
+      "path": "FSCDiff-main/config/b2/camoDiffusion-E_384x384.yaml",
+      "sha": "6135edc689ada898e21ff32c651e1d27ec7a7d01",
+      "mode": "100644",
+      "bytes": 166
+    },
+    {
+      "path": "FSCDiff-main/config/b2/camoDiffusion_352x352.yaml",
+      "sha": "405af7d5b59a6274bfd735f3b044cb8a5010da01",
+      "mode": "100644",
+      "bytes": 822
+    },
+    {
+      "path": "FSCDiff-main/config/b2/camoDiffusion_384x384.yaml",
+      "sha": "03d749d5d52b2654a17a595fe60c7c90a20430c2",
+      "mode": "100644",
+      "bytes": 796
+    },
+    {
+      "path": "FSCDiff-main/config/camoDiffusion-E_384x384.yaml",
+      "sha": "697c9397aa19e6d881c6d0f088942c2899db32de",
+      "mode": "100644",
+      "bytes": 163
+    },
+    {
+      "path": "FSCDiff-main/config/camoDiffusion_352x352.yaml",
+      "sha": "070ceb5973a0cd23befc134da87d9aff0d4981f7",
+      "mode": "100644",
+      "bytes": 819
+    },
+    {
+      "path": "FSCDiff-main/config/camoDiffusion_384x384.yaml",
+      "sha": "77e9d21495aaad9ce5c8d960a82abe6fa4950035",
+      "mode": "100644",
+      "bytes": 534
+    },
+    {
+      "path": "FSCDiff-main/config/dataset_352x352.yaml",
+      "sha": "f3ffbcac93a2b1067ebbb97a158ad91ef1c41d8c",
+      "mode": "100644",
+      "bytes": 1370
+    },
+    {
+      "path": "FSCDiff-main/dataset/__pycache__/data_val.cpython-39.pyc",
+      "sha": "92806cc1992c1bd683ebdeaf2e11c4bd0854a4ac",
+      "mode": "100644",
+      "bytes": 10331
+    },
+    {
+      "path": "FSCDiff-main/dataset/cds2k_dataset.py",
+      "sha": "5aee7a0360e93d7c655ac85bbb1c295a842e2f1e",
+      "mode": "100644",
+      "bytes": 2446
+    },
+    {
+      "path": "FSCDiff-main/dataset/data_val.py",
+      "sha": "46ea6336094646e4813037f9851432ec458e3a17",
+      "mode": "100644",
+      "bytes": 11606
+    },
+    {
+      "path": "FSCDiff-main/dataset/dataset_utils/__pycache__/boundary_modification.cpython-39.pyc",
+      "sha": "6fbd4f9d411d410fc609d0af56d469bb7ff1b813",
+      "mode": "100644",
+      "bytes": 2041
+    },
+    {
+      "path": "FSCDiff-main/dataset/dataset_utils/__pycache__/de_transform.cpython-39.pyc",
+      "sha": "a8fffed0f600f5b724f0fb14d5b7f03bd7c9be12",
+      "mode": "100644",
+      "bytes": 1954
+    },
+    {
+      "path": "FSCDiff-main/dataset/dataset_utils/boundary_modification.py",
+      "sha": "c87fd624edfae58bfdbcb4f6215155a215f72121",
+      "mode": "100644",
+      "bytes": 3111
+    },
+    {
+      "path": "FSCDiff-main/dataset/dataset_utils/de_transform.py",
+      "sha": "f5f252eb7f107b8fafe3e888135ebc5d7443c5c6",
+      "mode": "100644",
+      "bytes": 2241
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/LICENSE",
+      "sha": "48a4a8fc9fb23c4b704c98c6f0eee41f76302112",
+      "mode": "100644",
+      "bytes": 1087
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/README.md",
+      "sha": "d56d7d85cd7463cba030e8834e2034bf713aba6d",
+      "mode": "100644",
+      "bytes": 9818
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/__init__.py",
+      "sha": "393fbc31998d9c61201de456480839818ee19b2c",
+      "mode": "100644",
+      "bytes": 727
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/__pycache__/__init__.cpython-39.pyc",
+      "sha": "cb286c4d9770ddeacd42024a2510274fc21b4d48",
+      "mode": "100644",
+      "bytes": 1012
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/__pycache__/continuous_time_gaussian_diffusion.cpython-39.pyc",
+      "sha": "b5da2b46f711c50d6dc772c6c45d78b6d6854a35",
+      "mode": "100644",
+      "bytes": 9212
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/__pycache__/denoising_diffusion_pytorch.cpython-39.pyc",
+      "sha": "9a18004f96b541e678a9462b8b89f369d236cb0c",
+      "mode": "100644",
+      "bytes": 30012
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/__pycache__/denoising_diffusion_pytorch_1d.cpython-39.pyc",
+      "sha": "8b7ba3c8d3244700af0be026f3129b18f5899ca7",
+      "mode": "100644",
+      "bytes": 22232
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/__pycache__/elucidated_diffusion.cpython-39.pyc",
+      "sha": "586c14fbd404275803ad7de36d3938b6fc79742d",
+      "mode": "100644",
+      "bytes": 7417
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/__pycache__/learned_gaussian_diffusion.cpython-39.pyc",
+      "sha": "5aaeda0cddc98ba07031d03bf78d638d054a6044",
+      "mode": "100644",
+      "bytes": 5149
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/__pycache__/simple_diffusion.cpython-39.pyc",
+      "sha": "e38709b86568d468edb9a8cdc335a8093a329c1b",
+      "mode": "100644",
+      "bytes": 19330
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/__pycache__/v_param_continuous_time_gaussian_diffusion.cpython-39.pyc",
+      "sha": "28b6132df85b163883cd5516feced1c4ea0ef5b6",
+      "mode": "100644",
+      "bytes": 6271
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/__pycache__/version.cpython-39.pyc",
+      "sha": "0e9cdc677e9ba94b9889a2b0f66775285c5e15b1",
+      "mode": "100644",
+      "bytes": 214
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/__pycache__/weighted_objective_gaussian_diffusion.cpython-39.pyc",
+      "sha": "846b4e47e7f2940477fa211e272efd02dae48b64",
+      "mode": "100644",
+      "bytes": 3052
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/classifier_free_guidance.py",
+      "sha": "d0fd91bfad9e7c50c4c1a1bcafd31fee5c28d6f5",
+      "mode": "100644",
+      "bytes": 28492
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/continuous_time_gaussian_diffusion.py",
+      "sha": "35428e93e09b26a26cd3d977c60430079d357317",
+      "mode": "100644",
+      "bytes": 9702
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/denoising_diffusion_pytorch.py",
+      "sha": "22deeda28573de8e224dd62af4e7f5ecc3d37b78",
+      "mode": "100644",
+      "bytes": 36143
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/denoising_diffusion_pytorch_1d.py",
+      "sha": "58b4660286fd6b82130bf01dbda7d5d3fd7b5238",
+      "mode": "100644",
+      "bytes": 25448
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/elucidated_diffusion.py",
+      "sha": "1261e2c4ce021e25e480ddf679049d28aea4ae31",
+      "mode": "100644",
+      "bytes": 9480
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/guided_diffusion.py",
+      "sha": "012acda88f67e9a30f3b2dbab810959fc31fd612",
+      "mode": "100644",
+      "bytes": 37547
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/learned_gaussian_diffusion.py",
+      "sha": "9eebe93529626d6d0ea09577a9f2334966049739",
+      "mode": "100644",
+      "bytes": 5690
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/simple_diffusion.py",
+      "sha": "1d6f006b65b82d5c69676862671cc6778019f5bf",
+      "mode": "100644",
+      "bytes": 21595
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/v_param_continuous_time_gaussian_diffusion.py",
+      "sha": "01239061ecab3572f8bdaee7557c3aaafd6b6989",
+      "mode": "100644",
+      "bytes": 5897
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/version.py",
+      "sha": "03af4abf93ae8406f66e38d0b41548e7cac9eb01",
+      "mode": "100644",
+      "bytes": 23
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/denoising_diffusion_pytorch/weighted_objective_gaussian_diffusion.py",
+      "sha": "ec89f1c9609e7cff8833f7d9ea3caade7d88bdab",
+      "mode": "100644",
+      "bytes": 3478
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/images/denoising-diffusion.png",
+      "sha": "bbc1b01356b1cb9f68a223b1de8057bfed67d2fb",
+      "mode": "100644",
+      "bytes": 40606
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/images/sample.png",
+      "sha": "82a5ea45dd140fee6aa2007ab30a9be00fec9c47",
+      "mode": "100644",
+      "bytes": 862281
+    },
+    {
+      "path": "FSCDiff-main/denoising-diffusion-pytorch/setup.py",
+      "sha": "df4a2c501bd00bcaee27b83acc42d0cea708074b",
+      "mode": "100644",
+      "bytes": 1001
+    },
+    {
+      "path": "FSCDiff-main/model/SimpleDiffSef.py",
+      "sha": "4834b787c59ed0099794e0ea0dc1c5076c35a97a",
+      "mode": "100644",
+      "bytes": 16534
+    },
+    {
+      "path": "FSCDiff-main/model/__pycache__/SimpleDiffSef.cpython-39.pyc",
+      "sha": "f999e4e5e13d8b133a7c25353097174cfb8daf70",
+      "mode": "100644",
+      "bytes": 12139
+    },
+    {
+      "path": "FSCDiff-main/model/__pycache__/loss.cpython-39.pyc",
+      "sha": "721c34feaf559fc53a66fffdf71f0f2303357af9",
+      "mode": "100644",
+      "bytes": 4271
+    },
+    {
+      "path": "FSCDiff-main/model/__pycache__/net.cpython-39.pyc",
+      "sha": "617d465ce56e41925f360078b76fb6e7e72af013",
+      "mode": "100644",
+      "bytes": 34364
+    },
+    {
+      "path": "FSCDiff-main/model/__pycache__/train_val_forward.cpython-39.pyc",
+      "sha": "d63d20914081b659e1c9b980eda5b5b4c868b729",
+      "mode": "100644",
+      "bytes": 4791
+    },
+    {
+      "path": "FSCDiff-main/model/a.py",
+      "sha": "089c4ec4a933e5eda5aa3c149a99b50f39b54cff",
+      "mode": "100644",
+      "bytes": 1833
+    },
+    {
+      "path": "FSCDiff-main/model/b2/net.py",
+      "sha": "b3883bd653213599ca7b4e220c6dd7a48aa8a110",
+      "mode": "100644",
+      "bytes": 26846
+    },
+    {
+      "path": "FSCDiff-main/model/loss.py",
+      "sha": "0ef377d5329e9e6530f77131dd57f5b60775a7e9",
+      "mode": "100644",
+      "bytes": 4912
+    },
+    {
+      "path": "FSCDiff-main/model/net.py",
+      "sha": "82393ba2ac24d21d2ddf51e90ca14108a3198775",
+      "mode": "100644",
+      "bytes": 34479
+    },
+    {
+      "path": "FSCDiff-main/model/train_val_forward.py",
+      "sha": "9677020d667b92ec7a2e412971799df0a6ad8400",
+      "mode": "100644",
+      "bytes": 6100
+    },
+    {
+      "path": "FSCDiff-main/requirements.txt",
+      "sha": "a7221c173208b87e5ddbb358e4d03f4fbfb52edb",
+      "mode": "100644",
+      "bytes": 382
+    },
+    {
+      "path": "FSCDiff-main/sample.py",
+      "sha": "7d5551bda8ad770b33fa8b547151c2d28ad57d1d",
+      "mode": "100644",
+      "bytes": 6242
+    },
+    {
+      "path": "FSCDiff-main/scripts/eval.sh",
+      "sha": "a2020927ecf6630ed2b714fa90a871f593ca4590",
+      "mode": "100644",
+      "bytes": 1503
+    },
+    {
+      "path": "FSCDiff-main/train.py",
+      "sha": "ff473381027ac1c1d309e5aa2c63d46e05e507e7",
+      "mode": "100644",
+      "bytes": 3275
+    },
+    {
+      "path": "FSCDiff-main/utils/__pycache__/collate_utils.cpython-38.pyc",
+      "sha": "24a510122cf3e27b9d72ff60448f5755d5da73bc",
+      "mode": "100644",
+      "bytes": 3118
+    },
+    {
+      "path": "FSCDiff-main/utils/__pycache__/collate_utils.cpython-39.pyc",
+      "sha": "969c6a0782ff81966b2a9ef73bfbe4d6e5ec60f1",
+      "mode": "100644",
+      "bytes": 3058
+    },
+    {
+      "path": "FSCDiff-main/utils/__pycache__/eval.cpython-39.pyc",
+      "sha": "997d4a95cd7ae3d00e670efe748b6aff67d7f2cc",
+      "mode": "100644",
+      "bytes": 4728
+    },
+    {
+      "path": "FSCDiff-main/utils/__pycache__/import_utils.cpython-39.pyc",
+      "sha": "39f60daa870dceb056e6c83fb624a45893c2473e",
+      "mode": "100644",
+      "bytes": 3127
+    },
+    {
+      "path": "FSCDiff-main/utils/__pycache__/init_env.cpython-38.pyc",
+      "sha": "40ded9ae1c6886940a9eaf7fb396a35bcffe03c7",
+      "mode": "100644",
+      "bytes": 484
+    },
+    {
+      "path": "FSCDiff-main/utils/__pycache__/init_env.cpython-39.pyc",
+      "sha": "d8ff74b41438dd084918c0904cc03c08228abf48",
+      "mode": "100644",
+      "bytes": 484
+    },
+    {
+      "path": "FSCDiff-main/utils/__pycache__/init_utils.cpython-39.pyc",
+      "sha": "8f052297c0b7c64f447c6626ea818183dcadf341",
+      "mode": "100644",
+      "bytes": 2005
+    },
+    {
+      "path": "FSCDiff-main/utils/__pycache__/logger_utils.cpython-39.pyc",
+      "sha": "c7da1bac0b20abf4701f24f3cb1b5cbcdd9756b2",
+      "mode": "100644",
+      "bytes": 2805
+    },
+    {
+      "path": "FSCDiff-main/utils/__pycache__/metrics.cpython-39.pyc",
+      "sha": "9478dc173029ce6136b5d3c60bf2d6db32174e56",
+      "mode": "100644",
+      "bytes": 18792
+    },
+    {
+      "path": "FSCDiff-main/utils/__pycache__/train_utils.cpython-38.pyc",
+      "sha": "078c8ed679c637fd660ed7bcfb5972123681b49c",
+      "mode": "100644",
+      "bytes": 7644
+    },
+    {
+      "path": "FSCDiff-main/utils/__pycache__/train_utils.cpython-39.pyc",
+      "sha": "fd411b96b88d7760033cd2388e218dd0d9729c1c",
+      "mode": "100644",
+      "bytes": 7628
+    },
+    {
+      "path": "FSCDiff-main/utils/__pycache__/trainer.cpython-39.pyc",
+      "sha": "9af67302290e91107a23eb7645baa7831deac076",
+      "mode": "100644",
+      "bytes": 10907
+    },
+    {
+      "path": "FSCDiff-main/utils/collate_utils.py",
+      "sha": "d93a4c4ea814322844ce423b192a3e8467aea959",
+      "mode": "100644",
+      "bytes": 2137
+    },
+    {
+      "path": "FSCDiff-main/utils/eval.py",
+      "sha": "0a805486a9d720dd5801a4004f232d3df694d140",
+      "mode": "100644",
+      "bytes": 5518
+    },
+    {
+      "path": "FSCDiff-main/utils/import_utils.py",
+      "sha": "9fb29bac89203eb955c890747158aca63ef2a3c8",
+      "mode": "100644",
+      "bytes": 2953
+    },
+    {
+      "path": "FSCDiff-main/utils/init_env.py",
+      "sha": "4ef736d01eb20fef368e0dc8004c9f59c7904bfb",
+      "mode": "100644",
+      "bytes": 435
+    },
+    {
+      "path": "FSCDiff-main/utils/init_utils.py",
+      "sha": "9e8d7c9b6bd1c6520c6947c703a326a49f38de37",
+      "mode": "100644",
+      "bytes": 2323
+    },
+    {
+      "path": "FSCDiff-main/utils/logger_utils.py",
+      "sha": "b2d7c8ef2d649bdbb76a5833c567e35d6176aa92",
+      "mode": "100644",
+      "bytes": 3370
+    },
+    {
+      "path": "FSCDiff-main/utils/metrics.py",
+      "sha": "8c5b61260e89a32d6174858c200397721491d2cc",
+      "mode": "100644",
+      "bytes": 19505
+    },
+    {
+      "path": "FSCDiff-main/utils/train_utils.py",
+      "sha": "955d63f134718c08ca2d923833261154d295348d",
+      "mode": "100644",
+      "bytes": 7654
+    },
+    {
+      "path": "FSCDiff-main/utils/trainer.py",
+      "sha": "1d89fef891dd4162a796163c1803a1dcfb89a146",
+      "mode": "100644",
+      "bytes": 14425
+    },
+    {
+      "path": "FSCDiff__Underwater_SOD_via_Frequency_Spatial_Entangled_Conditional_Diffusion_v1.pdf",
+      "sha": "637413cc1a5493c5b304d17aa79bd483744480c3",
+      "mode": "100644",
+      "bytes": 2498568
+    },
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "8180018cd0c069e182ea2da264333c5744e9a7a8",
+      "mode": "100644",
+      "bytes": 115
+    },
+    {
+      "path": "USOD10K-results.zip",
+      "sha": "f8fd00b7a5b2626fdceeb5ab3d9c6cc751c0d732",
+      "mode": "100644",
+      "bytes": 11217014
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

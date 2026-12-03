@@ -1,0 +1,6 @@
+Original source: https://github.com/lgwplay/FSCDiff
+Resolved source: https://github.com/lgwplay/FSCDiff
+Imported upstream SHA: 5a646739dc42ce5543cc0f5e0b2998dc29d4f1bd
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
